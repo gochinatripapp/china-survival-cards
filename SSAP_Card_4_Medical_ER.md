@@ -17,7 +17,7 @@ content_status: published
 
 ## Mandatory Metadata
 - **Applies To:** Foreign travelers facing urgent medical situations.
-- **Known Limitations:** This is NOT medical advice. Hospital procedures vary by city. 120 English support is not universal.
+- **Known Limitations:** This is NOT medical advice. Hospital procedures vary by city and province. 120 English support is not universal.
 
 ---
 
@@ -60,7 +60,7 @@ Confirm the hospital accepts foreign passports for registration.
 If the first hospital is closed or refuses, ask them to direct you to the nearest 24/7 hospital with an ER.
 
 ### EVIDENCE
-- Hunan Government Official Guide: Emergency departments operate 24/7.
+- Hunan Government Guide (Applies specifically to Hunan province): Emergency departments operate 24/7.
 
 ---
 
@@ -69,16 +69,17 @@ If the first hospital is closed or refuses, ask them to direct you to the neares
 You are inside the ER and have been triaged.
 
 ### ACTION
-Follow the strict "Pay-First" loop: Register & Pay -> See Doctor -> Pay for Tests -> Take Tests -> Pay for Medicine -> Get Medicine.
+Follow the standard "Pay-First" loop: Register & Pay -> See Doctor -> Pay for Tests -> Take Tests -> Pay for Medicine -> Get Medicine.
 
 ### PRECONDITION
 Keep your passport with you at all times.
 
 ### RED LINE
-**DO NOT** expect to receive treatment or medication before paying. **DO NOT** leave without asking for the **Fapiao (发票)** (receipt) for insurance.
+**LIFE-SAFETY EXCEPTION:** If you are experiencing a life-threatening emergency, DO NOT let payment, insurance paperwork, or lack of cash delay emergency assessment. Hospitals must stabilize you first.
+**ADMINISTRATIVE RULE:** For non-life-threatening issues, do not expect to receive routine treatment or medication before paying. **DO NOT** leave without asking for the **Fapiao (发票)**.
 
 ### RECOVERY
-If you do not understand the doctor, ask them to write it down. Use the hospital's International Clinic if available.
+If you do not understand the doctor, ask them to write it down. If you lack cash, ask the triage nurse for help.
 
 ### SHOW THIS
 我是外国人。请让我确认一下，接下来是需要先去缴费吗？
