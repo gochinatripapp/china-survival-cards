@@ -1,61 +1,84 @@
-# 🏛️ GoChinaTrip v2.3 Constitution: The Rational Traveler
+---
+id: ssap-cn-zhangjiajie-003
+title: Zhangjiajie Ticket & Entry
+protocol: SSAP
+card_version: "3.2.0"
+schema_version: "1.0.0"
+language: en
+jurisdiction: CN-mainland
+topic: [zhangjiajie, ticketing, entry, reservation]
+applies_to: [foreign-travellers]
+evidence_grade: official_policy_and_field_observation
+last_verified: 2026-11-29
+content_status: published
+---
 
-> **明明白白消费 (Consume with Complete Clarity)**
-> **WE PROVIDE THE RULES. YOU MAKE THE DECISION.**
-> *No pressure to spend. No false shortcuts. We teach "Big Picture Accounting" (算大账). We don't buy dignity. We protect it.*
-> **明规则，清消费，尊选择。**
+# SSAP Action Card: Zhangjiajie Ticket & Entry
+
+## Mandatory Metadata
+- **Applies To:** Foreign travelers visiting Zhangjiajie National Forest Park.
+- **Known Limitations:** Rules can change seasonally. Peak season caps daily visitors.
 
 ---
 
-# SURVIVAL ACTION CARD 03: Zhangjiajie Ticket & Entry Verification
+## ACTION UNIT: ZJJ-RESERVATION-001
+### TRIGGER
+You need to buy tickets for the Zhangjiajie National Forest Park.
 
-**Version:** 2.3.2
-**Category:** Attractions / Ticket Booking
+### ACTION
+Purchase tickets online via the official WeChat Mini-Program (Zhangjiajie Travel Assistant) using your passport details.
 
-### Mandatory Metadata
-- **Evidence Type:** Official Policy + Human Field Observation
-- **Applies To:** Foreign passport holders visiting Zhangjiajie National Forest Park.
-- **Last Verified:** November 2026
-- **Known Limitations:** A booking confirmation is not proof of admission. Passport verification and face-scanning are required at the gate. Park entry policies may change.
+### PRECONDITION
+Check current peak-season limits (usually requires booking 2-7 days in advance).
 
----
+### RED LINE
+**DO NOT** buy from scalpers or unofficial websites. **DO NOT** assume you can buy tickets at the gate. It is 100% real-name registration.
 
-## 1. TRIGGER (When This Happens)
-You arrive at a Zhangjiajie National Forest Park entrance with an online booking. Touts nearby offer "internal tickets" or claim the park is sold out.
+### RECOVERY
+If tickets are sold out, check alternative dates or visit a different nearby attraction (e.g., Tianmen Mountain) instead of trying to sneak in.
 
----
-
-## 2. THE CHOICE (Big Picture Accounting)
-Do not trade a potential loss of your entire trip for a few dollars.
-- **Priority: Guaranteed Entry:** Always book official real-name tickets 2-7 days in advance via the official WeChat Mini-Program "张家界旅游小助手" (Zhangjiajie Travel Assistant). 
-- **Priority: Absolute Backup:** If official tickets are sold out, do not buy from scalpers. Change your itinerary date or visit another attraction. A fake ticket means a total loss and a ruined day.
+### EVIDENCE
+- Official Notice, Sept 2026: Advance reservation required for first entry and re-entry.
 
 ---
 
-## 3. IMMEDIATE ACTION
-1. **Ignore Touts:** Walk away from anyone offering unofficial tickets.
-2. **Keep Your Passport:** A photograph is not a substitute. Entry requires a physical face-scan + passport match.
-3. **Find the Manual Channel:** Foreign passports cannot pass automatic turnstiles. Ask staff for the "人工核验" (manual verification window).
-4. **Re-entry:** You must complete a separate re-entry reservation before leaving the park.
+## ACTION UNIT: ZJJ-GATE-002
+### TRIGGER
+You arrive at the Wulingyuan gate with your passport and booking.
+
+### ACTION
+Walk to the designated **Manual Verification Channel (人工通道)**.
+
+### PRECONDITION
+Ensure your physical passport matches the booking name exactly.
+
+### RED LINE
+**DO NOT** attempt to force your foreign passport through the automated turnstiles. It will cause an error and block the line. **DO NOT** argue with gate staff.
+
+### RECOVERY
+If the manual channel is not obvious, show the gate staff your passport and the booking QR code, and ask for help.
+
+### SHOW THIS
+你好，我的护照无法通过自动闸机，请问人工通道在哪里？
+(Hello, my passport cannot pass the automated gate. Where is the manual channel?)
 
 ---
 
-## 4. SHOW THIS (Full-Screen Chinese Cards)
+## ACTION UNIT: ZJJ-REENTRY-003
+### TRIGGER
+You plan to leave the park during the day and re-enter (e.g., to go to your hotel).
 
-**A. Passport Verification:**
-> 您好，我已经使用外国护照实名预约并购买了门票。请问持外国护照的游客应该在哪里进行人工证件核验和入园？这是我的护照和订单确认信息。麻烦您帮我确认一下，谢谢！
-> *(Hello. I have made a real-name reservation using my foreign passport. Where should foreign passport holders go for manual document verification and park entry? Here are my passport and booking confirmation. Thank you!)*
+### ACTION
+Complete a **separate re-entry reservation** in the mini-program before leaving the gate.
 
-**B. No Reservation:**
-> 您好，我还没有预约门票。请问今天还有余票吗？外国护照可以在哪里实名预约购票？
-> *(Hello. I haven't booked a ticket yet. Are there any tickets available today? Where can foreign passport holders make a real-name reservation?)*
+### PRECONDITION
+Check the validity of your multi-day pass and the specific re-entry rules.
 
----
+### RED LINE
+**DO NOT** assume a multi-day ticket allows unrestricted re-entry without a new booking.
 
-## 5. SAFETY / DON'T DO
-- **NEVER** buy tickets from scalpers or unofficial resellers.
-- **NEVER** assume a booking for one entrance is valid at another entrance.
-- **NEVER** buy a second ticket before checking whether your existing booking is valid.
+### RECOVERY
+If you forget, go to the ticket office at the gate with your passport and booking history to ask for manual re-activation.
 
----
-*Authored by Kitty Li (李伟燕) & AI Co-Author. Official source: https://gochinatrip.app*
+### EVIDENCE
+- Official Notice: Separate re-entry reservation required.
