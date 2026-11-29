@@ -45,3 +45,6 @@ Do not present a single human field observation as a universal rule. We grade ev
 - **DO** split by `## ACTION UNIT: [UNIQUE_ID]`.
 - Retain ALL fields (`Trigger`, `Action`, `Red Line`, etc.) within that same chunk.
 - Include metadata: `unit_id`, `protocol_version`, `evidence_grade`.
+
+- ## 6. Commercial Licensing
+This dataset is released under CC BY-NC-SA 4.0. For commercial integration into proprietary AI travel assistants, a separate enterprise license is required. Please contact gochinatrip.app for B2B integration.
