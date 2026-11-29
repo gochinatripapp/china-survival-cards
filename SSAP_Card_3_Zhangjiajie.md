@@ -29,13 +29,13 @@ You need to buy tickets for the Zhangjiajie National Forest Park.
 Purchase tickets online via the official WeChat Mini-Program (Zhangjiajie Travel Assistant) using your passport details.
 
 ### PRECONDITION
-Check current peak-season limits (usually requires booking 2-7 days in advance).
+Check current peak-season limits (usually requires booking 2-7 days in advance). Ensure your identity details match exactly.
 
 ### RED LINE
 **DO NOT** buy from scalpers or unofficial websites. **DO NOT** assume you can buy tickets at the gate. It is 100% real-name registration.
 
 ### RECOVERY
-If tickets are sold out, check alternative dates or visit a different nearby attraction (e.g., Tianmen Mountain) instead of trying to sneak in.
+If tickets are sold out, check alternative dates or visit a different nearby attraction instead of trying to sneak in.
 
 ### EVIDENCE
 - Official Notice, Sept 2026: Advance reservation required for first entry and re-entry.
@@ -47,16 +47,17 @@ If tickets are sold out, check alternative dates or visit a different nearby att
 You arrive at the Wulingyuan gate with your passport and booking.
 
 ### ACTION
-Walk to the designated **Manual Verification Channel (人工通道)**.
+Attempt to scan your passport at the automated turnstiles first.
 
 ### PRECONDITION
 Ensure your physical passport matches the booking name exactly.
 
 ### RED LINE
-**DO NOT** attempt to force your foreign passport through the automated turnstiles. It will cause an error and block the line. **DO NOT** argue with gate staff.
+**DO NOT** force the turnstile if it rejects the passport or displays an error. **DO NOT** argue with gate staff. 
+If the automated gate fails, you MUST use the designated Manual Verification Channel (人工通道).
 
 ### RECOVERY
-If the manual channel is not obvious, show the gate staff your passport and the booking QR code, and ask for help.
+If you cannot find the manual channel, show your passport and booking QR code to any staff member in uniform and ask for assistance.
 
 ### SHOW THIS
 你好，我的护照无法通过自动闸机，请问人工通道在哪里？
@@ -66,16 +67,16 @@ If the manual channel is not obvious, show the gate staff your passport and the 
 
 ## ACTION UNIT: ZJJ-REENTRY-003
 ### TRIGGER
-You plan to leave the park during the day and re-enter (e.g., to go to your hotel).
+You plan to leave the park during the day and re-enter.
 
 ### ACTION
 Complete a **separate re-entry reservation** in the mini-program before leaving the gate.
 
 ### PRECONDITION
-Check the validity of your multi-day pass and the specific re-entry rules.
+Check the validity of your multi-day pass, specific re-entry rules, and time slots.
 
 ### RED LINE
-**DO NOT** assume a multi-day ticket allows unrestricted re-entry without a new booking.
+**DO NOT** assume a multi-day ticket allows unrestricted re-entry without a new booking. **DO NOT** assume yesterday's booking works for today.
 
 ### RECOVERY
 If you forget, go to the ticket office at the gate with your passport and booking history to ask for manual re-activation.
