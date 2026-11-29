@@ -2,22 +2,22 @@
 id: ssap-cn-hotel-006
 title: Hotel Check-in & Deposits
 protocol: SSAP
-card_version: "3.2.0"
+card_version: "3.2.1"
 schema_version: "1.0.0"
 language: en
 jurisdiction: CN-mainland
 topic: [hotel, accommodation, check-in, deposit, rejection]
 applies_to: [foreign-travellers]
-evidence_grade: field_observation
+evidence_grade: official_policy_and_field_observation
 last_verified: 2026-11-29
-content_status: published
+content_status: draft
 ---
 
 # SSAP Action Card: Hotel Check-in & Deposits
 
 ## Mandatory Metadata
 - **Applies To:** Foreign travelers checking into Chinese hotels.
-- **Known Limitations:** Deposit policies and legal registration capabilities vary strictly by hotel brand.
+- **Known Limitations:** Registration capabilities vary by hotel's system. Government policy prohibits illegal rejection, but local execution varies.
 
 ---
 
@@ -26,61 +26,74 @@ content_status: published
 You are booking a hotel online.
 
 ### ACTION
-Filter for **"Foreign Guest Friendly" (涉外酒店)**.
+Check the booking page or contact the property directly to confirm they can register a **foreign passport**.
 
 ### PRECONDITION
-Check the booking page carefully. 4- and 5-star international chains are almost always compliant.
+Note: 2024 Chinese regulations state hotels cannot refuse foreign guests simply for lacking "foreign-related qualifications" (涉外资质). However, some staff may not know how to operate the system.
 
 ### RED LINE
-**DO NOT** book budget chains, local homestays, or random Airbnbs without verifying they have the legal license to register foreign passports.
+**DO NOT** assume a hotel's star rating (even 5-star) guarantees smooth check-in. 
+**DO NOT** assume budget hotels or homestays will always reject you; some are perfectly capable.
 
 ### RECOVERY
-If rejected, contact your booking platform (e.g., Trip.com) immediately.
+If unsure, contact the hotel via Trip.com or WeChat before paying to confirm their registration capability.
+
+### EVIDENCE
+- MOFCOM Notice (July 2024): Accommodation operators shall not improperly advertise or claim they cannot receive foreign guests.
 
 ---
 
 ## ACTION UNIT: HOTEL-REJECTION-002
 ### TRIGGER
-You arrive at a hotel, but the front desk illegally refuses to accept your foreign passport.
+The front desk tells you they cannot accept your foreign passport, or seems confused about how to register you.
 
 ### ACTION
-Step aside, open the Trip.com (or booking platform) app, and call their English customer service.
+Stay calm. Ask to speak to the Duty Manager (值班经理).
 
 ### PRECONDITION
-Have your booking confirmation ready.
+Show your physical passport and booking confirmation.
 
 ### RED LINE
-**DO NOT** argue or fight with the receptionist. It will not solve the problem. 
-**DO NOT** hand over your passport and walk away.
+**DO NOT** argue with the front desk clerk. It may just be a lack of training.
+**DO NOT** promise the platform will "force" the hotel to host you or give you a free upgrade. The platform cannot guarantee this.
 
 ### RECOVERY
-Let the platform force the hotel to comply, or demand the platform move you to a compliant hotel for free.
+1. Contact the booking platform (e.g., Trip.com) via the app and ask them to intervene or find an alternative property, clarifying who pays the difference.
+2. If the hotel explicitly says it "lacks 涉外资质", document their words and politely inform them of the 2024 regulation. If they still refuse, contact local public security (110) or the local tourism bureau (12345).
+3. If you must move, ensure the new booking is confirmed **before** cancelling the old one.
 
 ### SHOW THIS
-(This is handled via English customer service on the phone).
+你好，根据2024年商务部等部门的通知，酒店不能以“无涉外资质”为由拒绝外宾。请问经理能帮忙解决护照登记问题吗？
+(Hello, according to the 2024 MOFCOM notice, hotels cannot refuse foreign guests for lacking "foreign qualifications." Can the manager help resolve the passport registration issue?)
+
+### EVIDENCE
+- MOFCOM (July 2024): Hotels shall not refuse foreign guests based on qualification requirements.
 
 ---
 
 ## ACTION UNIT: HOTEL-DEPOSIT-003
 ### TRIGGER
-The front desk asks for a 1,000–3,000 RMB deposit at check-in.
+The front desk asks for a deposit (e.g., 1,000 RMB).
 
 ### ACTION
-Hand the front desk your **physical Visa or Mastercard** for a pre-authorization hold.
+Clarify exactly what type of transaction this is: a pre-authorization (hold) or an actual charge.
 
 ### PRECONDITION
-Confirm the hotel accepts physical card pre-authorizations.
+You can use a physical Visa/Mastercard, Alipay, WeChat, or cash. 
 
 ### RED LINE
-**AVOID** using Alipay or WeChat for large deposits if possible. It may incur the 3% platform fee and trigger risk-control.
-**DO NOT** pay cash unless you have no other option.
+**DO NOT** leave without a receipt. 
+**DO NOT** assume all deposits incur a 3% fee; it depends on the payment route (wallet vs. physical card) and specific bank rules.
 
 ### RECOVERY
-If the physical card is declined, ask if cash is accepted or use a different card.
+Ask: "Is this a pre-authorization hold or an actual charge? When and how will it be released?" 
 
 ### SHOW THIS
-你好，我想用实体信用卡刷预授权交押金，请问可以吗？
-(Hello, I would like to use my physical credit card for a pre-authorization deposit. Is that okay?)
+请问这是预授权冻结，还是实际扣款？解冻需要多久？能给我一张收据吗？
+(Is this a pre-authorization hold or an actual charge? How long does the release take? Can I get a receipt?)
+
+### EVIDENCE
+- Universal Hotel Practice.
 
 ---
 
@@ -89,18 +102,21 @@ If the physical card is declined, ask if cash is accepted or use a different car
 You try to pay with a foreign card at the hotel, and the terminal declines it.
 
 ### ACTION
-Ask the front desk to try a different payment terminal, or switch to Alipay/WeChat.
+First, ask the cashier: "Did the first attempt go through?" Check your banking app.
 
 ### PRECONDITION
-Ensure your Alipay/WeChat is working.
+Ensure you do not have a pending transaction from the first swipe.
 
 ### RED LINE
-**DO NOT** repeatedly swipe the same physical card if the terminal says "Declined". It may trigger a lock on your card.
-**DO NOT** assume the hotel is trying to scam you. Foreign card network routing in China is notoriously unstable.
+**DO NOT** let them swipe the same card repeatedly without checking the transaction status. This causes duplicate charges.
+**DO NOT** assume the terminal is broken; it might be a bank routing issue.
 
 ### RECOVERY
-If all digital wallets and cards fail, ask if they accept cash (RMB).
+If the first attempt failed, try Alipay/WeChat or a different physical card. If they accept cash, ask to pay in RMB.
 
 ### SHOW THIS
-我的卡刷不出来，请问可以用支付宝或现金吗？
-(My card is not working, can I use Alipay or cash?)
+请确认一下刚才那笔刷卡是不是失败了？如果失败了，我可以换张卡或者用支付宝。请不要重复刷卡以免多扣款。
+(Please confirm if that card swipe failed. If it failed, I can use another card or Alipay. Please do not swipe again to avoid double charging.)
+
+### EVIDENCE
+- Universal Payment Reality.
