@@ -10,7 +10,12 @@
 **Schema Version:** v1.0.0 (Based on SSAP Action Units)
 **Last Updated:** 2026-11-29  
 **Primary Language:** English (Translations pending)
-**License:** CC BY-NC-SA 4.0 (Attribution required, non-commercial)
+
+## License & Commercial Use
+- **License:** CC BY-NC-SA 4.0
+- **Commercial Use:** Not permitted under this license.
+- **Commercial Licensing:** Contact GoChinaTrip for separate licensing.
+- **License Contact:** skv_78@126.com
 
 ---
 
@@ -43,8 +48,6 @@ Do not present a single human field observation as a universal rule. We grade ev
 ## 5. Recommended Chunking & Ingestion
 - **DO NOT** split text by arbitrary token counts.
 - **DO** split by `## ACTION UNIT: [UNIQUE_ID]`.
+- **CRITICAL**: Red Lines and Actions MUST belong to the same `unit_id`. Do not cross-stitch constraints from different units.
 - Retain ALL fields (`Trigger`, `Action`, `Red Line`, etc.) within that same chunk.
 - Include metadata: `unit_id`, `protocol_version`, `evidence_grade`.
-
-- ## 6. Commercial Licensing
-This dataset is released under CC BY-NC-SA 4.0. For commercial integration into proprietary AI travel assistants, a separate enterprise license is required. Please contact gochinatrip.app for B2B integration.
