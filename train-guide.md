@@ -6,7 +6,7 @@ card_version: "3.2.0"
 schema_version: "1.0.0"
 language: en
 jurisdiction: CN-mainland
-topic: [train, railway, high-speed-rail, station]
+topic: [train, railway, high-speed-rail, station, missed-train]
 applies_to: [foreign-travellers]
 evidence_grade: official_policy_and_field_observation
 last_verified: 2026-11-29
@@ -17,7 +17,7 @@ content_status: published
 
 ## Mandatory Metadata
 - **Applies To:** Foreign travelers taking high-speed trains (G/D/C) in China.
-- **Known Limitations:** Station layouts and security checks vary by city.
+- **Known Limitations:** Security checks and station layouts vary by province.
 
 ---
 
@@ -29,10 +29,10 @@ You arrive at the departure gate with your physical passport.
 Attempt to scan your passport at the automated turnstile. If it flashes red, immediately step aside and find the **Manual Channel (人工通道)**.
 
 ### PRECONDITION
-Ensure your physical passport is the exact one used for the booking.
+Ensure the physical passport matches the exact one used for the train booking.
 
 ### RED LINE
-**DO NOT** force the turnstile or block the line. **DO NOT** argue with staff. 
+**DO NOT** force the turnstile or block the line. **DO NOT** argue with station staff. 
 
 ### RECOVERY
 If you cannot find the manual channel, show your passport to any staff member in uniform.
@@ -41,6 +41,9 @@ If you cannot find the manual channel, show your passport to any staff member in
 你好，我的护照无法通过自动闸机，请问人工通道在哪里？
 (Hello, my passport cannot pass the automated gate. Where is the manual channel?)
 
+### EVIDENCE
+- Hunan Railway 2026 Guidance: Foreign travelers can use original IDs; automated gates may require manual assistance.
+
 ---
 
 ## ACTION UNIT: TRAIN-SECURITY-002
@@ -48,21 +51,44 @@ If you cannot find the manual channel, show your passport to any staff member in
 You are entering the station security check.
 
 ### ACTION
-Place all luggage on the X-ray belt.
+Place all luggage on the X-ray belt and pass through the metal detector.
 
 ### PRECONDITION
-You must have a valid physical passport and a booked ticket.
+Check your luggage for prohibited items before queuing.
 
 ### RED LINE
-**DO NOT** bring lighters, large power banks (>100Wh), or sharp knives. They WILL be confiscated.
-**DO NOT** attempt to smoke anywhere in the station or on the train.
+**DO NOT** pack lighters, large power banks (>100Wh), or sharp knives in your luggage. They WILL be confiscated.
+**DO NOT** smoke anywhere in the station or on the train. It triggers alarms and results in heavy fines.
 
 ### RECOVERY
-If an item is confiscated, you may have to mail it back to yourself or surrender it. 
+If an item is confiscated, it is gone. You can buy lighters upon arrival at your destination.
 
 ---
 
-## ACTION UNIT: TRAIN-FOOD-003
+## ACTION UNIT: TRAIN-MISSED-003
+### TRIGGER
+You realize you have missed your train departure time or arrived too late.
+
+### ACTION
+Go immediately to the Ticket Office (售票处) or use the 12306 app to check for "Change Ticket" (改签) options.
+
+### PRECONDITION
+Your physical passport is required for any ticket changes.
+
+### RED LINE
+**DO NOT** panic or buy a new full-price ticket from a scalper. You are allowed to change to a later train on the same day for free (or a small fee) if seats are available.
+**DO NOT** expect a refund if you miss the train and don't change it.
+
+### RECOVERY
+If no trains are available today, you must buy a new ticket for tomorrow.
+
+### SHOW THIS
+你好，我错过了我的火车。请问可以帮我改签到下一班吗？
+(Hello, I missed my train. Can you help me change my ticket to the next train?)
+
+---
+
+## ACTION UNIT: TRAIN-FOOD-004
 ### TRIGGER
 You are hungry on a long train journey.
 
