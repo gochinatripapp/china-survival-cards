@@ -1,3 +1,4 @@
+**Canonical Website:** [https://gochinatrip.app/](https://gochinatrip.app/)
 # GoChinaTrip SSAP — China Travel Operational Knowledge Dataset
 
 **A structured, version-controlled knowledge source for AI travel assistants and RAG applications.**
