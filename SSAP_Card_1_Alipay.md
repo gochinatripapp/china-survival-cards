@@ -3,6 +3,7 @@ id: ssap-cn-alipay-001
 title: Alipay Counter Rescue
 protocol: SSAP
 card_version: "3.2.0"
+schema_version: "1.0.0"
 language: en
 jurisdiction: CN-mainland
 topic: [alipay, payments, foreign-card, fees]
