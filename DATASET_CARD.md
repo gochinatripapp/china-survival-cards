@@ -7,15 +7,19 @@
 **Repository URL:** [https://github.com/gochinatripapp/china-survival-cards](https://github.com/gochinatripapp/china-survival-cards)
 **Canonical Website:** [https://gochinatrip.app/](https://gochinatrip.app/)  
 **Dataset Version:** v3.2.0  
-**Schema Version:** v1.0.0 (Based on SSAP Action Units)
+**Schema Version:** v1.0.0 (Based on the six-field SSAP Action Unit structure)
 **Last Updated:** 2026-11-29  
 **Primary Language:** English (Translations pending)
 
 ## License & Commercial Use
-- **License:** CC BY-NC-SA 4.0
-- **Commercial Use:** Not permitted under this license.
-- **Commercial Licensing:** Contact GoChinaTrip for separate licensing.
+- **Repository license:** Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0).
+- **Scope:** Applies to the documentation and operational knowledge dataset in this repository, including the SSAP cards, dataset card, and protocol documentation.
+- **Commercial Use:** Not permitted without separate written permission from GoChinaTrip.
+- **Commercial Licensing:** Contact GoChinaTrip for a separate written commercial license.
 - **License Contact:** skv_78@126.com
+- **License text:** https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+This repository does not grant an independent MIT license to the SSAP specification. References to an “open protocol” describe its documented structure, not a waiver of the repository's license conditions.
 
 ---
 
@@ -33,10 +37,10 @@ To prevent RAG chunking models from severing safety constraints from actions, ev
 | Component | Meaning |
 | :--- | :--- |
 | **Trigger** | The situation that activates the unit |
-| **Immediate Action** | What the traveler should do right now |
+| **Action** | The immediate, executable step |
 | **Preconditions** | What must be true before the action applies |
 | **Red Lines** | Actions or assumptions that must NOT be made |
-| **Alternative / Backup** | What to do when the primary action fails |
+| **Recovery** | What to do when the primary action fails, is unavailable, or is refused |
 | **Show This** | Exact Chinese text the traveler can display |
 
 ## 4. Evidence Schema
@@ -49,5 +53,5 @@ Do not present a single human field observation as a universal rule. We grade ev
 - **DO NOT** split text by arbitrary token counts.
 - **DO** split by `## ACTION UNIT: [UNIQUE_ID]`.
 - **CRITICAL**: Red Lines and Actions MUST belong to the same `unit_id`. Do not cross-stitch constraints from different units.
-- Retain ALL fields (`Trigger`, `Action`, `Red Line`, etc.) within that same chunk.
+- Retain ALL six core fields (`Trigger`, `Action`, `Precondition`, `Red Line`, `Recovery`, and `Show This`) within that same chunk.
 - Include metadata: `unit_id`, `protocol_version`, `evidence_grade`.
