@@ -37,6 +37,10 @@ Check current peak-season limits (usually requires booking 2-7 days in advance).
 ### RECOVERY
 If tickets are sold out, check alternative dates or visit a different nearby attraction instead of trying to sneak in.
 
+### SHOW THIS
+您好，我想使用外国护照预约张家界国家森林公园门票。请问应该通过哪个官方入口预约？谢谢！
+(Hello, I would like to reserve a ticket for Zhangjiajie National Forest Park using my foreign passport. Which official channel should I use? Thank you.)
+
 ### EVIDENCE
 - Official Notice, Sept 2026: Advance reservation required for first entry and re-entry.
 
@@ -80,6 +84,10 @@ Check the validity of your multi-day pass, specific re-entry rules, and time slo
 
 ### RECOVERY
 If you forget, go to the ticket office at the gate with your passport and booking history to ask for manual re-activation.
+
+### SHOW THIS
+您好，我今天已经购买了门票，离园后还想再次入园。请问需要在哪里办理再次入园预约？谢谢！
+(Hello, I have already bought a ticket for today and would like to re-enter after leaving the park. Where can I make the re-entry reservation? Thank you.)
 
 ### EVIDENCE
 - Official Notice: Separate re-entry reservation required.
