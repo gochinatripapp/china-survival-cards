@@ -49,23 +49,23 @@ If the operator doesn't speak English, say "English" and quickly hand the phone 
 You need non-life-threatening urgent care (e.g., high fever, stomach bug, minor fracture).
 
 ### ACTION
-Go to the **Emergency Department (急诊)** of a nearby hospital. Use Amap to search for "急诊" (Emergency).
+For urgent but not immediately life-threatening symptoms, locate a nearby hospital's **Emergency Department (急诊)**. Use Amap to search for “急诊” and confirm the entrance/registration point with the hospital.
 
 ### PRECONDITION
-Confirm the hospital accepts foreign passports for registration.
+Bring your physical passport and ask the hospital whether that emergency department can register you and where foreign visitors should go. If symptoms are severe or worsening, do not delay emergency help to resolve routine registration questions.
 
 ### RED LINE
-**DO NOT** go to the Outpatient Hall (门诊) at night; it is closed. **DO NOT** expect western-style private emergency rooms unless you are at an international clinic.
+**DO NOT** assume routine outpatient clinics are open at night, or assume every hospital has an international department or English-speaking staff. Follow the hospital's current emergency-department signs and staff directions.
 
 ### RECOVERY
-If the first hospital is closed or refuses, ask them to direct you to the nearest 24/7 hospital with an ER.
+If you reach the wrong entrance or the facility cannot treat the condition, ask staff to direct you to an emergency department that can receive the patient. If the condition becomes life-threatening or safe transport is uncertain, call 120.
 
 ### SHOW THIS
 您好，我需要看急诊。我是外国游客，这是我的护照。请问在哪里办理急诊登记？谢谢！
 (Hello, I need emergency care. I am a foreign visitor, and this is my passport. Where can I register for the emergency department? Thank you.)
 
 ### EVIDENCE
-- Hunan Government Guide (Applies specifically to Hunan province): Emergency departments operate 24/7.
+- Hunan Government's English medical-care guidance (published 2026-08-06) says emergency departments operate 24/7 in Hunan and notes that the 120 line does not provide multilingual service there. This is Hunan-specific; confirm local arrangements elsewhere: https://enghunan.gov.cn/hneng/Services/Live/Community/MedicalCare2018/202608/t20260806_34040994.html
 
 ---
 
