@@ -59,6 +59,10 @@ Confirm the hospital accepts foreign passports for registration.
 ### RECOVERY
 If the first hospital is closed or refuses, ask them to direct you to the nearest 24/7 hospital with an ER.
 
+### SHOW THIS
+您好，我需要看急诊。我是外国游客，这是我的护照。请问在哪里办理急诊登记？谢谢！
+(Hello, I need emergency care. I am a foreign visitor, and this is my passport. Where can I register for the emergency department? Thank you.)
+
 ### EVIDENCE
 - Hunan Government Guide (Applies specifically to Hunan province): Emergency departments operate 24/7.
 
