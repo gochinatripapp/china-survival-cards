@@ -12,14 +12,25 @@
 **Primary Language:** English (Translations pending)
 
 ## License & Commercial Use
-- **Repository license:** Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0).
-- **Scope:** Applies to the documentation and operational knowledge dataset in this repository, including the SSAP cards, dataset card, and protocol documentation.
-- **Commercial Use:** Not permitted without separate written permission from GoChinaTrip.
-- **Commercial Licensing:** Contact GoChinaTrip for a separate written commercial license.
-- **License Contact:** skv_78@126.com
-- **License text:** https://creativecommons.org/licenses/by-nc-sa/4.0/
 
-This repository does not grant an independent MIT license to the SSAP specification. References to an “open protocol” describe its documented structure, not a waiver of the repository's license conditions.
+This dataset card describes the repository's license boundaries; it does not
+grant one blanket license to every file.
+
+- **SSAP protocol specification:** CC BY-NC-SA 4.0. Non-commercial sharing and
+  adaptation with attribution are permitted; commercial use requires separate
+  written permission.
+- **SSAP knowledge cards:** GoChinaTrip proprietary; all rights reserved.
+  Reproduction, adaptation, redistribution, republication, and commercial use
+  require prior written permission.
+- **Source code:** MIT applies only to source-code files explicitly marked for
+  that license. No source-code files are currently included in this repository.
+- **License contact:** skv_78@126.com
+
+See [LICENSES/README.md](./LICENSES/README.md) for the complete scope map.
+The protocol license does not extend to the knowledge cards. No license grants
+rights to trademarks, logos, or third-party materials. Underlying facts, laws,
+and public rules are not claimed as proprietary merely because they are
+described in the cards.
 
 ---
 
