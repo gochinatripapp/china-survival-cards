@@ -22,10 +22,10 @@ The following files exist in this repository and declare `content_status: publis
 
 | Card | File | Card version | Declared status |
 |---|---|---:|---|
-| 01 — Alipay Counter Rescue | [SSAP_Card_1_Alipay.md](./SSAP_Card_1_Alipay.md) | 3.2.0 | published |
-| 02 — DiDi Cancellation, Luggage & Communication | [SSAP_Card_2_DiDi.md](./SSAP_Card_2_DiDi.md) | 3.2.0 | published |
-| 03 — Zhangjiajie Ticket & Entry | [SSAP_Card_3_Zhangjiajie.md](./SSAP_Card_3_Zhangjiajie.md) | 3.2.0 | published |
-| 04 — Medical / ER Rescue | [SSAP_Card_4_Medical_ER.md](./SSAP_Card_4_Medical_ER.md) | 3.2.0 | published |
+| 01 — Alipay Counter Rescue | [SSAP_Card_1_Alipay.md](./SSAP_Card_1_Alipay.md) | 3.2.1 | published |
+| 02 — DiDi Cancellation, Luggage & Communication | [SSAP_Card_2_DiDi.md](./SSAP_Card_2_DiDi.md) | 3.2.1 | published |
+| 03 — Zhangjiajie Ticket & Entry | [SSAP_Card_3_Zhangjiajie.md](./SSAP_Card_3_Zhangjiajie.md) | 3.2.1 | published |
+| 04 — Medical / ER Rescue | [SSAP_Card_4_Medical_ER.md](./SSAP_Card_4_Medical_ER.md) | 3.2.1 | published |
 
 Card-level metadata is the source of truth for each card's version, evidence grade, verification date, and publication status. The README is an index; it intentionally does not duplicate card bodies.
 
