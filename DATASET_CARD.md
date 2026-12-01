@@ -35,11 +35,13 @@ because they are described in the cards.
 
 ---
 
-## 1. Canonical Source Policy
+## 1. Source-of-Truth and Publication Policy
 
-- **Website HTML**: Authoritative, publicly verified operational content for travelers.
-- **GitHub Markdown**: Developer-facing structured dataset for retrieval-augmented generation (RAG).
-- **Conflict Rule**: If a safety-critical instruction conflicts between HTML and Markdown, DO NOT merge. Treat as requiring verification and use the latest explicitly verified content from the Website.
+- **SSAP Action Units in GitHub**: The version-controlled structured knowledge record, with stable unit IDs, evidence labels, scope, limitations, and verification metadata.
+- **Website HTML**: The traveler-facing presentation and delivery layer. It may summarize or render SSAP knowledge, but publication on the website does not by itself prove that an operational claim has been freshly verified.
+- **Evidence sources**: Official government, venue, carrier, and platform sources support claims only within their stated jurisdiction, date, and scope. Field observations and recommendations must remain separately labeled.
+- **Conflict rule**: If website text, a card, or an external source conflicts on a safety-critical instruction, DO NOT silently choose one or merge them. Withhold the disputed executable instruction, identify the conflict, and verify the relevant current source and scope before publishing a corrected shared Action Unit.
+- **Unknown rule**: If a location-specific process (for example, airport Wi-Fi, hotel deposits, pickup zones, or payment acceptance) has not been confirmed for that provider and context, state that it varies and give the traveler a method to verify it. Do not invent a universal answer.
 
 ## 2. Dataset Purpose
 
