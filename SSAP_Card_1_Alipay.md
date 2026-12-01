@@ -68,23 +68,23 @@ If the merchant refuses, use a physical Visa/Mastercard. The merchant may or may
 
 ## ACTION UNIT: ALIPAY-DEPOSIT-003
 ### TRIGGER
-A hotel asks for a large deposit (e.g., 1,000 - 3,000 RMB).
+A hotel asks you to provide a deposit or card pre-authorization.
 
 ### ACTION
-Hand the front desk your physical Visa/Mastercard for a pre-authorization hold.
+Ask which deposit methods the hotel accepts. If it offers physical-card pre-authorization, ask to use your Visa/Mastercard and confirm the hold amount and release process.
 
 ### PRECONDITION
-Confirm the hotel accepts physical card pre-authorizations.
+Confirm whether the amount is a temporary authorization hold or an actual charge, which payment methods are accepted, and when/how the deposit will be released.
 
 ### RED LINE
-**AVOID** using Alipay or WeChat for large hotel deposits if possible. It may incur the 3% platform fee, and high amounts may occasionally trigger risk-control limits depending on your card issuer.
+**DO NOT** assume a universal deposit threshold, a guaranteed 3% fee, or that every hotel accepts physical-card pre-authorization. The hotel's policy, payment route, and issuer controls may differ.
 
 ### RECOVERY
-If the physical card fails, ask if cash is accepted for the deposit or use a different card.
+If the preferred method is unavailable, ask the hotel to state its accepted alternatives and any fees in advance. Get a receipt or written confirmation of the amount and refund/release conditions.
 
 ### SHOW THIS
-你好，我想用实体信用卡刷预授权交押金，请问可以吗？
-(Hello, I would like to use my physical credit card for a pre-authorization deposit. Is that okay?)
+您好，请问押金可以用实体信用卡做预授权吗？押金金额和预计退还时间是多少？
+(Hello, can I use a physical credit card for a pre-authorization hold? What is the amount and expected release time?)
 
 ---
 
