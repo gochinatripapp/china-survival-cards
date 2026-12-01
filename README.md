@@ -8,6 +8,12 @@
 - **License map:** [LICENSES/README.md](./LICENSES/README.md)
 - **Human First, AI Together:** https://github.com/gochinatripapp/human-first-ai-together
 
+## Production website integrity audit
+
+The production website and structured SSAP corpus must not drift. See [PRODUCTION_WEBSITE_CONTENT_AUDIT.md](./PRODUCTION_WEBSITE_CONTENT_AUDIT.md) for the dated P0 audit of live traveler-facing pages, unsafe legacy claims, replacement principles, and deployment acceptance checks.
+
+**Important:** this audit is not a production-site patch. The website source repository was not available to the connected GitHub integration at the time of review; live HTML remains a separate release task.
+
 ## Project principles
 
 **明明白白消费 — Consume with Complete Clarity**
