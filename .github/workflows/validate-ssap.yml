@@ -11,7 +11,7 @@ on:
     branches:
       - main
     paths:
-      - "SSAP_Card_*.md"
+      - "**/*.md"
       - "scripts/validate_ssap.py"
       - "schemas/**"
       - ".github/workflows/validate-ssap.yml"
