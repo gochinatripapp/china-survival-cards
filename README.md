@@ -49,6 +49,9 @@ These guides are present in the repository as working drafts. They are **not app
 | Departure tax refund | [tax-refund.md](./tax-refund.md) | review_required |
 | eSIM and connectivity | [network-esim.md](./network-esim.md) | review_required |
 | Trip.com booking recovery | [trip-com-guide.md](./trip-com-guide.md) | review_required |
+| Essential app selection | [essential-apps-ecosystem.md](./essential-apps-ecosystem.md) | review_required |
+| Lost passport recovery | [sos-connect.md](./sos-connect.md) | review_required |
+| Amap navigation | [amap-navigation.md](./amap-navigation.md) | review_required |
 
 ## SSAP at a glance
 
