@@ -2,7 +2,7 @@
 id: ssap-cn-zhangjiajie-003
 title: Zhangjiajie Ticket & Entry
 protocol: SSAP
-card_version: "3.2.0"
+card_version: "3.2.1"
 schema_version: "1.0.0"
 license: "LicenseRef-GoChinaTrip-Proprietary"
 language: en
