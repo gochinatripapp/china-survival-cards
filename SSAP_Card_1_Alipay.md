@@ -90,19 +90,19 @@ If the preferred method is unavailable, ask the hotel to state its accepted alte
 
 ## ACTION UNIT: ALIPAY-TRANSFER-004
 ### TRIGGER
-You need to send money to an individual or test your card via a Red Packet.
+You are considering a person-to-person transfer or Red Packet as a way to test a foreign card linked to Alipay or WeChat Pay.
 
 ### ACTION
-Do not attempt personal transfers or Red Packets with a foreign card.
+Do not use a person-to-person transfer or Red Packet as a payment-card test. Foreign-card merchant-payment support does not establish that person-to-person transfers are supported.
 
 ### PRECONDITION
-Foreign cards are restricted from P2P transfers on Alipay/WeChat.
+A foreign card linked for merchant payments may not be eligible for person-to-person transfers or Red Packets; eligibility and restrictions depend on the wallet's current rules and account.
 
 ### RED LINE
 **DO NOT** test your card by sending money to individuals. Attempting to do so may trigger risk-control flags on your account.
 
 ### RECOVERY
-Test your card by making a small purchase at a convenience store (e.g., buying a bottle of water).
+If you need to confirm merchant-payment functionality, use the card for a genuine, low-value purchase at a merchant that accepts the wallet. Do not make an unnecessary purchase solely to test it; keep a physical card or cash backup.
 
 ### SHOW THIS
-(No script needed, this is a platform restriction).
+(No script needed; check the current wallet's supported payment functions.)
