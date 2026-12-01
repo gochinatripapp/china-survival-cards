@@ -1,0 +1,33 @@
+name: Validate SSAP Knowledge Structure
+
+on:
+  pull_request:
+    paths:
+      - "SSAP_Card_*.md"
+      - "scripts/validate_ssap.py"
+      - "schemas/**"
+      - ".github/workflows/validate-ssap.yml"
+  push:
+    branches:
+      - main
+    paths:
+      - "SSAP_Card_*.md"
+      - "scripts/validate_ssap.py"
+      - "schemas/**"
+      - ".github/workflows/validate-ssap.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-ssap:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Validate Action Unit integrity
+        run: python scripts/validate_ssap.py
