@@ -3,6 +3,7 @@ id: ssap-cn-ai-protocol-000
 title: SSAP AI Protocol & Governance
 protocol: SSAP
 card_version: "3.2.0"
+license: "LicenseRef-GoChinaTrip-Proprietary"
 language: en
 ---
 
