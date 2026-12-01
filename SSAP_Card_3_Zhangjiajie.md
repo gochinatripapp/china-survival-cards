@@ -91,4 +91,4 @@ If you have already exited without completing a required reservation, return to 
 (Hello, I have already bought a ticket for today and would like to re-enter after leaving the park. Where can I make the re-entry reservation? Thank you.)
 
 ### EVIDENCE
-- Current park booking notices have described a second-entry time-slot reservation after first entry. The precise timing and channel can change; confirm in the live official booking flow or with gate staff before exiting.
+- Hunan Government reporting confirms that Zhangjiajie National Forest Park has used time-slot / entrance-station reservations and the “张家界一机游” mini-program. The reviewed public notices do not establish a universal separate re-entry rule; verify the current ticket terms and live booking flow before exiting. Sources: https://www.hunan.gov.cn/hnszf/hnyw/szdt/202310/t20231004_30868400.html ; https://www.hunan.gov.cn/hnszf/hnyw/szdt/202505/t20250504_33661134.html
