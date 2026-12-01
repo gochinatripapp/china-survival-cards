@@ -27,13 +27,13 @@ content_status: published
 You need to buy tickets for the Zhangjiajie National Forest Park.
 
 ### ACTION
-Purchase tickets online via the official WeChat Mini-Program (Zhangjiajie Travel Assistant) using your passport details.
+Use the current booking channel linked from the scenic area's official visitor information or ask the ticket office which mini-program is currently authorized. Enter your passport details exactly as requested.
 
 ### PRECONDITION
-Check current peak-season limits (usually requires booking 2-7 days in advance). Ensure your identity details match exactly.
+Check the selected date, entrance station, time slot, ticket type, and current availability in the live booking system. Do not rely on a fixed advance-booking window unless the current system states one.
 
 ### RED LINE
-**DO NOT** buy from scalpers or unofficial websites. **DO NOT** assume you can buy tickets at the gate. It is 100% real-name registration.
+**DO NOT** buy from scalpers or unofficial websites. **DO NOT** assume walk-up tickets or a particular passport-verification route will be available; confirm the current process with the scenic area before travel.
 
 ### RECOVERY
 If tickets are sold out, check alternative dates or visit a different nearby attraction instead of trying to sneak in.
@@ -43,7 +43,7 @@ If tickets are sold out, check alternative dates or visit a different nearby att
 (Hello, I would like to reserve a ticket for Zhangjiajie National Forest Park using my foreign passport. Which official channel should I use? Thank you.)
 
 ### EVIDENCE
-- Official Notice, Sept 2026: Advance reservation required for first entry and re-entry.
+- Hunan Provincial Government reporting describes the park's time-slot / entrance-station reservation process and the “张家界一机游” mini-program. Check the current live booking channel for today's rules: https://www.hunan.gov.cn/hnszf/hnyw/szdt/202310/t20231004_30868400.html
 
 ---
 
@@ -52,17 +52,17 @@ If tickets are sold out, check alternative dates or visit a different nearby att
 You arrive at the Wulingyuan gate with your passport and booking.
 
 ### ACTION
-Attempt to scan your passport at the automated turnstiles first.
+Present the same physical passport used for the booking at the entrance. If the automated reader accepts it, proceed; if it rejects it, stop and ask staff for the staffed/manual verification point.
 
 ### PRECONDITION
 Ensure your physical passport matches the booking name exactly.
 
 ### RED LINE
 **DO NOT** force the turnstile if it rejects the passport or displays an error. **DO NOT** argue with gate staff. 
-If the automated gate fails, you MUST use the designated Manual Verification Channel (人工通道).
+If the automated gate fails, ask staff where foreign-passport/manual verification is currently handled. Do not assume every entrance has an identically marked or staffed lane.
 
 ### RECOVERY
-If you cannot find the manual channel, show your passport and booking QR code to any staff member in uniform and ask for assistance.
+If you cannot locate the staffed verification point, show your physical passport and booking confirmation to the official ticket-office or gate staff and ask them to direct you. Do not follow an unofficial tout.
 
 ### SHOW THIS
 你好，我的护照无法通过自动闸机，请问人工通道在哪里？
@@ -75,20 +75,20 @@ If you cannot find the manual channel, show your passport and booking QR code to
 You plan to leave the park during the day and re-enter.
 
 ### ACTION
-Complete a **separate re-entry reservation** in the mini-program before leaving the gate.
+Before exiting, ask gate staff or check the current booking mini-program whether a second-entry time slot must be reserved. If the system requires it, complete the reservation shown there before leaving the controlled area.
 
 ### PRECONDITION
-Check the validity of your multi-day pass, specific re-entry rules, and time slots.
+Confirm that your ticket type allows another entry, the eligible date, entrance station, time slot, and any required reservation step.
 
 ### RED LINE
-**DO NOT** assume a multi-day ticket allows unrestricted re-entry without a new booking. **DO NOT** assume yesterday's booking works for today.
+**DO NOT** assume a multi-day ticket allows unrestricted re-entry or that a previous day's booking remains valid. Follow the current ticket terms and the booking system's displayed instructions.
 
 ### RECOVERY
-If you forget, go to the ticket office at the gate with your passport and booking history to ask for manual re-activation.
+If you have already exited without completing a required reservation, return to the official ticket office or staffed gate point with your passport and booking record. Ask whether a same-day slot remains; re-entry is not guaranteed.
 
 ### SHOW THIS
 您好，我今天已经购买了门票，离园后还想再次入园。请问需要在哪里办理再次入园预约？谢谢！
 (Hello, I have already bought a ticket for today and would like to re-enter after leaving the park. Where can I make the re-entry reservation? Thank you.)
 
 ### EVIDENCE
-- Official Notice: Separate re-entry reservation required.
+- Current park booking notices have described a second-entry time-slot reservation after first entry. The precise timing and channel can change; confirm in the live official booking flow or with gate staff before exiting.
