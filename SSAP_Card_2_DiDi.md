@@ -92,16 +92,16 @@ If the car is wrong, step back to a safe area. Use the app to contact the driver
 Your phone rings, and it is the DiDi driver calling you.
 
 ### ACTION
-Do not attempt to speak English. Let it ring or decline the call.
+If you can, answer briefly to identify the pickup issue; do not rely on spoken English being understood. Then use the in-app text chat and its translation feature where available.
 
 ### PRECONDITION
-Open the DiDi in-app chat feature.
+Open the DiDi in-app chat. The current DiDi China app listing describes bilingual English-Chinese messaging, but feature availability can depend on the app version and account.
 
 ### RED LINE
-**DO NOT** try to explain your location over the phone in English. It causes panic and drivers often cancel.
+**DO NOT** assume the driver speaks English or that in-app translation is available in every app version. Keep the message short and specific; do not send sensitive account or payment codes.
 
 ### RECOVERY
-Type in the in-app chat: "I am at the pin. I am wearing a [Color] shirt." The app auto-translates. If they keep calling, you can answer and loudly say "Hello! I am at the pin!" then hang up.
+Send a short message with your exact pickup point, a nearby landmark, and clothing description. If chat or translation is unavailable, show the Chinese script below to airport/hotel staff or ask them to help communicate. Re-check that you are standing at the app's pickup pin.
 
 ### SHOW THIS
 师傅您好，我不会说中文。麻烦您通过滴滴软件发文字消息联系我，谢谢！
@@ -111,23 +111,23 @@ Type in the in-app chat: "I am at the pin. I am wearing a [Color] shirt." The ap
 
 ## ACTION UNIT: DIDI-PIN-005
 ### TRIGGER
-The driver asks for a verification code after you are seated.
+The driver asks for a code before the trip starts or after you are seated.
 
 ### ACTION
-Provide the last 4 digits of your phone number if requested for ride verification.
+Only provide a trip-specific ride PIN displayed by the DiDi app for this active booking, and only when the app's ride-verification flow calls for it.
 
 ### PRECONDITION
-Confirm you are inside the car and the trip has started.
+Match the vehicle and license plate first. Check the app's current ride-verification prompt and follow only that trip-specific instruction.
 
 ### RED LINE
-**NEVER** share an SMS login code, account password, or payment verification code with the driver. They only need the ride PIN or last 4 digits of your phone number.
+**NEVER** share an SMS login OTP, account password, or payment/bank verification code. Do not assume the last four digits of your phone number are a universal ride PIN; follow only the active trip's in-app instruction.
 
 ### RECOVERY
-If the driver insists on an SMS code, refuse, get out of the car, and report them via the app.
+If the driver asks for an SMS login or payment code, refuse. Do not start the trip; move to a safe public place and contact DiDi support through the app.
 
 ### SHOW THIS
-我不能提供短信验证码，只能提供行程尾号。如果您需要，我们可以现在取消订单。
-(I cannot provide SMS verification codes, only the trip PIN. If you need it, we can cancel the order now.)
+我不能提供短信登录验证码或支付验证码。请按照滴滴订单页面显示的行程验证方式操作。
+(I cannot provide SMS login or payment verification codes. Please follow the trip-verification method shown in the DiDi order screen.)
 
 ---
 
