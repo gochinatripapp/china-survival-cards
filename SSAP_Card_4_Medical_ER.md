@@ -74,17 +74,17 @@ If you reach the wrong entrance or the facility cannot treat the condition, ask 
 You are inside the ER and have been triaged.
 
 ### ACTION
-Follow the standard "Pay-First" loop: Register & Pay -> See Doctor -> Pay for Tests -> Take Tests -> Pay for Medicine -> Get Medicine.
+For routine, non-life-threatening care, follow the registration, triage, consultation, test, and payment steps instructed by that hospital. The order and payment workflow vary by facility and clinical urgency.
 
 ### PRECONDITION
 Keep your passport with you at all times.
 
 ### RED LINE
-**LIFE-SAFETY EXCEPTION:** If you are experiencing a life-threatening emergency, DO NOT let payment, insurance paperwork, or lack of cash delay emergency assessment. Hospitals must stabilize you first.
-**ADMINISTRATIVE RULE:** For non-life-threatening issues, do not expect to receive routine treatment or medication before paying. **DO NOT** leave without asking for the **Fapiao (发票)**.
+**LIFE-SAFETY PRIORITY:** If symptoms may be life-threatening, call 120 or alert emergency staff immediately. Do not delay seeking emergency help to resolve payment or insurance paperwork; tell staff about any payment difficulty and follow their emergency instructions.
+**ADMINISTRATIVE CAUTION:** Do not assume every hospital uses the same pay-first sequence or that all routine tests/medicines are provided before payment. Ask when payment is due and request the official receipt / **Fapiao (发票)** for charges.
 
 ### RECOVERY
-If you do not understand the doctor, ask them to write it down. If you lack cash, ask the triage nurse for help.
+If you do not understand the doctor, ask them to write it down or use a translation aid. If you lack cash or cannot use the available payment method, tell the triage desk and ask what alternatives are available.
 
 ### SHOW THIS
 我是外国人。请让我确认一下，接下来是需要先去缴费吗？
