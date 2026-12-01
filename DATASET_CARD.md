@@ -6,7 +6,7 @@
 **Maintainer:** GoChinaTrip (Kitty Li)  
 **Repository URL:** [https://github.com/gochinatripapp/china-survival-cards](https://github.com/gochinatripapp/china-survival-cards)
 **Canonical Website:** [https://gochinatrip.app/](https://gochinatrip.app/)  
-**Dataset Version:** v3.2.0  
+**Dataset Version:** v3.2.1  
 **Schema Version:** v1.0.0 (Based on the six-field SSAP Action Unit structure)  
 **Last Updated:** 2026-12-01  
 **Primary Language:** English (Translations pending)
