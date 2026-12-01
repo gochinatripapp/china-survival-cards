@@ -65,7 +65,7 @@ If you reach the wrong entrance or the facility cannot treat the condition, ask 
 (Hello, I need emergency care. I am a foreign visitor, and this is my passport. Where can I register for the emergency department? Thank you.)
 
 ### EVIDENCE
-- Hunan Government's English medical-care guidance (published 2026-08-06) says emergency departments operate 24/7 in Hunan and notes that the 120 line does not provide multilingual service there. This is Hunan-specific; confirm local arrangements elsewhere: https://enghunan.gov.cn/hneng/Services/Live/Community/MedicalCare2018/202608/t20260806_34040994.html
+- 120 is the national medical emergency number. The National Health Commission's public health guidance says to call 120 for life-threatening symptoms such as chest pain, loss of consciousness, and breathing difficulty, and to provide the precise address, symptoms, and callback number. Source: https://www.nhc.gov.cn/xcs/c100123/202404/c30d31cb877749ce94ce23d2c55ad973/files/1733220375762_77083.pdf (page 48). This does not establish local hospital outpatient hours or multilingual call support; confirm those locally.
 
 ---
 
