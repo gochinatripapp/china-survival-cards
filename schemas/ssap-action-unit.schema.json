@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gochinatrip.app/schemas/ssap-action-unit.schema.json",
+  "title": "GoChinaTrip SSAP Action Unit",
+  "description": "A complete, indivisible operational instruction. Safety constraints must remain attached to the action they govern.",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "unit_id",
+    "trigger",
+    "action",
+    "precondition",
+    "red_line",
+    "recovery",
+    "show_this"
+  ],
+  "properties": {
+    "unit_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Z0-9][A-Z0-9-]+$"
+    },
+    "trigger": { "type": "string", "minLength": 1 },
+    "action": { "type": "string", "minLength": 1 },
+    "precondition": { "type": "string", "minLength": 1 },
+    "red_line": { "type": "string", "minLength": 1 },
+    "recovery": { "type": "string", "minLength": 1 },
+    "show_this": { "type": "string", "minLength": 1 },
+    "evidence": { "type": "string" },
+    "scope": { "type": "string" },
+    "limitations": { "type": "string" },
+    "source": { "type": "string" }
+  }
+}

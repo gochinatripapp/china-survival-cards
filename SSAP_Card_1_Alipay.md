@@ -2,7 +2,9 @@
 id: ssap-cn-alipay-001
 title: Alipay Counter Rescue
 protocol: SSAP
-card_version: "3.2.0"
+card_version: "3.2.1"
+schema_version: "1.0.0"
+license: "LicenseRef-GoChinaTrip-Proprietary"
 language: en
 jurisdiction: CN-mainland
 topic: [alipay, payments, foreign-card, fees]
@@ -66,41 +68,41 @@ If the merchant refuses, use a physical Visa/Mastercard. The merchant may or may
 
 ## ACTION UNIT: ALIPAY-DEPOSIT-003
 ### TRIGGER
-A hotel asks for a large deposit (e.g., 1,000 - 3,000 RMB).
+A hotel asks you to provide a deposit or card pre-authorization.
 
 ### ACTION
-Hand the front desk your physical Visa/Mastercard for a pre-authorization hold.
+Ask which deposit methods the hotel accepts. If it offers physical-card pre-authorization, ask to use your Visa/Mastercard and confirm the hold amount and release process.
 
 ### PRECONDITION
-Confirm the hotel accepts physical card pre-authorizations.
+Confirm whether the amount is a temporary authorization hold or an actual charge, which payment methods are accepted, and when/how the deposit will be released.
 
 ### RED LINE
-**AVOID** using Alipay or WeChat for large hotel deposits if possible. It may incur the 3% platform fee, and high amounts may occasionally trigger risk-control limits depending on your card issuer.
+**DO NOT** assume a universal deposit threshold, a guaranteed 3% fee, or that every hotel accepts physical-card pre-authorization. The hotel's policy, payment route, and issuer controls may differ.
 
 ### RECOVERY
-If the physical card fails, ask if cash is accepted for the deposit or use a different card.
+If the preferred method is unavailable, ask the hotel to state its accepted alternatives and any fees in advance. Get a receipt or written confirmation of the amount and refund/release conditions.
 
 ### SHOW THIS
-你好，我想用实体信用卡刷预授权交押金，请问可以吗？
-(Hello, I would like to use my physical credit card for a pre-authorization deposit. Is that okay?)
+您好，请问押金可以用实体信用卡做预授权吗？押金金额和预计退还时间是多少？
+(Hello, can I use a physical credit card for a pre-authorization hold? What is the amount and expected release time?)
 
 ---
 
 ## ACTION UNIT: ALIPAY-TRANSFER-004
 ### TRIGGER
-You need to send money to an individual or test your card via a Red Packet.
+You are considering a person-to-person transfer or Red Packet as a way to test a foreign card linked to Alipay or WeChat Pay.
 
 ### ACTION
-Do not attempt personal transfers or Red Packets with a foreign card.
+Do not use a person-to-person transfer or Red Packet as a payment-card test. Foreign-card merchant-payment support does not establish that person-to-person transfers are supported.
 
 ### PRECONDITION
-Foreign cards are restricted from P2P transfers on Alipay/WeChat.
+A foreign card linked for merchant payments may not be eligible for person-to-person transfers or Red Packets; eligibility and restrictions depend on the wallet's current rules and account.
 
 ### RED LINE
 **DO NOT** test your card by sending money to individuals. Attempting to do so may trigger risk-control flags on your account.
 
 ### RECOVERY
-Test your card by making a small purchase at a convenience store (e.g., buying a bottle of water).
+If you need to confirm merchant-payment functionality, use the card for a genuine, low-value purchase at a merchant that accepts the wallet. Do not make an unnecessary purchase solely to test it; keep a physical card or cash backup.
 
 ### SHOW THIS
-(No script needed, this is a platform restriction).
+(No script needed; check the current wallet's supported payment functions.)
