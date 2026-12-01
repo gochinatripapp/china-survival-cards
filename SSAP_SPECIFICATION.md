@@ -89,8 +89,20 @@ Use ISO 8601 dates for `last_verified`. Do not mark content as verified unless a
 4. **Dignity First:** explain trade-offs without pressure, blame, or humiliation.
 5. **No false certainty:** distinguish rules, observations, recommendations, and unknowns.
 
-## 8. License notice
+## 8. License
 
-The protocol specification is part of the GoChinaTrip repository's published documentation. Its reuse is subject to the repository's applicable license notice and any separate written commercial permission published by GoChinaTrip. Do not interpret “open protocol” as a grant of unrestricted commercial rights.
+**SPDX-License-Identifier:** CC-BY-NC-SA-4.0
 
-The dataset card is the authoritative place to read the dataset's declared license and commercial-use conditions. If any repository license notices conflict, treat the scope as unresolved and obtain written clarification from the maintainer before reuse.
+The original text, structure, and documentation of this specification are
+licensed under **CC BY-NC-SA 4.0**. Non-commercial sharing and adaptation are
+permitted with attribution and under the same license. Commercial use requires
+separate prior written permission from GoChinaTrip.
+
+This specification license does **not** extend to the SSAP knowledge cards,
+which are separately protected under the GoChinaTrip proprietary rights notice.
+It also does not grant rights to trademarks, logos, website content, or
+third-party materials.
+
+See [LICENSES/README.md](./LICENSES/README.md) for the repository-wide license
+map and [LICENSES/PROTOCOL-CC-BY-NC-SA-4.0.md](./LICENSES/PROTOCOL-CC-BY-NC-SA-4.0.md)
+for the scope notice.
