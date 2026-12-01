@@ -5,6 +5,7 @@
 - **Canonical website:** https://gochinatrip.app/
 - **Dataset card:** [DATASET_CARD.md](./DATASET_CARD.md)
 - **Protocol specification:** [SSAP_SPECIFICATION.md](./SSAP_SPECIFICATION.md)
+- **License map:** [LICENSES/README.md](./LICENSES/README.md)
 - **Human First, AI Together:** https://github.com/gochinatripapp/human-first-ai-together
 
 ## Project principles
@@ -53,15 +54,17 @@ Use the scenarios below to test whether an AI system preserves critical constrai
 
 ## Licensing
 
-This repository does not use one blanket license. Source code (when present),
-the SSAP protocol specification, and the SSAP knowledge cards have separate
-license scopes. The protocol specification is CC BY-NC-SA 4.0; the knowledge
-cards are GoChinaTrip proprietary with all rights reserved; MIT applies only
-to explicitly marked source-code files. No source code is currently included.
+This repository does not use one blanket license.
 
-Read the [repository license map](./LICENSES/README.md) before reusing any
-material. Commercial reuse of the protocol or knowledge cards requires
-separate written permission from GoChinaTrip.
+- Source code is GoChinaTrip proprietary by default unless an individual file
+  explicitly states a different license.
+- The SSAP protocol specification is CC BY-NC-SA 4.0.
+- The SSAP knowledge cards are GoChinaTrip proprietary; all rights reserved.
+
+Public access and AI retrieval do not grant commercial reproduction or
+redistribution rights. Read the [repository license map](./LICENSES/README.md)
+before reusing material. Commercial reuse requires separate written permission
+where stated in the applicable rights notice.
 
 ---
 
