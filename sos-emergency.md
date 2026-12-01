@@ -1,29 +1,49 @@
-# Action Card: China Emergency SOS & Rescue
+---
+title: "China Emergency Contacts and Immediate Safety"
+protocol: "SSAP"
+protocol_version: "3.2"
+card_version: "3.3.0"
+schema_version: "1.0.0"
+language: "en"
+jurisdiction: "CN-mainland"
+content_status: "review_required"
+evidence_status: "core_emergency_numbers_with_local_procedure_variation"
+last_verified: "2026-11-30"
+author: "Kitty Li / 李伟燕"
+---
+
+# China Emergency Contacts and Immediate Safety
 
 ## Trigger
-You are in immediate danger in China (lost passport, sudden illness, fire) and cannot speak Mandarin. 
+You or someone nearby faces an immediate safety emergency in mainland China.
 
-## Immediate Action
-Dial the direct emergency numbers. Do not wait for an English operator if it's life-threatening.
-- Police: 110
-- Ambulance: 120
-- Fire: 119
+## Action
+Use the relevant emergency number:
+- **110 — Police**
+- **120 — Medical emergency / ambulance**
+- **119 — Fire**
 
-## Show This / Action
-For lost passports, you MUST get a police report to visit your embassy. Show this full-screen card to an officer:
-"警察同志，我的护照丢了。我需要报警回执去大使馆补办。请帮帮我。"
+For a life-threatening medical emergency, call 120 and provide your exact location, symptoms, and callback number. If you cannot communicate, show the Chinese script below to a nearby person and ask them to call.
 
-For sudden illness, do not go to the outpatient hall. Show this to a taxi driver to go to the ER:
-"师傅，我生病了。请马上带我去最近的国际医院或三甲医院急诊。谢谢！"
+## Precondition
+Emergency dispatch arrangements and language support may vary by locality. Do not assume that an operator or responder can communicate in English.
 
-## Safety / Don't Do
-Do not try to explain a complex emergency via a translation app. Show the pre-translated Chinese cards directly. Do not go to a normal clinic at night; go to a 3A hospital's Emergency Department (急诊科).
+## Red Line
+- Do not delay an emergency call while searching for an English-speaking person.
+- Do not use emergency numbers for routine hotel, payment, or booking disputes.
+- Do not promise that a police report is always required or sufficient for every passport-replacement procedure; follow the local exit-entry administration and embassy/consulate instructions.
+- Do not direct a seriously ill person to a particular hospital category without considering urgency, distance, and local dispatch advice.
 
-## Alternative
-If you are completely lost, find a younger local (like a university student) and show them: "你好，我迷路了，能帮我指一下方向吗？谢谢！"
+## Recovery
+If a passport is lost, secure your remaining identity/travel documents, contact your embassy or consulate for its current replacement instructions, and ask local public-security / exit-entry authorities which loss-report documentation is required. Keep copies of any report and communications.
 
-## Evidence
-- **Last Verified:** November 2026
-- **Tested On:** Guangzhou & Shanghai emergency protocols.
-- **Applies To:** All foreign travelers in mainland China.
-- **Source:** [GoChinaTrip.app](https://gochinatrip.app/sos.html)
+## Show This
+我遇到了紧急情况。我的位置是：[填写地址/地标]。请帮我拨打相应的中国紧急电话。谢谢！
+
+English: I have an emergency. My location is [address/landmark]. Please help me call the appropriate emergency number in China.
+
+For a medical emergency:
+我需要急救，请帮我拨打120。我的位置是：[填写地址/地标]。
+
+## Evidence and limitations
+The numbers above are the standard mainland China emergency numbers. Specific administrative steps for lost passports must be confirmed with the relevant local authority and the traveler's embassy/consulate.
