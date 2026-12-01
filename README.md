@@ -29,6 +29,27 @@ The following files exist in this repository and declare `content_status: publis
 
 Card-level metadata is the source of truth for each card's version, evidence grade, verification date, and publication status. The README is an index; it intentionally does not duplicate card bodies.
 
+## Supplementary traveler guides — review required
+
+These guides are present in the repository as working drafts. They are **not approved for production publication** until their operational claims, local scope, evidence, and traveler-facing scripts have completed review.
+
+| Guide | File | Status |
+|---|---|---|
+| Hotel check-in, refusal and deposits | [hotel-guide.md](./hotel-guide.md) | draft |
+| Railway travel and 12306 catering | [train-guide.md](./train-guide.md) | draft |
+| Airport arrival, Wi-Fi and pickup | [airport-arrival.md](./airport-arrival.md) | review_required |
+| WeChat registration and payment | [wechat-guide.md](./wechat-guide.md) | review_required |
+| DiDi pickup and driver communication | [didi-guide.md](./didi-guide.md) | review_required |
+| Medical emergency navigation | [health-sos.md](./health-sos.md) | review_required |
+| Emergency contacts and lost passport | [sos-emergency.md](./sos-emergency.md) | review_required |
+| Zhangjiajie passport booking and entry | [zhangjiajie-guide.md](./zhangjiajie-guide.md) | review_required |
+| Foreigner arrival card | [arrival-customs.md](./arrival-customs.md) | review_required |
+| 240-hour visa-free transit | [transit-visa.md](./transit-visa.md) | review_required |
+| Airport layover and local services | [airport-transit.md](./airport-transit.md) | review_required |
+| Departure tax refund | [tax-refund.md](./tax-refund.md) | review_required |
+| eSIM and connectivity | [network-esim.md](./network-esim.md) | review_required |
+| Trip.com booking recovery | [trip-com-guide.md](./trip-com-guide.md) | review_required |
+
 ## SSAP at a glance
 
 SSAP organizes operational guidance into self-contained **Action Units**. Each unit binds the situation, executable action, conditions, boundaries, fallback, and any displayable local-language script.
