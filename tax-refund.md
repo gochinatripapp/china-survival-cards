@@ -32,10 +32,10 @@ You are an overseas visitor who bought goods in mainland China and want to claim
 ## Precondition
 The State Taxation Administration's published guidance states the RMB 200 same-store, same-day threshold, unused/ unconsumed goods condition, 90-day purchase-to-departure period, and requirement that the goods be carried by the visitor or checked as their luggage.
 
-Eligibility also depends on the visitor's status, length of stay, participating store, eligible goods, and applicable departure port.
+Eligibility also depends on visitor status and residence duration: overseas visitors generally must have stayed in mainland China no more than 183 consecutive days before departure. The participating store, eligible goods, and designated departure port must also meet the scheme requirements.
 
 ## Red Line
-- Do not promise an 11% refund on every purchase. The effective refund rate depends on the applicable VAT rate, goods, and service fees.
+- Do not promise an 11% refund on every purchase. The applicable rate depends on the goods' VAT category and refund rules; service or handling fees may affect the amount actually received.
 - Do not claim every shop can issue a tax refund. The store must participate in the tax-refund scheme.
 - Do not claim that every kiosk rejection means the traveller must use a particular counter name or procedure.
 - Do not tell travellers to hand over goods or passport to an unofficial intermediary.
@@ -62,4 +62,9 @@ State Taxation Administration, “New Departure Tax Refund Policy for Better Chi
 https://www.chinatax.gov.cn/eng/c101269/c5250095/content.html
 
 ## Limitations
-Refund rates, payment channels, store participation, customs inspection selection, and airport processing order may vary. Confirm the current process with the participating store and departure port. This guide does not replace the store's official refund form or customs decision.
+Refund rates, payment channels, store participation, customs inspection selection, and airport processing order may vary. For example, Shanghai's municipal guidance published in November 2026 describes an 11% or 8% applicable refund rate less a 2% handling fee, resulting generally in 9% or 6% of the eligible invoice amount. Treat that calculation as Shanghai's published guidance and confirm the amount shown by the actual refund agency; do not assume every port uses an identical payment option or processing sequence. Confirm the current process with the participating store and departure port. This guide does not replace the store's official refund form or customs decision.
+
+
+### Additional local example — Shanghai (not a nationwide airport procedure)
+Shanghai Municipal Government's departure tax refund guide, updated 17 November 2026, states that purchases under RMB 10,000 are subject to random customs inspection, while applications of RMB 10,000 or more are inspected individually. It also describes refund settlement in RMB and Shanghai-specific payment options. These details must not be copied as a universal rule for every departure port.
+Source: https://english.shanghai.gov.cn/en-Individuals-ShoppingandTaxRefund-Departuretaxrefund/20260813/469b30ac4ff348b8ac3a1259f0e12d23.html
