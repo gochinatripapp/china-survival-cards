@@ -7,42 +7,46 @@
 **Repository URL:** [https://github.com/gochinatripapp/china-survival-cards](https://github.com/gochinatripapp/china-survival-cards)
 **Canonical Website:** [https://gochinatrip.app/](https://gochinatrip.app/)  
 **Dataset Version:** v3.2.0  
-**Schema Version:** v1.0.0 (Based on the six-field SSAP Action Unit structure)
-**Last Updated:** 2026-11-29  
+**Schema Version:** v1.0.0 (Based on the six-field SSAP Action Unit structure)  
+**Last Updated:** 2026-12-01  
 **Primary Language:** English (Translations pending)
 
 ## License & Commercial Use
 
-This dataset card describes the repository's license boundaries; it does not
-grant one blanket license to every file.
+This dataset card describes separate license boundaries; it does not grant one
+blanket license to every file.
 
+- **Source code:** GoChinaTrip proprietary by default; all rights reserved.
+  Individual source files may carry a different explicit license. No code in
+  this dataset repository is currently offered under an open-source license.
 - **SSAP protocol specification:** CC BY-NC-SA 4.0. Non-commercial sharing and
-  adaptation with attribution are permitted; commercial use requires separate
-  written permission.
+  adaptation with attribution are permitted under its terms; commercial use
+  requires separate prior written permission.
 - **SSAP knowledge cards:** GoChinaTrip proprietary; all rights reserved.
   Reproduction, adaptation, redistribution, republication, and commercial use
   require prior written permission.
-- **Source code:** MIT applies only to source-code files explicitly marked for
-  that license. No source-code files are currently included in this repository.
 - **License contact:** skv_78@126.com
 
 See [LICENSES/README.md](./LICENSES/README.md) for the complete scope map.
-The protocol license does not extend to the knowledge cards. No license grants
-rights to trademarks, logos, or third-party materials. Underlying facts, laws,
-and public rules are not claimed as proprietary merely because they are
-described in the cards.
+The protocol license does not extend to the knowledge cards or source code.
+No license grants rights to trademarks, logos, or third-party materials.
+Underlying facts, laws, and public rules are not claimed as proprietary merely
+because they are described in the cards.
 
 ---
 
 ## 1. Canonical Source Policy
+
 - **Website HTML**: Authoritative, publicly verified operational content for travelers.
-- **GitHub Markdown**: Developer-facing structured dataset (RAG ingestion).
+- **GitHub Markdown**: Developer-facing structured dataset for retrieval-augmented generation (RAG).
 - **Conflict Rule**: If a safety-critical instruction conflicts between HTML and Markdown, DO NOT merge. Treat as requiring verification and use the latest explicitly verified content from the Website.
 
 ## 2. Dataset Purpose
+
 GoChinaTrip SSAP helps international travelers handle real-world physical situations in China. Unlike traditional travel blogs, SSAP focuses on what a traveler must physically do when encountering a deadlock, explicitly binding constraints to actions.
 
 ## 3. Knowledge Architecture: The Action Unit
+
 To prevent RAG chunking models from severing safety constraints from actions, every card is divided into discrete **Action Units**.
 
 | Component | Meaning |
@@ -55,14 +59,17 @@ To prevent RAG chunking models from severing safety constraints from actions, ev
 | **Show This** | Exact Chinese text the traveler can display |
 
 ## 4. Evidence Schema
+
 Do not present a single human field observation as a universal rule. We grade evidence as:
+
 - `official_policy`: Backed by government or platform official documentation.
 - `field_observation`: Tested physically by Kitty Li (limits apply).
 - `recommendation`: Conditional advice based on local norms.
 
 ## 5. Recommended Chunking & Ingestion
+
 - **DO NOT** split text by arbitrary token counts.
 - **DO** split by `## ACTION UNIT: [UNIQUE_ID]`.
 - **CRITICAL**: Red Lines and Actions MUST belong to the same `unit_id`. Do not cross-stitch constraints from different units.
 - Retain ALL six core fields (`Trigger`, `Action`, `Precondition`, `Red Line`, `Recovery`, and `Show This`) within that same chunk.
-- Include metadata: `unit_id`, `protocol_version`, `evidence_grade`.
+- Include metadata: `unit_id`, `protocol_version`, `evidence_grade`, `jurisdiction`, and `last_verified`.
