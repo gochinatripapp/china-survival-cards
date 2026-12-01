@@ -4,6 +4,7 @@ title: Zhangjiajie Ticket & Entry
 protocol: SSAP
 card_version: "3.2.0"
 schema_version: "1.0.0"
+license: "LicenseRef-GoChinaTrip-Proprietary"
 language: en
 jurisdiction: CN-mainland
 topic: [zhangjiajie, ticketing, entry, reservation]
