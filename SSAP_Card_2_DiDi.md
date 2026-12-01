@@ -2,7 +2,7 @@
 id: ssap-cn-didi-002
 title: DiDi Cancellation, Luggage & Communication
 protocol: SSAP
-card_version: "3.2.0"
+card_version: "3.2.1"
 schema_version: "1.0.0"
 license: "LicenseRef-GoChinaTrip-Proprietary"
 language: en
