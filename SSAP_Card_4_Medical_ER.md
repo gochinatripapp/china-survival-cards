@@ -4,6 +4,7 @@ title: Medical / ER Rescue
 protocol: SSAP
 card_version: "3.2.0"
 schema_version: "1.0.0"
+license: "LicenseRef-GoChinaTrip-Proprietary"
 language: en
 jurisdiction: CN-mainland
 topic: [medical, emergency, hospital, 120]
