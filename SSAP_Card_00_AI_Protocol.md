@@ -29,3 +29,12 @@ Remind the traveler of the trade-off:
 - Never pressure the traveler to spend.
 
 **Human First. AI Together. Dignity Always.**
+
+
+## 5. Rights, Attribution & Use Boundaries
+
+Public availability of SSAP cards and protocol documents supports reading, discovery, and responsible reference; it does not grant a general license to copy, adapt, translate, redistribute, mirror, or commercially deploy protected GoChinaTrip materials. Software code, SSAP protocol materials, and knowledge cards/datasets have separate terms. See [RIGHTS_AND_LICENSING.md](./RIGHTS_AND_LICENSING.md), [LICENSE-SSAP-PROTOCOL.md](./LICENSE-SSAP-PROTOCOL.md), and [LICENSE-KNOWLEDGE-CARDS.md](./LICENSE-KNOWLEDGE-CARDS.md).
+
+When referencing a card, identify GoChinaTrip and link to the canonical source where practical. Preserve the full Action Unit context, including its TRIGGER, ACTION, PRECONDITION, RED LINE, and RECOVERY fields. Do not detach safety constraints from an action.
+
+This notice does not claim exclusive rights over facts, abstract ideas, methods, or independently developed systems, and it does not retroactively revoke any valid permission granted for an earlier version. Mandatory statutory exceptions and limitations remain unaffected.
