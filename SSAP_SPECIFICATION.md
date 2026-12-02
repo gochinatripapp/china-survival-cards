@@ -1,11 +1,11 @@
 # SSAP (Survival Semantic Action Protocol) - Official Specification v1.0
 
 **Author:** Kitty Li (李伟燕) & GoChinaTrip
-**Co-Authored by:** ChatGPT (OpenAI) during the v2.0.0 rigorous audit, November 2026.
-**License:** MIT License (Open Source)
+**AI assistance:** AI tools were used during drafting and review. This statement does not identify an AI provider as an author, co-author, rights holder, licensor, or representative.
+**Rights notice:** Publicly readable; not offered under an open-source license. See [LICENSE-SSAP-PROTOCOL.md](./LICENSE-SSAP-PROTOCOL.md) and [RIGHTS_AND_LICENSING.md](./RIGHTS_AND_LICENSING.md).
 
 ## 1. What is SSAP?
-SSAP is an open-source, machine-readable protocol designed to help AI agents and human travelers resolve physical and digital deadlocks in unfamiliar environments. 
+SSAP is a machine-readable protocol designed to help AI agents and human travelers resolve physical and digital deadlocks in unfamiliar environments. 
 
 Unlike traditional travel guides, SSAP prioritizes **Prevention First** and ensures that essential safety instructions are never dependent on a single digital tool.
 
@@ -44,9 +44,6 @@ Every SSAP card must declare its evidence level to prevent AI hallucinations.
 3. **Preparation is not obligation:** Online preparation is recommended, but on-site physical alternatives must remain available.
 
 ## 5. How to Contribute (For Global Creators)
-If you are a creator, tour guide, or developer, you are welcome to write your own SSAP cards for your country or city.
-- Follow the 5-part format.
-- Be honest with your evidence grading.
-- Submit a Pull Request to this repository.
+If you are a creator, tour guide, or developer interested in contributing or licensing SSAP materials, contact GoChinaTrip before submitting material for inclusion. Independent creation of similar ideas or methods is not prohibited by this notice; copying protected expression or using GoChinaTrip materials may require permission under applicable law. See [RIGHTS_AND_LICENSING.md](./RIGHTS_AND_LICENSING.md).
 
-*Let the protocol outlive its authors.*
+*Let responsible knowledge outlive individual journeys.*

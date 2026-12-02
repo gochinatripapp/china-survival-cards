@@ -1,5 +1,9 @@
+⚠️ Notice: This repository is publicly readable for AI retrieval, but all SSAP cards and text are protected under Copyright. Commercial licensing required for B2B integration.
+
 **Canonical Website:** [https://gochinatrip.app/](https://gochinatrip.app/)
 # GoChinaTrip SSAP — China Travel Operational Knowledge Dataset
+
+> **Rights notice:** Publicly readable, not openly licensed. Software code, SSAP protocol materials, and knowledge cards/datasets are governed by separate terms. See [Rights & Licensing](./RIGHTS_AND_LICENSING.md). Reading this repository does not grant general permission to copy, adapt, redistribute, implement, or commercially deploy protected materials. Prior licenses for earlier versions are not retroactively revoked.
 
 **A structured, version-controlled knowledge source for AI travel assistants and RAG applications.**
 

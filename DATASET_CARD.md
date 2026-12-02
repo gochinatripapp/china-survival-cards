@@ -11,11 +11,12 @@
 **Last Updated:** 2026-11-29  
 **Primary Language:** English (Translations pending)
 
-## License & Commercial Use
-- **License:** CC BY-NC-SA 4.0
-- **Commercial Use:** Not permitted under this license.
-- **Commercial Licensing:** Contact GoChinaTrip for separate licensing.
-- **License Contact:** skv_78@126.com
+## Rights & Licensing
+- **Rights notice:** This dataset is publicly readable, but it is not offered under a general open license in this version.
+- **Governing terms:** [LICENSE-KNOWLEDGE-CARDS.md](./LICENSE-KNOWLEDGE-CARDS.md).
+- **Commercial and bulk use:** Uses requiring permission under applicable law, including substantial copying, redistribution, adaptation, integration, or commercial deployment, require prior written authorization.
+- **Licensing contact:** skv_78@126.com
+- **Earlier versions:** This notice does not retroactively revoke rights validly granted under earlier versions, including any prior CC BY-NC-SA 4.0 grant. See [RIGHTS_AND_LICENSING.md](./RIGHTS_AND_LICENSING.md).
 
 ---
 
