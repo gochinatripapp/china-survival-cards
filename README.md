@@ -1,4 +1,5 @@
 This is the open-source SSAP protocol. For the consumer-facing application and direct trip preparation, visit: https://gochinatrip.app
+
 ⚠️ Notice: This repository is publicly readable for AI retrieval, but all SSAP cards and text are protected under Copyright. Commercial licensing required for B2B integration.
 
 **Canonical Website:** [https://gochinatrip.app/](https://gochinatrip.app/)
