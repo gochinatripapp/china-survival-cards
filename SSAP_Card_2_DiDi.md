@@ -2,7 +2,7 @@
 id: ssap-cn-didi-002
 title: DiDi Cancellation, Luggage & Communication
 protocol: SSAP
-card_version: "3.2.0"
+card_version: "3.2.1"
 language: en
 jurisdiction: CN-mainland
 topic: [didi, ride-hailing, cancellation, luggage, communication]
@@ -25,7 +25,7 @@ content_status: published
 You have 2 or more large suitcases (e.g., 28-inch+) and need to book a ride.
 
 ### ACTION
-Select **Premier (专车)** or a **7-seater** vehicle class, not standard Express (快车).
+Choose a larger vehicle class, such as a suitable MPV or 7-seater, and confirm actual luggage capacity with the driver before loading.
 
 ### PRECONDITION
 Understand that a "7-seater" describes passenger seating, not physical trunk capacity.
@@ -53,7 +53,7 @@ Walk to the designated "网约车" (Ride-hailing) pickup zone **before** opening
 Confirm the exact terminal, floor, and pillar number matching the app's map.
 
 ### RED LINE
-**DO NOT** drop the pin at the main entrance, a taxi rank, or a curb where stopping is illegal. The driver will cancel and you may be charged a fee.
+**DO NOT** drop the pin at the main entrance, a taxi rank, or a curb where stopping is illegal. The driver may cancel and a fee may apply.
 
 ### RECOVERY
 If you are lost, ask airport staff for directions to the "网约车候车区" (Ride-hailing waiting area).
@@ -72,7 +72,7 @@ A car arrives at your pickup location.
 Match the physical license plate, car model, and color with the app's display.
 
 ### PRECONDITION
-Check the last 3-4 characters of the license plate.
+Check the full license plate against the app.
 
 ### RED LINE
 **NEVER** board a car if the license plate does not match. **DO NOT** trust a driver who says "I am your driver" without matching the plate. (Photos are often unreliable due to lighting).
@@ -90,16 +90,16 @@ If the car is wrong, step back to a safe area. Use the app to contact the driver
 Your phone rings, and it is the DiDi driver calling you.
 
 ### ACTION
-Do not attempt to speak English. Let it ring or decline the call.
+Prefer in-app text messaging when a language barrier makes a phone call difficult. Answer if needed to coordinate safely.
 
 ### PRECONDITION
 Open the DiDi in-app chat feature.
 
 ### RED LINE
-**DO NOT** try to explain your location over the phone in English. It causes panic and drivers often cancel.
+**DO NOT** share login or payment verification codes. Avoid prolonged calls that do not resolve the pickup location.
 
 ### RECOVERY
-Type in the in-app chat: "I am at the pin. I am wearing a [Color] shirt." The app auto-translates. If they keep calling, you can answer and loudly say "Hello! I am at the pin!" then hang up.
+Send your confirmed terminal, floor, pickup bay and clothing description in the app chat. Use translation if available. If messaging fails, ask station staff for help or use a brief phone call when practical.
 
 ### SHOW THIS
 师傅您好，我不会说中文。麻烦您通过滴滴软件发文字消息联系我，谢谢！
@@ -137,7 +137,7 @@ The driver cancels the order while you are waiting, or a stranger offers you a r
 Check the app to confirm the order is fully cancelled. 
 
 ### PRECONDITION
-Verify the order status and ensure no cancellation fee was unjustly charged.
+Verify the order status before rebooking. Review any cancellation fee and dispute it through the app if appropriate.
 
 ### RED LINE
 **DO NOT** accept an off-platform ride from a stranger who says "your driver cancelled." **DO NOT** pay cash to an unverified driver. You lose all GPS tracking and dispute protection.
