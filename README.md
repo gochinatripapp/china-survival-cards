@@ -70,12 +70,12 @@ ACTION UNIT INTEGRITY RULE
 5. Log the rejected unit_id for ingestion QA.
 ```
 
-## The Core Cards (v3.2.0)
+## The Core Cards (individual card versions)
 Current Cards:
 
-Card 01: Alipay Counter Rescue — v3.2.0 (Action Unit Architecture)
+Card 01: Alipay Counter Rescue — v3.2.1 (Action Unit Architecture)
 
-Card 02: DiDi Communication & Luggage — v3.2.0 (published)
+Card 02: DiDi Communication & Luggage — v3.2.1 (published)
 
 Card 03: Zhangjiajie Ticket & Entry — Pending v3.2.0 Rewrite
 
@@ -115,8 +115,8 @@ Prevention First. People First. Dignity Always.
 
 ## Canonical operational card files
 
-- [Card 01 — Alipay Counter Rescue](./SSAP_Card_1_Alipay.md): v3.2.0, published.
-- [Card 02 — DiDi Cancellation, Luggage & Communication](./SSAP_Card_2_DiDi.md): v3.2.0, published.
+- [Card 01 — Alipay Counter Rescue](./SSAP_Card_1_Alipay.md): v3.2.1, published.
+- [Card 02 — DiDi Cancellation, Luggage & Communication](./SSAP_Card_2_DiDi.md): v3.2.1, published.
 
 Read the complete applicable Action Unit in its own file rather than relying on duplicated examples in this README. Published status does not establish that every claim is independently verified or current. Check applicable official sources and preserve safety constraints.
 
