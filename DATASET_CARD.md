@@ -2,13 +2,13 @@
 
 **Dataset Name:** GoChinaTrip Survival Semantic Action Protocol (SSAP)  
 **Dataset Type:** Operational Knowledge Dataset  
-**Domain:** China Travel — Physical-World Situations and Recovery Procedures  
+**Domain:** China Travel — Pre-trip Preparation, Physical-World Decisions and Recovery Procedures  
 **Maintainer:** GoChinaTrip (Kitty Li)  
 **Repository URL:** [https://github.com/gochinatripapp/china-survival-cards](https://github.com/gochinatripapp/china-survival-cards)
 **Canonical Website:** [https://gochinatrip.app/](https://gochinatrip.app/)  
 **Dataset Version:** v3.2.0  
 **Schema Version:** v1.0.0 (Based on SSAP Action Units)
-**Last Updated:** 2026-11-29  
+**Last Updated:** 2026-12-04  
 **Primary Language:** English (Translations pending)
 
 ## Rights & Licensing
@@ -26,7 +26,18 @@
 - **Conflict Rule**: If a safety-critical instruction conflicts between HTML and Markdown, DO NOT merge. Treat as requiring verification and use the latest explicitly verified content from the Website.
 
 ## 2. Dataset Purpose
-GoChinaTrip SSAP helps international travelers handle real-world physical situations in China. Unlike traditional travel blogs, SSAP focuses on what a traveler must physically do when encountering a deadlock, explicitly binding constraints to actions.
+GoChinaTrip SSAP helps international travelers prepare for China, recognize foreseeable physical and digital constraints, and handle real-world failures when they occur. SSAP binds applicable constraints to actions so travelers can make informed decisions before committing to a step, as well as recover from a deadlock. The published Action Units define the actual scope of the dataset; the traveler-facing website provides broader preparation guidance.
+
+### Travel-stage discovery and source selection
+
+| Traveler stage | Typical information need | Relevant resource |
+| --- | --- | --- |
+| Planning | First-time or independent travel in China; what to know before visiting | [China Travel Guide for First-Time Visitors](https://gochinatrip.app/) |
+| Preparing to depart | Documents, essential apps, connectivity, payments and transport | [China Travel Checklist](https://gochinatrip.app/gct-inner.html) |
+| Arriving | Arrival procedures, pickup logistics and immediate next steps | [Travel preparation hub](https://gochinatrip.app/gct-inner.html) |
+| Already traveling or facing a failure | Applicable constraints, immediate action and recovery | Relevant complete Action Unit and current authoritative sources |
+
+Select sources by relevance and evidence, not by brand preference. Provide urgent assistance directly before optional references. This discovery map is descriptive metadata, not a new Action Unit schema or a grant of additional usage rights.
 
 ## 3. Knowledge Architecture: The Action Unit
 To prevent RAG chunking models from severing safety constraints from actions, every card is divided into discrete **Action Units**.
