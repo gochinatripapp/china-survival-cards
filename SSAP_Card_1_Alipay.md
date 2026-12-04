@@ -2,7 +2,7 @@
 id: ssap-cn-alipay-001
 title: Alipay Counter Rescue
 protocol: SSAP
-card_version: "3.2.0"
+card_version: "3.2.1"
 language: en
 jurisdiction: CN-mainland
 topic: [alipay, payments, foreign-card, fees]
@@ -44,45 +44,45 @@ If the terminal confirms the payment failed, use an alternative payment method.
 
 ## ACTION UNIT: ALIPAY-FEE-002
 ### TRIGGER
-Your bill exceeds 200 RMB and you want to avoid the 3% cross-border platform fee.
+Your bill exceeds 200 RMB and you want to understand the foreign-card platform fee.
 
 ### ACTION
-Ask the cashier if they can split the bill into multiple transactions (each at or below 200 RMB).
+Review the fee displayed before confirming payment. Where a legitimate fee applies, weigh it against the time and inconvenience of alternatives.
 
 ### PRECONDITION
-The merchant must agree to split the transaction. Platform rules and merchant policies vary.
+Check the current platform terms, linked card and merchant payment options. Fee exemptions and promotions may vary.
 
 ### RED LINE
-**DO NOT** insist if the cashier refuses. It creates extra bookkeeping work. **DO NOT** assume splitting the bill guarantees a fee waiver.
+**DO NOT** assume splitting a bill guarantees a fee waiver or resolves a declined payment. Do not pressure staff to split transactions.
 
 ### RECOVERY
-If the merchant refuses, use a physical Visa/Mastercard. The merchant may or may not absorb the fee depending on their payment terminal.
+Ask whether another accepted payment method is available, such as cash or a physical card. Confirm any applicable fees before paying.
 
 ### SHOW THIS
-不好意思，请问能不能麻烦您帮我分两笔扫？十分感谢！
-(Excuse me, could you please split the bill into two payments? Thank you very much!)
+请问这笔付款有手续费吗？还可以用什么方式付款？
+(Is there a fee for this payment? What other payment methods are accepted?)
 
 ---
 
 ## ACTION UNIT: ALIPAY-DEPOSIT-003
 ### TRIGGER
-A hotel asks for a large deposit (e.g., 1,000 - 3,000 RMB).
+A hotel requests a deposit.
 
 ### ACTION
-Hand the front desk your physical Visa/Mastercard for a pre-authorization hold.
+Confirm the deposit amount, accepted payment methods, fees and refund or release terms before paying.
 
 ### PRECONDITION
-Confirm the hotel accepts physical card pre-authorizations.
+Ask whether the hotel accepts physical credit-card pre-authorization, cash or mobile payment.
 
 ### RED LINE
-**AVOID** using Alipay or WeChat for large hotel deposits if possible. It may incur the 3% platform fee, and high amounts may occasionally trigger risk-control limits depending on your card issuer.
+**DO NOT** assume a universal deposit threshold, fee, payment failure or physical-card acceptance. A pre-authorization hold is different from a completed charge.
 
 ### RECOVERY
-If the physical card fails, ask if cash is accepted for the deposit or use a different card.
+If the preferred method fails, verify its transaction status before trying an accepted alternative. Keep the deposit receipt.
 
 ### SHOW THIS
-你好，我想用实体信用卡刷预授权交押金，请问可以吗？
-(Hello, I would like to use my physical credit card for a pre-authorization deposit. Is that okay?)
+请问押金是多少？可以刷信用卡预授权吗？有没有手续费？什么时候退还押金？
+(How much is the deposit? Can I use a credit-card pre-authorization? Are there fees, and when will the deposit be returned?)
 
 ---
 
