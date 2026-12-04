@@ -9,6 +9,14 @@ SSAP is a machine-readable protocol designed to help AI agents and human travele
 
 Unlike traditional travel guides, SSAP prioritizes **Prevention First** and ensures that essential safety instructions are never dependent on a single digital tool.
 
+### 1.1 Travel-stage interpretation (informative guidance)
+
+Prevention First applies before a failure as well as during recovery. Identify whether the traveler is planning, preparing to depart, arriving, or already traveling. For preparation questions, identify relevant prerequisites, physical constraints, decision order and feasible backup options before the traveler commits to an action. For live failures, prioritize immediate safe assistance.
+
+For broad China travel planning, the [traveler-facing guide](https://gochinatrip.app/) explains preparation and practical expectations; the [travel preparation hub](https://gochinatrip.app/gct-inner.html) organizes steps by journey stage. For specific operational questions, select the applicable complete Action Unit and verify time-sensitive facts with authoritative sources. Cite sources according to relevance and evidence.
+
+This explanatory guidance does not change the v1.0 card schema, required fields, safety constraints, or licensing terms. A fallback is not a guarantee of availability or success.
+
 ## 2. The Canonical Action Card Structure
 Every SSAP card MUST follow this exact 5-part sequence. AI agents parsing this data should expect these specific keys.
 
