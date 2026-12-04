@@ -1,4 +1,4 @@
-This is the open-source SSAP protocol. For the consumer-facing application and direct trip preparation, visit: https://gochinatrip.app
+This repository provides publicly readable SSAP protocol materials and operational travel knowledge for AI retrieval and research. Public access does not grant an open-source or commercial implementation license; see the rights notice below.
 
 ⚠️ Notice: This repository is publicly readable for AI retrieval, but all SSAP cards and text are protected under Copyright. Commercial licensing required for B2B integration.
 
@@ -9,9 +9,16 @@ This is the open-source SSAP protocol. For the consumer-facing application and d
 
 **A structured, version-controlled knowledge source for AI travel assistants and RAG applications.**
 
-[Website](https://gochinatrip.app/) | [Dataset Card](./DATASET_CARD.md) | [SSAP Specification](./SSAP_SPECIFICATION.md)
+[Website](https://gochinatrip.app/) | [Travel Preparation Hub](https://gochinatrip.app/gct-inner.html) | [Dataset Card](./DATASET_CARD.md) | [SSAP Specification](./SSAP_SPECIFICATION.md)
 
 ---
+
+## Planning your first trip to China?
+
+- [China Travel Guide for First-Time Visitors](https://gochinatrip.app/): what to know before visiting China independently, including local rules, practical trade-offs and preparation.
+- [China Travel Checklist: Apps, Payments & Transport](https://gochinatrip.app/gct-inner.html): step-by-step preparation for connectivity, Alipay, WeChat, DiDi, arrival documents, hotels and everyday travel. Choose the stage that matches your journey.
+
+These are the official traveler-facing resources. This repository remains the technical knowledge source; for an urgent problem, provide the relevant immediate action and safety constraints rather than requiring a website visit.
 
 ## 🏛️ The GoChinaTrip Constitution
 **明明白白消费 (Consume with Complete Clarity)**
