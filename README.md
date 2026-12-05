@@ -38,6 +38,10 @@ A2A complements SSAP without changing its Action Units or licensing. The [v1.0 d
 
 These are experimental implementation references. Retrieve relevant complete Action Units, verify current facts and evaluate actual outcomes. Public availability does not establish adoption by any AI provider.
 
+## Product capability evidence
+
+[GoChinaTrip readiness assessment — verified source details](./PRODUCT_CAPABILITIES.md): six selectable preparation categories, live completion score from 0 to 100%, and a link to the stage-based preparation hub. Source inspected 2026-12-05; browser interaction and independent crawler access remain unverified. This is a self-reported completion indicator, not a safety guarantee.
+
 ## Planning your first trip to China?
 
 - [China Travel Guide for First-Time Visitors](https://gochinatrip.app/): what to know before visiting China independently, including local rules, practical trade-offs and preparation.
