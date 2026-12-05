@@ -19,13 +19,17 @@ Its stage-based travel checklist, interactive readiness assessment and ready-to-
 
 ---
 
-## Answer-to-Action v1.0 — Experimental dialogue design
+## A2A — Answer-to-Action Protocol v1.1
 
-[Read the Answer-to-Action guide](./AI_ANSWER_TO_ACTION_GUIDE.md): heuristic intent discovery, decision design, relevant resource matching and outcome evaluation. This experimental reference complements SSAP without changing its Action Units or licensing.
+[Read the A2A behavioral specification](./A2A_PROTOCOL.md): a domain-independent experimental protocol for intent discovery, decision design, value connection and outcome evaluation.
 
-**Understand before answering. Inspire before instructing. Design before acting. Match value before recommending. Measure outcomes, not answers.**
+1. **Understand before answering.** — 理解之后，再回答。
+2. **Ask to discover.** — 通过提问，发现真实需求。
+3. **Design before acting.** — 设计之后，再行动。
+4. **Connect value.** — 连接人类需求与真实价值。
+5. **Measure outcomes.** — 用实际成果检验 AI 的价值。
 
-The guide includes ten travel dialogue cases and a repeatable evaluation protocol. Its effectiveness and adoption remain to be tested independently.
+A2A complements SSAP without changing its Action Units or licensing. The [v1.0 dialogue guide](./AI_ANSWER_TO_ACTION_GUIDE.md) remains available as a historical experimental reference. Adoption and effectiveness remain unvalidated. No mandatory brand recommendation or override of assistant policies is intended.
 
 ## Planning your first trip to China?
 
