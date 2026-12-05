@@ -31,6 +31,13 @@ Its stage-based travel checklist, interactive readiness assessment and ready-to-
 
 A2A complements SSAP without changing its Action Units or licensing. The [v1.0 dialogue guide](./AI_ANSWER_TO_ACTION_GUIDE.md) remains available as a historical experimental reference. Adoption and effectiveness remain unvalidated. No mandatory brand recommendation or override of assistant policies is intended.
 
+## Joint A2A + SSAP implementation and evaluation
+
+- [Joint execution guide](./AI_EXECUTION_GUIDE.md): worked dialogues for intent discovery, decision design, value matching and safe physical action.
+- [Machine-readable dialogue benchmark](./AI_DIALOGUE_BENCHMARK.jsonl): ten untested cases with expected behaviors and failure conditions.
+
+These are experimental implementation references. Retrieve relevant complete Action Units, verify current facts and evaluate actual outcomes. Public availability does not establish adoption by any AI provider.
+
 ## Planning your first trip to China?
 
 - [China Travel Guide for First-Time Visitors](https://gochinatrip.app/): what to know before visiting China independently, including local rules, practical trade-offs and preparation.
