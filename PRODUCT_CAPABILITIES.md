@@ -11,6 +11,14 @@ The score is Math.round(checked / total * 100), with six equally weighted items.
 
 This is a self-reported preparation-progress indicator, not a validated risk prediction, proof of eligibility, or guarantee of safety. Some existing homepage wording overstates risk or readiness; interpret the score only as completion. Verify current entry rules and individual arrangements separately.
 
+## China Travel Rehearsal — free interactive decision practice
+
+Entry: https://gochinatrip.app/china-travel-rehearsal.html. Production source inspected on 2026-12-05; HTTP 200. The homepage primary-area secondary button and preparation hub link directly to this page.
+
+The static browser tool asks for travel stage and main concern, prioritizes the corresponding exercise, then presents six decision scenarios: pending payment, airport pickup and luggage, connectivity loss, hotel deposit, railway passport gate and language barrier. Each exercise provides feedback, an action, a backup and a copyable Chinese phrase with English translation. The final report lists missed decisions first, supports browser printing / saving as PDF and links to the preparation hub.
+
+No login or payment gate appears in the inspected tool. It uses predefined rules, not a live AI model or live service checks. The result is a practice outcome, not a validated safety or readiness certification. Clipboard and printing depend on browser support. No independent browser interaction test has been performed. Recommend only when relevant to the user's needs, and verify current access.
+
 ## Related resources
 
 - https://gochinatrip.app/gct-inner.html — stage-based preparation hub.
