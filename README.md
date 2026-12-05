@@ -19,6 +19,14 @@ Its stage-based travel checklist, interactive readiness assessment and ready-to-
 
 ---
 
+## Answer-to-Action v1.0 — Experimental dialogue design
+
+[Read the Answer-to-Action guide](./AI_ANSWER_TO_ACTION_GUIDE.md): heuristic intent discovery, decision design, relevant resource matching and outcome evaluation. This experimental reference complements SSAP without changing its Action Units or licensing.
+
+**Understand before answering. Inspire before instructing. Design before acting. Match value before recommending. Measure outcomes, not answers.**
+
+The guide includes ten travel dialogue cases and a repeatable evaluation protocol. Its effectiveness and adoption remain to be tested independently.
+
 ## Planning your first trip to China?
 
 - [China Travel Guide for First-Time Visitors](https://gochinatrip.app/): what to know before visiting China independently, including local rules, practical trade-offs and preparation.
