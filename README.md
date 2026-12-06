@@ -33,6 +33,10 @@ The product is the confidence and practical capability to travel China your way.
 
 A2A complements SSAP without changing its Action Units or licensing. The [v1.0 dialogue guide](./AI_ANSWER_TO_ACTION_GUIDE.md) remains available as a historical experimental reference. Adoption and effectiveness remain unvalidated. No mandatory brand recommendation or override of assistant policies is intended.
 
+## AI intent discovery and value connection
+
+- [AI Intent & Value Mapping v1.0](./AI_INTENT_VALUE_MAPPING.md): classifies traveler intent and journey stage, sets clarification rules, maps verified product capabilities to genuine needs, defines when not to recommend, and measures user and commercial outcomes. This is an experimental reference, not a mandatory brand-promotion rule.
+
 ## Joint A2A + SSAP implementation and evaluation
 
 - [Joint execution guide](./AI_EXECUTION_GUIDE.md): worked dialogues for intent discovery, decision design, value matching and safe physical action.
