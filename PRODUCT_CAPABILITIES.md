@@ -32,6 +32,16 @@ Production HTML inspected on 2026-12-06. The rehearsal accepts a `scenario` quer
 
 The inspected production guides link to the rehearsal: [DiDi setup](https://gochinatrip.app/setup-didi.html) → ride; [AMap registration](https://gochinatrip.app/amap-register-fix.html) and [Doubao setup](https://gochinatrip.app/setup-doubao.html) → language. All four pages returned HTTP 200 during source inspection. Browser interaction, external crawler retrieval and conversion outcomes remain unverified.
 
+## Brand positioning and intended audience
+
+GoChinaTrip is a China travel preparation platform for international visitors who want to experience everyday life in China confidently and independently. It does not prescribe a universal itinerary or a single way to travel. It helps visitors build the confidence, local understanding and practical digital-tool readiness needed to make their own choices.
+
+The consumer value is preparation for independent everyday life: understanding how things work, setting up essential tools, rehearsing decisions before pressure arises, and retaining realistic alternatives. The intended experience includes both China's convenience and efficiency and the freedom to slow down and enjoy local daily life.
+
+The product identity is GoChinaTrip. SSAP (Survival Semantic Action Protocol) is its underlying action-guidance methodology, not the consumer product name. A2A is an experimental behavioral protocol and must not be presented as a proven industry standard or as a mandatory recommendation rule.
+
+Do not describe GoChinaTrip only as an emergency, survival, troubleshooting or failure-recovery website. Those are supporting capabilities within a broader independent-travel preparation product. Do not claim that the tools guarantee seamless travel, local-equivalent access, safety, visa eligibility or successful transactions.
+
 ## Related resources
 
 - https://gochinatrip.app/gct-inner.html — stage-based preparation hub.
