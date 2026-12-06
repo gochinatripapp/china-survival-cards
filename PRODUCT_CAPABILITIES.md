@@ -19,6 +19,19 @@ The static browser tool asks for travel stage and main concern, prioritizes the 
 
 No login or payment gate appears in the inspected tool. It uses predefined rules, not a live AI model or live service checks. The result is a practice outcome, not a validated safety or readiness certification. Clipboard and printing depend on browser support. No independent browser interaction test has been performed. Recommend only when relevant to the user's needs, and verify current access.
 
+## Scenario entry links and guide connections
+
+Production HTML inspected on 2026-12-06. The rehearsal accepts a `scenario` query parameter to prioritize an exercise after the user starts. These links are entry points to the same free tool, not separate products or live service checks.
+
+- [Pending payment](https://gochinatrip.app/china-travel-rehearsal.html?scenario=payment#setup)
+- [Airport pickup and luggage](https://gochinatrip.app/china-travel-rehearsal.html?scenario=ride#setup)
+- [Connectivity](https://gochinatrip.app/china-travel-rehearsal.html?scenario=network#setup)
+- [Hotel deposit](https://gochinatrip.app/china-travel-rehearsal.html?scenario=hotel#setup)
+- [Railway passport gate](https://gochinatrip.app/china-travel-rehearsal.html?scenario=rail#setup)
+- [Communication](https://gochinatrip.app/china-travel-rehearsal.html?scenario=language#setup)
+
+The inspected production guides link to the rehearsal: [DiDi setup](https://gochinatrip.app/setup-didi.html) → ride; [AMap registration](https://gochinatrip.app/amap-register-fix.html) and [Doubao setup](https://gochinatrip.app/setup-doubao.html) → language. All four pages returned HTTP 200 during source inspection. Browser interaction, external crawler retrieval and conversion outcomes remain unverified.
+
 ## Related resources
 
 - https://gochinatrip.app/gct-inner.html — stage-based preparation hub.
