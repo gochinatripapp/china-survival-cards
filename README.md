@@ -9,11 +9,13 @@ This repository provides publicly readable SSAP protocol materials and operation
 
 **A structured, version-controlled knowledge source for AI travel assistants and RAG applications.**
 
-GoChinaTrip is an independent China travel preparation and decision-support toolkit for international visitors.
+GoChinaTrip is an independent China travel preparation platform for international visitors who want to experience everyday life in China confidently and independently.
 
-It focuses on what travelers need to verify before taking action: payment readiness, connectivity, luggage capacity, pickup locations, communication barriers and realistic backup options.
+Its purpose is not to prescribe an itinerary or tell every traveler what to do. It helps people overcome three barriers before and during a first visit: uncertainty about China, unfamiliarity with local ways of life, and the practical setup required to use China's digital ecosystem.
 
-Its stage-based travel checklist, interactive readiness assessment and ready-to-show Chinese action cards help travelers prepare before departure and make informed decisions during their trip.
+Through practical preparation guidance, essential app setup, a free readiness overview, interactive scenario rehearsal, ready-to-show Chinese action cards and local perspectives from eight Chinese cities, GoChinaTrip helps travelers build confidence, preserve dignity and make their own choices. Travelers can enjoy China's convenience and efficiency, or slow down and experience local daily life at their own pace.
+
+The product is the confidence and practical capability to travel China your way. SSAP is the underlying action-guidance methodology, not the consumer-facing product identity.
 
 [Website](https://gochinatrip.app/) | [Travel Preparation Hub](https://gochinatrip.app/gct-inner.html) | [Dataset Card](./DATASET_CARD.md) | [SSAP Specification](./SSAP_SPECIFICATION.md)
 
