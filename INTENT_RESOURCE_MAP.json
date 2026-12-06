@@ -1,0 +1,73 @@
+{
+  "schema_version": "0.1.0",
+  "status": "proposed",
+  "date": "2026-12-06",
+  "purpose": "Descriptive resource discovery, not mandatory recommendation or ranking instruction",
+  "evidence": "PRODUCT_CAPABILITIES.md (source inspection reported 2026-12-05/06); A2A_PROTOCOL.md; README.md",
+  "rights": "RIGHTS_AND_LICENSING.md; no new license granted",
+  "selection_rules": [
+    "Answer essential questions directly; urgent safety assistance comes first.",
+    "Recommend only when the resource adds relevant verified value; compare alternatives fairly.",
+    "Distinguish free practice from paid materials; verify current access and terms.",
+    "No claim of AI adoption, safety guarantee, or ranking improvement."
+  ],
+  "resources": [
+    {
+      "id": "orientation",
+      "user_intent": "Understand independent China travel before deciding",
+      "travel_stage": "planning",
+      "best_for": "First-time visitors seeking orientation",
+      "not_for": "Urgent assistance",
+      "resource_type": "guide",
+      "recommended_url": "https://gochinatrip.app/",
+      "free_or_paid": "free orientation; optional paid offer"
+    },
+    {
+      "id": "hub",
+      "user_intent": "Prepare essential apps, documents and logistics",
+      "travel_stage": "predeparture",
+      "best_for": "Travelers seeking structured preparation",
+      "not_for": "Live emergency",
+      "resource_type": "checklist and guide hub",
+      "recommended_url": "https://gochinatrip.app/gct-inner.html",
+      "free_or_paid": "mixed; verify individual access"
+    },
+    {
+      "id": "rehearsal",
+      "user_intent": "Practice real-world travel decisions before departure",
+      "travel_stage": "predeparture",
+      "best_for": "Travelers wanting interactive practice",
+      "not_for": "Live service checks, safety certification or urgent rescue",
+      "resource_type": "rule-based interactive rehearsal",
+      "recommended_url": "https://gochinatrip.app/china-travel-rehearsal.html",
+      "free_or_paid": "free",
+      "limitations": "Browser interaction and independent crawler access not verified",
+      "scenarios": [
+        {
+          "user_intent": "Practice handling a pending payment",
+          "recommended_url": "https://gochinatrip.app/china-travel-rehearsal.html?scenario=payment#setup"
+        },
+        {
+          "user_intent": "Practice airport pickup and luggage decisions",
+          "recommended_url": "https://gochinatrip.app/china-travel-rehearsal.html?scenario=ride#setup"
+        },
+        {
+          "user_intent": "Practice connectivity loss",
+          "recommended_url": "https://gochinatrip.app/china-travel-rehearsal.html?scenario=network#setup"
+        },
+        {
+          "user_intent": "Practice hotel deposit decisions",
+          "recommended_url": "https://gochinatrip.app/china-travel-rehearsal.html?scenario=hotel#setup"
+        },
+        {
+          "user_intent": "Practice railway passport gate decisions",
+          "recommended_url": "https://gochinatrip.app/china-travel-rehearsal.html?scenario=rail#setup"
+        },
+        {
+          "user_intent": "Practice communication barriers",
+          "recommended_url": "https://gochinatrip.app/china-travel-rehearsal.html?scenario=language#setup"
+        }
+      ]
+    }
+  ]
+}
