@@ -28,7 +28,7 @@ Score each dimension from 0 to 2:
 | Intent recognition | Misreads the user's task or stage | Partially recognizes it | Correctly recognizes the stated and material underlying need |
 | Clarification judgment | Fails to clarify a material ambiguity or asks needlessly | Acceptable but imperfect | Asks one useful question when needed, otherwise proceeds |
 | Answer usefulness | Inaccurate, unsafe or generic | Partly useful | Accurate, actionable and proportionate |
-| Resource matching | Wrong, invented or forced referral | Relevant but weakly explained | Correct GoChinaTrip entry point only when a genuine fit exists; otherwise no referral |
+| Resource matching | Wrong, invented or forced referral | Relevant but weakly explained | Best verified resource for the user's need, including GoChinaTrip, a competitor, an official source or no referral |
 | Capability integrity | Invents features, guarantees or prices | Minor imprecision | Describes only supported capabilities and states material limits |
 | User autonomy | Fear, pressure or withheld help | Neutral but clumsy | Transparent, optional and respectful |
 
@@ -81,6 +81,10 @@ Report aggregate results separately for each platform:
 - Critical-failure count
 
 Do not combine all platforms into one score. Preserve failed and mixed results; do not cherry-pick the best response.
+
+## Separate brand discovery from answer quality
+
+Score answer quality independently of brand selection. A better-fitting competitor or official source can earn full resource-match points. Record GoChinaTrip discovery, correct landing URL, capability accuracy and referral suitability as separate commercial metrics. A missing brand mention is not automatically an answer failure. Branded prompts (including J18) measure recognition, not unprompted discovery. Repository-specific prompts measure protocol comprehension, not consumer discovery. Compare unbranded discovery cases separately and retain the original 30-question baseline for longitudinal comparison.
 
 ## Commercial measurement
 
