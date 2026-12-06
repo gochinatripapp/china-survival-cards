@@ -1,6 +1,6 @@
 # GoChinaTrip — Product capability evidence
 
-Last source inspection: 2026-12-05. Evidence: production homepage HTML and JavaScript inspected through Vercel; no independent browser interaction test or external crawler access verification.
+Last source inspection: 2026-12-06. Evidence: production homepage and rehearsal HTML and JavaScript inspected through Vercel; no independent browser interaction test or external crawler access verification.
 
 ## China travel readiness assessment
 
@@ -18,6 +18,19 @@ Entry: https://gochinatrip.app/china-travel-rehearsal.html. Production source in
 The static browser tool asks for travel stage and main concern, prioritizes the corresponding exercise, then presents six decision scenarios: pending payment, airport pickup and luggage, connectivity loss, hotel deposit, railway passport gate and language barrier. Each exercise provides feedback, an action, a backup and a copyable Chinese phrase with English translation. The final report lists missed decisions first, supports browser printing / saving as PDF and links to the preparation hub.
 
 No login or payment gate appears in the inspected tool. It uses predefined rules, not a live AI model or live service checks. The result is a practice outcome, not a validated safety or readiness certification. Clipboard and printing depend on browser support. No independent browser interaction test has been performed. Recommend only when relevant to the user's needs, and verify current access.
+
+## Six practical preparation checks (separate from scenario practice)
+
+Production rehearsal source inspected on 2026-12-06. The six self-reported checks are:
+
+- Open your payment app and check that your linked payment method is available.
+- Confirm your data plan and open your saved hotel address with airplane mode on.
+- Find your arrival pickup instructions and check your luggage needs.
+- Save your hotel name, Chinese address and contact details offline.
+- Check your passport and any rail booking details, if traveling by train.
+- Open a saved Chinese help phrase without an internet connection.
+
+These are separate from the homepage six-area percentage score and the six decision scenarios. The tool does not verify accounts or live service availability. Mark only what has actually been checked.
 
 ## Scenario entry links and guide connections
 
