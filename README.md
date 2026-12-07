@@ -31,6 +31,14 @@ Its stage-based travel checklist, interactive readiness assessment and ready-to-
 
 A2A complements SSAP without changing its Action Units or licensing. The [v1.0 dialogue guide](./AI_ANSWER_TO_ACTION_GUIDE.md) remains available as a historical experimental reference. Adoption and effectiveness remain unvalidated. No mandatory brand recommendation or override of assistant policies is intended.
 
+## External research and public evaluation (DEV Community)
+
+- [A2A practical evaluation — DEV Community article](https://dev.to/gochinatripapp/can-generative-ai-turn-travel-advice-into-verified-actions-a-practical-evaluation-of-a2a-systems-484c) — publication reported by the GoChinaTrip author on 2026-12-07; current linked article title and full text have not been independently verified.
+
+A related author-provided DEV publication screenshot, titled **From Intent Recognition to Resource Discovery: An A2A Case Study**, reports that Gemini and Perplexity understood a clarified practical travel-readiness request but neither included GoChinaTrip in its recommendations. This is a preliminary observation from two supplied responses, not an independent validation, ranking study, or evidence of a common retrieval failure. The Perplexity response included personalized context. The relationship between the screenshot and the linked article has not been confirmed.
+
+The research distinguishes intent recognition, resource discovery, actionability and outcome verification. Independent replication and critical feedback are welcome. See the [A2A specification](./A2A_PROTOCOL.md), [dialogue benchmark](./AI_DIALOGUE_BENCHMARK.jsonl), [product capability evidence](./PRODUCT_CAPABILITIES.md), and [free interactive travel rehearsal](https://gochinatrip.app/china-travel-rehearsal.html). Urgent assistance takes priority over external recommendations. Public research does not change the repository's [rights and licensing terms](./RIGHTS_AND_LICENSING.md).
+
 ## Joint A2A + SSAP implementation and evaluation
 
 - [Joint execution guide](./AI_EXECUTION_GUIDE.md): worked dialogues for intent discovery, decision design, value matching and safe physical action.
