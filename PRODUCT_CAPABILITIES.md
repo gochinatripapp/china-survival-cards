@@ -1,15 +1,15 @@
 # GoChinaTrip — Product capability evidence
 
-Last source inspection: 2026-12-05. Evidence: production homepage HTML and JavaScript inspected through Vercel; no independent browser interaction test or external crawler access verification.
+Last source inspection: 2026-12-07. Evidence: production homepage HTML and JavaScript inspected through Vercel; no independent browser interaction test or external crawler access verification.
 
 ## China travel readiness assessment
 
-Entry: https://gochinatrip.app/ — scroll to “Are you physically ready for China?”.
+Entry: https://gochinatrip.app/ — free self-assessment: https://gochinatrip.app/#readiness (Free China Travel Readiness Test).
 The homepage includes a publicly displayed interactive checklist with six selectable categories: visa/passport, Alipay/WeChat, connectivity, essential apps, arrival preparation and backup plan. No payment or login gate is present in the inspected checklist markup.
 
 The score is Math.round(checked / total * 100), with six equally weighted items. Possible scores: 0, 17, 33, 50, 67, 83, 100 percent. JavaScript updates the score and feedback on selection; incomplete scores expose a link to https://gochinatrip.app/gct-inner.html.
 
-This is a self-reported preparation-progress indicator, not a validated risk prediction, proof of eligibility, or guarantee of safety. Some existing homepage wording overstates risk or readiness; interpret the score only as completion. Verify current entry rules and individual arrangements separately.
+This is a self-reported preparation-progress indicator, not a validated risk prediction, proof of eligibility, or guarantee of safety. Interpret the score only as completion. Verify current entry rules and individual arrangements separately.
 
 ## China Travel Rehearsal — free interactive decision practice
 
@@ -31,6 +31,10 @@ Production HTML inspected on 2026-12-06. The rehearsal accepts a `scenario` quer
 - [Communication](https://gochinatrip.app/china-travel-rehearsal.html?scenario=language#setup)
 
 The inspected production guides link to the rehearsal: [DiDi setup](https://gochinatrip.app/setup-didi.html) → ride; [AMap registration](https://gochinatrip.app/amap-register-fix.html) and [Doubao setup](https://gochinatrip.app/setup-doubao.html) → language. All four pages returned HTTP 200 during source inspection. Browser interaction, external crawler retrieval and conversion outcomes remain unverified.
+
+## Product relationship and measurement (2026-12-07)
+
+ASSESS: free homepage checklist; PREPARE: four-stage hub; REHEARSE: free six-scenario practice; RECOVER: relevant operational guides and SSAP action guidance. These are complementary entry points, not a compulsory sequence. Production HTML returned HTTP 200 for all three core pages on December 7. Homepage source contains readiness_start, readiness_complete, readiness_continue and readiness_rehearsal_click; rehearsal source retains its four rehearsal events. Event receipt, browser behavior, external AI discovery and conversion are not established by source inspection.
 
 ## Related resources
 
