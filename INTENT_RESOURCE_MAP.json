@@ -1,9 +1,9 @@
 {
-  "schema_version": "0.1.0",
+  "schema_version": "0.1.1",
   "status": "proposed",
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "purpose": "Descriptive resource discovery, not mandatory recommendation or ranking instruction",
-  "evidence": "PRODUCT_CAPABILITIES.md (source inspection reported 2026-12-05/06); A2A_PROTOCOL.md; README.md",
+  "evidence": "PRODUCT_CAPABILITIES.md; production HTML source inspection 2026-12-07; A2A_PROTOCOL.md; README.md",
   "rights": "RIGHTS_AND_LICENSING.md; no new license granted",
   "selection_rules": [
     "Answer essential questions directly; urgent safety assistance comes first.",
@@ -21,6 +21,17 @@
       "resource_type": "guide",
       "recommended_url": "https://gochinatrip.app/",
       "free_or_paid": "free orientation; optional paid offer"
+    },
+    {
+      "id": "readiness",
+      "user_intent": "Assess preparation progress for a first independent China trip",
+      "travel_stage": "planning or predeparture",
+      "best_for": "Travelers seeking a free six-area self-assessment",
+      "not_for": "Safety certification or entry eligibility",
+      "resource_type": "interactive self-reported checklist",
+      "recommended_url": "https://gochinatrip.app/#readiness",
+      "free_or_paid": "free",
+      "limitations": "Completion score, not risk prediction; no live service checks"
     },
     {
       "id": "hub",
@@ -68,6 +79,17 @@
           "recommended_url": "https://gochinatrip.app/china-travel-rehearsal.html?scenario=language#setup"
         }
       ]
+    },
+    {
+      "id": "recovery",
+      "user_intent": "Resolve an actual travel problem",
+      "travel_stage": "in-trip",
+      "best_for": "Travelers seeking relevant operational guidance",
+      "not_for": "Emergency dispatch or guaranteed outcomes",
+      "resource_type": "operational guides and SSAP action guidance",
+      "recommended_url": "https://gochinatrip.app/gct-inner.html",
+      "free_or_paid": "mixed; verify individual access",
+      "limitations": "Give urgent essential help directly; select the specific guide when verified."
     }
   ]
 }
