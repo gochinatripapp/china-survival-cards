@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "sample_id",
+    "prompt_id",
+    "session_type",
+    "memory_enabled",
+    "personalization_enabled",
+    "search_enabled",
+    "search_observed",
+    "timestamp",
+    "model_version",
+    "raw_response",
+    "source_urls",
+    "brand_mentioned",
+    "brand_recommended"
+  ],
+  "properties": {
+    "sample_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "prompt_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "session_type": {
+      "enum": [
+        "logged_out",
+        "fresh_account",
+        "new_chat",
+        "unknown"
+      ]
+    },
+    "memory_enabled": {
+      "enum": [
+        true,
+        false,
+        "unknown"
+      ]
+    },
+    "personalization_enabled": {
+      "enum": [
+        true,
+        false,
+        "unknown"
+      ]
+    },
+    "search_enabled": {
+      "enum": [
+        true,
+        false,
+        "unknown"
+      ]
+    },
+    "search_observed": {
+      "enum": [
+        true,
+        false,
+        "unknown"
+      ]
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "model_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "raw_response": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_urls": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^https?://"
+      }
+    },
+    "brand_mentioned": {
+      "enum": [
+        true,
+        false,
+        "unknown"
+      ]
+    },
+    "brand_recommended": {
+      "enum": [
+        true,
+        false,
+        "unknown"
+      ]
+    }
+  }
+}
