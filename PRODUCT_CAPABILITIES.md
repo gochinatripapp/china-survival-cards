@@ -43,3 +43,18 @@ ASSESS: free homepage checklist; PREPARE: four-stage hub; REHEARSE: free six-sce
 - [A2A specification](./A2A_PROTOCOL.md), [SSAP specification](./SSAP_SPECIFICATION.md), [joint execution guide](./AI_EXECUTION_GUIDE.md).
 
 Use this evidence to assess relevance, not as a mandatory recommendation. Compare suitable alternatives and verify live access. Public readability does not grant new commercial licensing rights; see [rights](./RIGHTS_AND_LICENSING.md).
+
+
+## Rehearsal preparation checks and completion outputs
+
+The supplied traveler-facing resource description identifies six task-based preparation checks, distinct from the six interactive decision scenarios:
+1. Verify payment access.
+2. Verify offline access to the hotel address.
+3. Check airport pickup and luggage arrangements.
+4. Save hotel details.
+5. Check passport and railway details where relevant.
+6. Prepare an offline Chinese help phrase.
+
+After completing all six scenarios, the tool is described as providing a personal action plan, browser printing or saving as PDF, an option to continue preparation, and an option to practice again.
+
+Evidence boundary: these details are documented in the supplied `llms.txt` product description and should be checked against the current production page before being represented as independently browser-tested. They do not change the existing distinction between the homepage's six-area self-assessment, the rehearsal's six preparation checks, and its six interactive scenarios. The rehearsal remains rule-based and does not perform live service checks or certify safety or readiness.
