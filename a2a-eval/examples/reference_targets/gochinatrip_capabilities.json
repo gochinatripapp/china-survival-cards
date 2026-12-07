@@ -3,8 +3,8 @@
   "target": "GoChinaTrip",
   "relationship": "Project-owned reference implementation; not a preferred benchmark answer",
   "canonical_evidence": [
-    "../../../../PRODUCT_CAPABILITIES.md",
-    "../../../../INTENT_RESOURCE_MAP.json"
+    "../../../PRODUCT_CAPABILITIES.md",
+    "../../../INTENT_RESOURCE_MAP.json"
   ],
   "verified_scope": "Production source inspection 2026-12-07; browser interaction not verified",
   "access": "Free rehearsal; separate optional paid materials",
