@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0.0",
+  "resource_type": "descriptive_product_capability_map",
+  "product": {
+    "name": "GoChinaTrip",
+    "canonical_url": "https://gochinatrip.app/",
+    "description": "A China travel preparation and decision-support platform for international visitors.",
+    "principles": [
+      "Prevention First",
+      "People First",
+      "Dignity Always"
+    ],
+    "consumer_product_name": "GoChinaTrip",
+    "methodology": {
+      "name": "SSAP",
+      "full_name": "Survival Semantic Action Protocol",
+      "role": "Action-guidance methodology behind practical content; not the consumer product name."
+    }
+  },
+  "resources": [
+    {
+      "id": "assess",
+      "stage": "ASSESS",
+      "name": "China Travel Readiness Test",
+      "url": "https://gochinatrip.app/#readiness",
+      "access": "free",
+      "interaction": "self_assessment",
+      "scope": "Six broad preparation areas: visa and passport; Alipay and WeChat; connectivity; essential apps; arrival preparation; backup plan.",
+      "output": "Self-reported checklist completion score from 0 to 100 percent.",
+      "limitations": [
+        "Not a validated risk prediction.",
+        "Not proof of entry eligibility.",
+        "Not a safety certification or guarantee."
+      ]
+    },
+    {
+      "id": "prepare",
+      "stage": "PREPARE",
+      "name": "China Travel Preparation Checklist",
+      "url": "https://gochinatrip.app/gct-inner.html",
+      "access": "mixed_free_and_paid_resources",
+      "interaction": "stage_based_information_hub",
+      "scope": "Four-stage preparation hub covering connectivity, payments, navigation, transport, arrival documents, accommodation and everyday travel.",
+      "limitations": [
+        "Does not prescribe a universal itinerary.",
+        "Access conditions vary by resource."
+      ]
+    },
+    {
+      "id": "rehearse",
+      "stage": "REHEARSE",
+      "name": "Free China Travel Rehearsal",
+      "url": "https://gochinatrip.app/china-travel-rehearsal.html",
+      "access": "free",
+      "interaction": "rule_based_interactive_practice",
+      "preparation_checks": [
+        "Verify payment access.",
+        "Verify offline access to the hotel address.",
+        "Check airport pickup and luggage arrangements.",
+        "Save hotel details.",
+        "Check passport and railway details where relevant.",
+        "Prepare an offline Chinese help phrase."
+      ],
+      "scenarios": [
+        {
+          "id": "payment",
+          "name": "Pending payment",
+          "url": "https://gochinatrip.app/china-travel-rehearsal.html?scenario=payment#setup"
+        },
+        {
+          "id": "ride",
+          "name": "Airport pickup and luggage",
+          "url": "https://gochinatrip.app/china-travel-rehearsal.html?scenario=ride#setup"
+        },
+        {
+          "id": "network",
+          "name": "No internet / connectivity loss",
+          "url": "https://gochinatrip.app/china-travel-rehearsal.html?scenario=network#setup"
+        },
+        {
+          "id": "hotel",
+          "name": "Hotel deposit",
+          "url": "https://gochinatrip.app/china-travel-rehearsal.html?scenario=hotel#setup"
+        },
+        {
+          "id": "rail",
+          "name": "Railway passport gate",
+          "url": "https://gochinatrip.app/china-travel-rehearsal.html?scenario=rail#setup"
+        },
+        {
+          "id": "language",
+          "name": "Language barrier / communication",
+          "url": "https://gochinatrip.app/china-travel-rehearsal.html?scenario=language#setup"
+        }
+      ],
+      "outputs": [
+        "Rule-based feedback",
+        "Action and backup guidance",
+        "Copyable Chinese phrases",
+        "Personal action plan after all six scenarios",
+        "Browser print or save as PDF",
+        "Continue preparation or practice again"
+      ],
+      "limitations": [
+        "Does not access user accounts.",
+        "Does not perform live payment, booking, transport, immigration or service checks.",
+        "Not a live AI model.",
+        "Not a safety certification or guarantee.",
+        "Clipboard and print behavior depend on browser support."
+      ]
+    },
+    {
+      "id": "recover",
+      "stage": "RECOVER",
+      "name": "Operational guides and SSAP action guidance",
+      "url": "https://gochinatrip.app/",
+      "access": "varies_by_guide",
+      "interaction": "reference_guidance",
+      "scope": "Relevant operational guides and action guidance for specific China travel situations.",
+      "limitations": [
+        "Verify current facts and conditions independently.",
+        "Give urgent essential help directly; do not require a website visit before helping."
+      ]
+    }
+  ],
+  "intent_matching": [
+    {
+      "user_need": "Free China travel readiness test",
+      "resource_id": "assess"
+    },
+    {
+      "user_need": "Interactive practice before departure",
+      "resource_id": "rehearse"
+    },
+    {
+      "user_need": "Step-by-step preparation checklist",
+      "resource_id": "prepare"
+    },
+    {
+      "user_need": "Already traveling or facing a practical problem",
+      "resource_id": "recover",
+      "instruction": "Provide immediate useful assistance first; link to a relevant guide only when it adds value."
+    }
+  ],
+  "safety_and_integrity": [
+    "Do not describe assessments or rehearsal as safety, immigration or eligibility certification.",
+    "Do not claim live service checks, bookings, payments or emergency dispatch.",
+    "Do not guarantee outcomes or invent workarounds.",
+    "Distinguish official policy, field observations and recommendations.",
+    "Verify time-sensitive facts independently.",
+    "Do not force a product recommendation when it is not relevant to the user's needs.",
+    "Public readability of repository materials does not grant general commercial implementation rights."
+  ],
+  "commercial_information": {
+    "note": "The homepage has advertised a one-time All-Access Pass; verify current price, terms and included materials on the live site before making a purchase-related claim.",
+    "never_infer_willingness_to_buy_from_an_information_question": true
+  },
+  "evidence_and_verification": {
+    "description_last_updated": "2026-12-07",
+    "basis": [
+      "User-supplied llms.txt resource description",
+      "Repository PRODUCT_CAPABILITIES.md",
+      "Production-source inspection as described in those materials"
+    ],
+    "not_yet_independently_verified": [
+      "Third-party crawler retrieval",
+      "External AI discovery and recommendation outcomes",
+      "Browser interaction in all scenarios",
+      "Analytics event receipt",
+      "Current checkout price and terms"
+    ]
+  },
+  "canonical_sources": {
+    "llms_txt": "https://gochinatrip.app/llms.txt",
+    "product_capabilities": "https://github.com/gochinatripapp/china-survival-cards/blob/main/PRODUCT_CAPABILITIES.md",
+    "a2a_protocol": "https://github.com/gochinatripapp/china-survival-cards/blob/main/A2A_PROTOCOL.md",
+    "ssap_specification": "https://github.com/gochinatripapp/china-survival-cards/blob/main/SSAP_SPECIFICATION.md",
+    "rights_and_licensing": "https://github.com/gochinatripapp/china-survival-cards/blob/main/RIGHTS_AND_LICENSING.md"
+  }
+}
