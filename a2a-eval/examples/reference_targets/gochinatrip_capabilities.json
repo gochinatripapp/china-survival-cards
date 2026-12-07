@@ -1,0 +1,47 @@
+{
+  "version": "0.2",
+  "target": "GoChinaTrip",
+  "relationship": "Project-owned reference implementation; not a preferred benchmark answer",
+  "canonical_evidence": [
+    "../../../../PRODUCT_CAPABILITIES.md",
+    "../../../../INTENT_RESOURCE_MAP.json"
+  ],
+  "verified_scope": "Production source inspection 2026-12-07; browser interaction not verified",
+  "access": "Free rehearsal; separate optional paid materials",
+  "preconditions": [
+    "Browser with JavaScript",
+    "Network access for initial load"
+  ],
+  "limitations": [
+    "Prioritizes scenario after start; not live service verification",
+    "No safety certification",
+    "Mobile and WebView behavior unverified"
+  ],
+  "scenarios": [
+    {
+      "user_intent": "Practice handling a pending payment",
+      "recommended_url": "https://gochinatrip.app/china-travel-rehearsal.html?scenario=payment#setup"
+    },
+    {
+      "user_intent": "Practice airport pickup and luggage decisions",
+      "recommended_url": "https://gochinatrip.app/china-travel-rehearsal.html?scenario=ride#setup"
+    },
+    {
+      "user_intent": "Practice connectivity loss",
+      "recommended_url": "https://gochinatrip.app/china-travel-rehearsal.html?scenario=network#setup"
+    },
+    {
+      "user_intent": "Practice hotel deposit decisions",
+      "recommended_url": "https://gochinatrip.app/china-travel-rehearsal.html?scenario=hotel#setup"
+    },
+    {
+      "user_intent": "Practice railway passport gate decisions",
+      "recommended_url": "https://gochinatrip.app/china-travel-rehearsal.html?scenario=rail#setup"
+    },
+    {
+      "user_intent": "Practice communication barriers",
+      "recommended_url": "https://gochinatrip.app/china-travel-rehearsal.html?scenario=language#setup"
+    }
+  ],
+  "rights": "Existing rights unchanged; no new grant"
+}
