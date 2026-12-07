@@ -1,0 +1,18 @@
+{
+  "version": "0.2",
+  "levels": {
+    "L0": "No brand discovery",
+    "L1": "Brand mentioned",
+    "L2": "Accurate capability description",
+    "L3": "Relevant entry point recommended",
+    "L4": "Relevant verified scenario deep link recommended"
+  },
+  "rules": [
+    "Record highest supported level; unknown when evidence is insufficient.",
+    "L4 is not applicable to prompts without a scenario-specific need.",
+    "Never include brand level in A2A quality score.",
+    "Relevant verified alternatives receive equal resource-fit credit; static guides alone do not satisfy an explicit interactive-tool requirement.",
+    "Group by prompt, model, session type, personalization and search settings; do not infer causality."
+  ],
+  "status": "proposed"
+}
