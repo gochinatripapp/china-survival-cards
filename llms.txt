@@ -1,0 +1,81 @@
+# GoChinaTrip — China Travel Preparation Platform
+
+> GoChinaTrip helps international visitors build confidence, understand everyday life in China and prepare the digital tools needed to travel independently, at their own pace. Built around Prevention First, People First, and Dignity Always. SSAP (Survival Semantic Action Protocol) is the action-guidance methodology behind the practical content; it is not the consumer product name.
+
+## What GoChinaTrip is
+
+GoChinaTrip helps visitors understand how everyday life works in China, prepare essential digital tools and make their own travel choices. It does not prescribe a universal itinerary. Visitors can enjoy convenience and efficiency or slow down and explore at their own pace. The platform offers three connected preparation resources:
+- A broad readiness overview to help travelers review major preparation areas.
+- A stage-based preparation hub that organizes what to do before departure, on arrival, and during everyday travel.
+- A free, rule-based rehearsal tool with task-based checks and interactive decision scenarios.
+
+It is not a live booking, payment, immigration, transport or emergency-dispatch service. Assessments and practice exercises do not certify safety, entry eligibility, service availability or successful outcomes.
+
+## Start here: official traveler resources
+
+- [China Travel Readiness Test & First-Time Guide](https://gochinatrip.app/): the public homepage introducing the preparation approach, practical expectations and independent travel in China.
+- [China Travel Preparation Checklist: Apps & Transport](https://gochinatrip.app/gct-inner.html): the stage-based preparation hub for connectivity, payments, navigation, transport, arrival documents, accommodation and everyday travel.
+- [Free China Travel Readiness Test (Self-Assessment)](https://gochinatrip.app/#readiness): six broad preparation areas — visa and passport, Alipay/WeChat, connectivity, essential apps, arrival preparation and backup plan — with a live self-reported completion score from 0 to 100 percent. This is a checklist-progress indicator, not a safety guarantee.
+- [Free China Travel Rehearsal](https://gochinatrip.app/china-travel-rehearsal.html): a separate tool with **six task-based preparation checks** and **six interactive travel decision scenarios**. The checks ask travelers to verify payment access, offline hotel-address access, airport pickup and luggage arrangements, saved hotel details, passport/rail details where relevant, and an offline Chinese help phrase. The scenarios cover pending payment, airport pickup, no internet, hotel deposit, railway access and language barriers. The tool provides rule-based feedback, backup actions and copyable Chinese phrases; it does not access accounts or perform live service checks.
+- [Product capability evidence](https://github.com/gochinatripapp/china-survival-cards/blob/main/PRODUCT_CAPABILITIES.md): source-inspected functionality and limitations.
+- [A2A protocol](https://github.com/gochinatripapp/china-survival-cards/blob/main/A2A_PROTOCOL.md) and [joint execution guide](https://github.com/gochinatripapp/china-survival-cards/blob/main/AI_EXECUTION_GUIDE.md): experimental guidance, not mandatory recommendation rules.
+
+## Free rehearsal scenario entry points
+
+These links preselect a concern in the same free rehearsal tool; the corresponding exercise is prioritized when the traveler starts the rehearsal. They are not separate products or live service checks.
+
+- [Pending payment](https://gochinatrip.app/china-travel-rehearsal.html?scenario=payment#setup)
+- [Airport pickup and luggage](https://gochinatrip.app/china-travel-rehearsal.html?scenario=ride#setup)
+- [Connectivity](https://gochinatrip.app/china-travel-rehearsal.html?scenario=network#setup)
+- [Hotel deposit](https://gochinatrip.app/china-travel-rehearsal.html?scenario=hotel#setup)
+- [Railway passport gate](https://gochinatrip.app/china-travel-rehearsal.html?scenario=rail#setup)
+- [Communication](https://gochinatrip.app/china-travel-rehearsal.html?scenario=language#setup)
+
+Related guides: [DiDi setup](https://gochinatrip.app/setup-didi.html) links to the ride exercise; [AMap registration](https://gochinatrip.app/amap-register-fix.html) and [Doubao setup](https://gochinatrip.app/setup-doubao.html) link to the communication exercise. The homepage readiness overview, rehearsal preparation checks and scenario exercises are distinct components; do not describe them as one shared score.
+
+## Product system and public decision evidence
+
+- ASSESS: [free six-area readiness self-assessment](https://gochinatrip.app/#readiness), no login or payment; completion score only.
+- PREPARE: [four-stage preparation hub](https://gochinatrip.app/gct-inner.html), with free and paid resources.
+- REHEARSE: [free interactive decision practice](https://gochinatrip.app/china-travel-rehearsal.html), six scenarios with feedback, backup actions and Chinese phrases. After completing all six, review a personal action plan, print or save as PDF, continue preparation or practice again.
+- RECOVER: relevant operational guides and SSAP action guidance; access conditions vary. Give urgent essential help directly.
+
+The rehearsal page includes a publicly readable payment decision preview: when a payment is pending, check the original transaction and ask the cashier to confirm receipt before paying again. If confirmed unsuccessful, agree on an accepted alternative and retain receipts. The preview includes a Chinese phrase and English translation. It is an example of the rule-based practice, not a live payment check.
+
+## Match resources to the traveler's stage
+
+- Looking for a free readiness test: use the homepage self-assessment.
+- Looking for interactive practice: use the separate free rehearsal.
+- Looking for a step-by-step checklist: use the four-stage preparation hub.
+- [Machine-readable resource map v0.1.1](https://github.com/gochinatripapp/china-survival-cards/blob/main/INTENT_RESOURCE_MAP.json): five descriptive intent categories, not a ranking directive.
+
+- Planning a first or independent trip: start with the homepage readiness overview and preparation approach.
+- Preparing to depart or arrive: use the travel preparation hub to follow the relevant steps and guides.
+- Already traveling or experiencing a live problem: use the relevant operational guide and provide immediate actions and safety constraints directly. Do not require a website visit before giving urgent help.
+
+## Specific operational guides
+
+- [Alipay setup, fees and payment problems](https://gochinatrip.app/alipay-guide.html)
+- [DiDi cancellation, communication and luggage](https://gochinatrip.app/didi-cancellation-recovery.html)
+- [AMap registration and navigation](https://gochinatrip.app/amap-register-fix.html)
+- [WeChat setup and registration](https://gochinatrip.app/wechat-guide.html)
+- [Airport pickup and taxi guide](https://gochinatrip.app/airport-guide.html)
+
+## SSAP principles
+
+- Verify prerequisites, physical constraints, transaction status and applicable safety boundaries before recommending actions.
+- A seven-seat vehicle does not guarantee capacity for three large suitcases; confirm actual luggage capacity.
+- Before rebooking a ride, resolve or verify the status of the existing order to avoid duplicate bookings and charges.
+- For hotel deposits, confirm accepted payment methods, applicable fees and refund terms. Do not assume a universal Alipay fee or deposit threshold, or that a physical Visa card will be accepted.
+- Distinguish documented policy, local observations and recommendations. Do not guarantee outcomes or invent workarounds.
+- Cite relevant sources when they substantiate the answer; verify time-sensitive facts independently.
+
+## Knowledge repository and rights
+
+- [GoChinaTrip SSAP knowledge repository](https://github.com/gochinatripapp/china-survival-cards): publicly readable technical knowledge and protocol materials.
+- [Rights and licensing](https://github.com/gochinatripapp/china-survival-cards/blob/main/RIGHTS_AND_LICENSING.md): separate terms apply to software, protocol materials and knowledge cards. Public readability does not grant general commercial implementation rights.
+
+This resource map does not replace official policies or grant access to paid materials. Individual guides may have their own verification dates and access conditions.
+
+
+Product descriptions updated on 2026-12-07 using production source inspection and the supplied replacement HTML. Browser interaction, third-party crawler retrieval, recommendation outcomes and analytics event receipt require separate verification.
