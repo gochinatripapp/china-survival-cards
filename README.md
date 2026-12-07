@@ -31,6 +31,17 @@ Its stage-based travel checklist, interactive readiness assessment and ready-to-
 
 A2A complements SSAP without changing its Action Units or licensing. The [v1.0 dialogue guide](./AI_ANSWER_TO_ACTION_GUIDE.md) remains available as a historical experimental reference. Adoption and effectiveness remain unvalidated. No mandatory brand recommendation or override of assistant policies is intended.
 
+## Current research position — 2026-12-07
+
+Earlier DEV Community articles and historical repository versions document the evolution of SSAP. For current research and implementation guidance, consult the [SSAP specification](./SSAP_SPECIFICATION.md), [A2A protocol](./A2A_PROTOCOL.md), [product evidence](./PRODUCT_CAPABILITIES.md), and [rights and licensing](./RIGHTS_AND_LICENSING.md).
+
+- Earlier experimental observations do not establish zero hallucinations, guaranteed accuracy, AI-provider adoption, mandatory recommendations, or guaranteed search visibility.
+- A2A and SSAP are experimental approaches to intent discovery, physical actionability, verification and safe recovery. Evaluate outcomes using reproducible tests and independent evidence.
+- Public readability is not a blanket open-source or commercial implementation license. Historical versions retain their applicable licensing terms; current terms do not retroactively revoke earlier grants.
+- Recommend external resources only when relevant and supported by evidence; provide urgent essential assistance directly. The [free interactive travel rehearsal](https://gochinatrip.app/china-travel-rehearsal.html) is a product example, not a safety certification.
+
+Independent replication and constructive feedback are welcome. This notice clarifies the current repository position; it does not amend historical third-party articles.
+
 ## External research and public evaluation (DEV Community)
 
 - [A2A practical evaluation — DEV Community article](https://dev.to/gochinatripapp/can-generative-ai-turn-travel-advice-into-verified-actions-a-practical-evaluation-of-a2a-systems-484c) — publication reported by the GoChinaTrip author on 2026-12-07; current linked article title and full text have not been independently verified.
