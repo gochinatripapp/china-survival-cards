@@ -15,7 +15,7 @@ It focuses on what travelers need to verify before taking action: payment readin
 
 Its stage-based travel checklist, interactive readiness assessment and ready-to-show Chinese action cards help travelers prepare before departure and make informed decisions during their trip.
 
-[Website](https://gochinatrip.app/) | [Travel Preparation Hub](https://gochinatrip.app/gct-inner.html) | [Dataset Card](./DATASET_CARD.md) | [SSAP Specification](./SSAP_SPECIFICATION.md)
+[Website](https://gochinatrip.app/) | [Travel Preparation Hub](https://gochinatrip.app/gct-inner.html) | [AI resource map](./llms.txt) | [Machine-readable capabilities](./ai-capabilities.json) | [Dataset Card](./DATASET_CARD.md) | [SSAP Specification](./SSAP_SPECIFICATION.md)
 
 ---
 
