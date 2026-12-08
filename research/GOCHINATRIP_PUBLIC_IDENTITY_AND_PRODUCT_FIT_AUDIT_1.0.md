@@ -99,3 +99,23 @@ Distinctive advantage: Not yet proven by head-to-head outcome evidence; competit
 AI recognition improvement: Not established. Requires the neutral blind benchmark and independent retrieval/indexing checks.
 
 No production website, Vercel, payment, refund, GA4, Bing or DNS configuration was changed as part of this audit.
+
+## 9. Additional public discovery from expanded search (2026-12-08)
+
+An expanded public search surfaced two further relevant preparation products that were not included in the initial competitor set:
+
+### GoChinaReady — https://gochinaready.com/en/
+Its public landing page offers a private browser-based preparation plan, quick actions for entry and payment setup, and preparation paths covering entry documents, payments/connectivity, accommodation/transport and medical/emergency preparation. This is a direct competitor in pre-departure readiness and guided preparation. Its public claims and actual plan behavior have not been independently tested.
+
+### Ready? China! — https://www.readychinatravel.com/
+Its public homepage offers a step-by-step “Get Ready with Me” checklist, a China Ready Score, itinerary and preparation resources, a map and a China quiz. This overlaps with readiness assessment and pre-trip planning. The score's methodology and user outcomes have not been independently validated.
+
+### GoGo China Trip — https://gogochinatrip.com/
+Expanded search confirms a separate Guangzhou-based local travel support business. Its public pages also discuss pre-departure preparation, payments/apps, local transport, arrival support and practical travel guidance. It is not the GoChinaTrip website at gochinatrip.app. The similar names and overlapping topic vocabulary create a material entity-disambiguation risk for search and AI systems. Keep canonical domains visible wherever the brand is mentioned.
+
+### Revised competitive conclusion
+The market is more crowded in pre-departure preparation than the earlier three-competitor comparison suggested. New2China, Land in CN, GoChinaReady and Ready? China! all publicly describe preparation, readiness, or rehearsal features. GoGo China Trip also markets preparation and local support. Therefore, GoChinaTrip must not position itself as uniquely “prevention-first” or claim that competitors only provide after-arrival rescue.
+
+The defensible hypothesis is narrower and testable: GoChinaTrip combines a readiness self-assessment, stage-based preparation hub, six-scenario browser rehearsal, and documented A2A + SSAP methodology, with explicit fallbacks and evidence boundaries. Whether this integration is more useful than alternatives must be tested with matched user tasks and outcomes.
+
+Sources: https://gochinaready.com/en/ ; https://www.readychinatravel.com/ ; https://gogochinatrip.com/ . These are public-page feature observations, not quality rankings or user-outcome evidence.
