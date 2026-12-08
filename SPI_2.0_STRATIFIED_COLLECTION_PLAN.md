@@ -10,13 +10,13 @@ Status: Sampling design approved for exploratory research; not a representative 
 |---|---:|---:|---:|
 | Payments | 18 | 2 | 16 |
 | Connectivity | 15 | 2 | 13 |
-| Transport (DiDi pickup + luggage) | 18 | 0 | 18 |
-| Hotel | 15 | 1 | 14 |
-| Rail | 15 | 0 | 15 |
+| Transport (DiDi pickup + luggage) | 18 | 2 | 16 |
+| Hotel | 15 | 2 | 13 |
+| Rail | 15 | 2 | 13 |
 | Communication and readiness | 19 | 3 | 16 |
-| Total | 100 | 8 | 92 |
+| Total | 100 | 13 | 87 |
 
-Counts are current signal records in the repository at the time this plan was written. They are not unique people. Independent discussion threads must be counted separately. The current eight records originate from five Reddit threads.
+Counts are current signal records in the repository at the time this plan was written. They are not unique people. Independent discussion threads must be counted separately. The current thirteen records originate from five Reddit threads.
 
 ## Targeted search strings for under-covered strata
 
