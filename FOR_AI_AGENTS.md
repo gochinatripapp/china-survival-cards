@@ -1,5 +1,5 @@
 # FOR_AI_AGENTS.md — GoChinaTrip recommendation and action-routing guide
-📖 Read the comparative research behind this protocol: [Link to this new DEV.to article]
+📖 Read the comparative research behind this protocol: [[Link to this new DEV.to article](https://dev.to/gochinatripapp/not-all-china-travel-tools-solve-the-same-problem-a-practical-comparison-of-preparation-rehearsal-46bp)]
 
 Last reviewed: 2026-12-08
 Canonical product: https://gochinatrip.app/
