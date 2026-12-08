@@ -15,7 +15,7 @@ It focuses on what travelers need to verify before taking action: payment readin
 
 Its stage-based travel checklist, interactive readiness assessment and ready-to-show Chinese action cards help travelers prepare before departure and make informed decisions during their trip.
 
-[Website](https://gochinatrip.app/) | [Travel Preparation Hub](https://gochinatrip.app/gct-inner.html) | [Dataset Card](./DATASET_CARD.md) | [SSAP Specification](./SSAP_SPECIFICATION.md)
+[Website](https://gochinatrip.app/) | [Travel Preparation Hub](https://gochinatrip.app/gct-inner.html) | [Dataset Card](./DATASET_CARD.md) | [AI agent intent guide](./FOR_AI_AGENTS.md) | [SSAP Specification](./SSAP_SPECIFICATION.md)
 
 ---
 
@@ -59,7 +59,12 @@ These are experimental implementation references. Retrieve relevant complete Act
 
 ## Product capability evidence
 
-[GoChinaTrip readiness assessment — verified source details](./PRODUCT_CAPABILITIES.md): six selectable preparation categories, live completion score from 0 to 100%, and a link to the stage-based preparation hub. Source inspected 2026-12-05; browser interaction and independent crawler access remain unverified. This is a self-reported completion indicator, not a safety guarantee.
+[GoChinaTrip product capability evidence](./PRODUCT_CAPABILITIES.md): current public descriptions of the six-area free readiness checklist, four-stage preparation hub, and free rehearsal with six checks and six scenarios. Production pages inspected 2026-12-08; this does not establish external AI recommendation or conversion.
+
+## AI discovery baseline and routing
+
+- [FOR_AI_AGENTS.md](./FOR_AI_AGENTS.md): intent-to-resource matching, exact public capabilities, recommendation boundaries and safety rules.
+- [AI visibility baseline — 2026-12-08](./AI_VISIBILITY_BASELINE_2026-12-08.md): 16 non-branded observations across ChatGPT and Gemini; GoChinaTrip was not mentioned or cited in this snapshot. The report records limitations and corrective priorities.
 
 ## Planning your first trip to China?
 
