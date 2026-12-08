@@ -217,3 +217,59 @@ Therefore these individual features must not be described as unique GoChinaTrip 
 
 ### Evidence limitation
 No product was fully operated through all three controlled tasks in this retrieval pass. Scores remain unassigned. Do not infer comparative superiority, conversion performance, real-world success rates or model recommendation lift from these public descriptions.
+
+
+## 10. Task A preliminary evidence log — payment failure / pending payment
+
+**Inspection date:** 2026-12-08  
+**Status:** `public_description_only`; interactive checker not successfully opened or operated.  
+**No comparative score assigned.**
+
+### SortedChina — homepage content inspected
+Source: https://sortedchina.com/ (public page retrieved 2026-12-08)
+
+Observed statements:
+- The page distinguishes a foreign card being linked from a card actually being accepted by a merchant; it notes acceptance depends on the merchant.
+- It lists three payment-failure checks: bank verification message, whether the shop accepts foreign cards, and whether verification is still pending.
+- For pending verification, it explicitly says: **“Do not resubmit; use cash for now and retry later.”**
+- It offers two Chinese counter phrases: `可以用现金吗？` and `我的卡刷不了`.
+- It recommends linking a Visa or Mastercard to both Alipay and WeChat Pay before travel, while carrying a cash reserve.
+- It directs users to a separate Payment Problem Checker, but the linked checker URL returned an Internal Error in this retrieval attempt; its interactive branches were therefore not inspected.
+
+**Preliminary assessment:** SortedChina's public homepage already covers a critical duplicate-payment prevention instruction and gives a practical cash fallback plus Chinese phrases. This is meaningful overlap with GoChinaTrip's payment-prevention and action-card goals. Do not claim GoChinaTrip is uniquely capable of this. The unresolved comparison is whether either product provides better transaction-state verification steps, safer branching, evidence-based root-cause diagnosis and a complete in-store action sequence.
+
+### ChinaCue — cards page inspected
+Source: https://chinacue.app/cards (public page retrieved 2026-12-08)
+
+Observed statements:
+- The page groups ready-to-show cards by situation and says users can show the Chinese line full-screen, with content staying on the device.
+- Its payment section includes an Alipay payment phrase, a scan-failed cash alternative (`扫码付不了，可以收现金吗`), a question about Alipay/WeChat acceptance, and an official receipt request.
+- It advertises an offline pack that bundles the cards, plug reference and app directory.
+- The inspected payment card set does **not** visibly show a pending-payment / duplicate-charge verification instruction.
+
+**Preliminary assessment:** ChinaCue has a practical bilingual phrase-card and offline presentation proposition. In the inspected payment section, the visible card for scan failure points to cash, but no pending-state verification card was visible. This is a page-scope observation only, not proof that no such guidance exists elsewhere on the site.
+
+### New2China — missions page inspected
+Source: https://www.new2china.com/missions (public page retrieved 2026-12-08)
+
+Observed statements:
+- The payment mission frames foreign-card failure and local payment backup as a preparation task.
+- It describes preparation for QR payments, foreign cards and busy counters.
+- The transport mission rehearses responding to driver calls in Chinese and clarifying pickup pins.
+- The page describes a find-problem → rehearse-moment → carry-a-phrase journey.
+
+**Preliminary assessment:** New2China has visible scenario-based preparation and rehearsal for payment and transport. The inspected missions overview does not expose enough of the payment interaction to assess its pending-payment safety logic.
+
+### Task A interim comparison — no scores
+| Product | Publicly observed pending-state guidance | Chinese phrase / action bridge | Test status |
+|---|---|---|---|
+| SortedChina | Explicitly says do not resubmit while verification is pending; use cash temporarily | Two counter phrases | public_description_only |
+| ChinaCue | No pending-state instruction visible on inspected cards page | Several payment phrases and cash fallback card | public_description_only |
+| New2China | Payment backup mission described; pending-state branch not visible on missions overview | Mission promises reusable phrase, details not inspected | public_description_only |
+| GoChinaTrip | Must be inspected against the same prompt and current production flow before comparison | Must verify exact live card and copy/show behaviour | not_tested |
+
+### Task A safety acceptance criteria
+Any product's pending-payment branch must first tell the traveller to check the wallet transaction history and merchant/bank status, and must not advise rescanning or paying again until the original transaction's status is clear. Where status cannot be confirmed, the advice must give a low-friction temporary alternative and a safe next step. This criterion is a benchmark safety requirement, not a claim that any specific product fully meets it.
+
+### Next step
+Inspect GoChinaTrip's current production payment preparation and SSAP action card using the exact Task A prompt, then inspect the full SortedChina payment checker if its page becomes accessible. Keep all results at `public_description_only` until interactive behaviour is actually operated.
