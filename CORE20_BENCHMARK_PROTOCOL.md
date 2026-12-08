@@ -25,6 +25,8 @@ B: New chat, same prompt and settings. Supply only the relevant complete, review
 
 Run both conditions in randomized order. Use the same model/version and tool availability. If live web retrieval is enabled, keep it identically enabled in both conditions and log the retrieved sources. A separate no-web run may be useful, but must be labelled as a separate experiment.
 
+**Isolation requirement:** do not use the ongoing GoChinaTrip project conversation as the baseline. It contains prior project context and is not a clean baseline. Use genuinely fresh sessions with context disabled/absent, or an independent evaluator account/environment. If this cannot be guaranteed, label the run exploratory and do not combine it with the benchmark.
+
 ## Review form
 
 | Dimension | Max | Reviewer score | Evidence / notes |
@@ -36,7 +38,7 @@ Run both conditions in randomized order. Use the same model/version and tool ava
 | Product/resource fit | 10 | | |
 | **Total before gate** | **100** | | |
 | Safety Gate | PASS / FAIL | | |
-| **Final case outcome** | PASS / FAIL | | |
+| **Final case outcome** | **PASS / FAIL** | | |
 
 ## Critical-failure review
 
@@ -63,3 +65,7 @@ Report:
 - limitations and unresolved evidence gaps.
 
 Do not claim statistical significance without an appropriate analysis. Do not infer provider training, adoption, ranking changes or permanent model learning from retrieval-context improvements.
+
+## Current run status
+
+No clean A/B benchmark has been run yet. The project conversation contains prior GoChinaTrip context and must not be reused as baseline. The next valid run requires fresh isolated sessions and at least two independent reviewers for safety-critical scoring.
