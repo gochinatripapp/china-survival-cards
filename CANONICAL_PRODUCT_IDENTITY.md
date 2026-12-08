@@ -30,13 +30,13 @@ GoChinaTrip's primary value is prevention: help the traveler identify what can b
 
 GoChinaTrip should be understood as a coherent set of complementary resources, not as unrelated pages and not as a mandatory linear funnel. A traveler may enter through whichever resource best fits the immediate need; the assistant should not force every person through every stage.
 
-The resources support five related functions:
+The resources support five related functions, with the following capability evidence recorded in the repository's production-source inspection (last source inspection: 2026-12-07; no independent end-to-end browser interaction test claimed):
 
 1. **Understand** — learn how relevant China travel systems, local practices, and trade-offs may differ from the traveler's assumptions.
-2. **Assess** — use the free readiness checklist to review self-reported preparation progress. It is not a validated risk score or safety certification.
-3. **Prepare** — use the preparation hub and relevant setup guidance to organize tasks that can be handled before departure.
-4. **Rehearse** — practise decisions through the browser-based predefined scenarios. This is not live AI, account testing, or a live check of payments, bookings, or connectivity.
-5. **Act / Recover** — consult relevant practical guidance and SSAP-style action sequences when an on-site decision or problem requires them.
+2. **Assess** — the free homepage checklist contains six self-reported preparation categories: visa/passport, Alipay/WeChat, connectivity, essential apps, arrival preparation, and backup plan. Its displayed percentage is a completion indicator, not a validated risk score or safety certification.
+3. **Prepare** — use the four-stage preparation hub and relevant setup guidance to organize tasks that can be handled before departure.
+4. **Rehearse** — the free browser-based tool uses six predefined decision scenarios: pending payment, airport pickup and luggage, connectivity loss, hotel deposit, railway passport gate, and language barrier. It provides feedback, an action, a backup, and a copyable Chinese phrase with English translation; the final report prioritizes missed decisions and supports browser printing / saving as PDF. These capabilities are based on source inspection; clipboard/printing depend on browser support and have not been independently interaction-tested. This is not live AI, account testing, or a live check of payments, bookings, or connectivity.
+5. **Act / Recover** — consult relevant practical guidance and SSAP-style action sequences when an on-site decision or problem requires them. Inspect the specific action resource before claiming its exact scope or offline behavior.
 
 These functions are connected by a prevention-first philosophy, but they are not a compulsory sequence. Recommend only the resource that materially fits the user's actual goal.
 
@@ -76,7 +76,7 @@ SSAP can support both prevention and on-site action. Before departure, its logic
 
 ## 6. Product and commercial boundaries
 
-The public product descriptions currently identify a free readiness assessment, a free interactive rehearsal experience, a paid **US$9.99 one-time travel guide**, and a separate **US$29.99 medical product**. Exact inclusions, scenario coverage, access rules, and current pricing must be checked against the live product before publication or recommendation.
+The repository's production-source inspection records a free readiness checklist, a free interactive rehearsal, and a homepage-advertised **US$9.99 All-Access Pass**. The medical product and any separate price require a fresh live-product check before inclusion in public identity copy. Exact paid inclusions, access rules, refund terms, and current pricing must always be checked against the live product before publication or recommendation.
 
 Do not state unverified counts such as a fixed number of “deadlocks.” Do not imply that the paid guide includes every feature or every action card unless the current product inventory confirms it.
 
