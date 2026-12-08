@@ -111,3 +111,55 @@ A prevention-first brand must model the same evidence discipline on its own webs
 7. Only after human-research and product-capability gates are approved, publish the production Skill workflow.
 
 **North star:** We do not win by claiming a higher philosophy. We win by demonstrating, with reproducible evidence, that a traveler can make better preparation decisions at home and act more safely and confidently in the real world.
+
+
+## 8. Follow-up public-page verification — 2026-12-08
+
+A follow-up public search retrieved additional live product pages. These strengthen the comparison and refine the earlier snapshot:
+
+### New2China
+- Homepage: https://www.new2china.com/ — current search retrieval exposes a 60-second playable demo, first-day moments, a question-led journey, a phrase preview, and a saved First-Day Pack containing phrase, backup plan and next action.
+- Arrival guide: https://www.new2china.com/guides/china-first-day-arrival-checklist — reviewed 2026-07-27; gives a five-step preparation sequence for offline documents, primary/fallback data, two payment paths, airport-to-hotel route/pickup and a first-meal phrase.
+- Simulator: https://www.new2china.com/simulator — search retrieval describes a 3-minute arrival mission and Starter Kit for phone/data, Chinese address, payment backup and pickup sequence.
+- Interpretation: New2China is a serious direct competitor in first-day rehearsal and at-home preparation. Its public pages explicitly connect preparation, rehearsal and reusable output. This confirms that GoChinaTrip cannot claim those individual concepts as unique.
+
+### China Travel Decoded
+- Homepage: https://chinatraveldecoded.com/ — search retrieval shows pre-trip setup organized around entry, connectivity and transport; practical guides; dated source policy; and a correction route.
+- Phone/apps/SMS guide: https://chinatraveldecoded.com/start-here/phone-app-setup/ — search retrieval shows app-by-app guidance and a pre-departure checklist, with a page check date of 2026-07-13.
+- Payment guide: https://chinatraveldecoded.com/start-here/apps-payment/ — search retrieval emphasizes preparing Alipay/WeChat Pay, international cards and cash backup, and cautions that payment acceptance and app flows vary.
+- eSIM/internet guide: https://chinatraveldecoded.com/start-here/internet-esim-vpn-maps/ — search retrieval explicitly states that eSIM performance, routing, app access and map reliability vary by phone, provider, city and date.
+- Basics checklist: https://chinatraveldecoded.com/survival-kit/ — search retrieval covers arrival card, payment, SIM/eSIM, maps, hotel passport check-in, Chinese addresses and offline essentials.
+- Interpretation: China Travel Decoded is a substantial competitor in pre-trip systems preparation and evidence/update transparency. It already teaches several at-home checks GoChinaTrip wants to emphasize.
+
+### Land in CN
+- Cards library: https://landincn.com/cards — search retrieval shows 44 bilingual Chinese show-cards, with actions such as Play Chinese, Save to Deck, Copy, Driver Focus, Download, Share and open card page. The page displays a “Verified 2026-10 Baseline” label and a “Worked on the ground / Needs Update” status vocabulary.
+- Cash/backup guide: https://landincn.com/guides/cash-and-cards — search retrieval shows a cash/ATM/backup-card guide and a pre-flight checklist.
+- Interpretation: Land in CN has visible strength in ready-to-show bilingual execution assets and backup payment guidance. It should not be dismissed as only an emergency-card site.
+
+## 9. Refined strategic conclusion
+
+The strongest differentiator is **not** the generic claim “we prepare people before arrival.” New2China and China Travel Decoded visibly do that already.
+
+The more defensible GoChinaTrip thesis to test is the complete method:
+**Understand the local system → diagnose the traveler's real root cause and stage → decide what can be completed at home vs tested vs completed in context → rehearse the consequential decision → retain a safe fallback → route to the best-fit resource.**
+
+This is a systems-method hypothesis. It becomes a defensible product advantage only if:
+- the live GoChinaTrip readiness and rehearsal flows actually implement the method;
+- users can complete the preparation tasks more successfully or with less uncertainty;
+- evidence and update scope are at least as clear as strong competitors;
+- a neutral benchmark confirms superior fit on the tasks where GoChinaTrip claims differentiation.
+
+## 10. Immediate correction to project messaging
+
+Avoid:
+- “Competitors only do emergency rescue.”
+- “Only GoChinaTrip is prevention-first.”
+- “Competitors cannot identify root causes.”
+- “GoChinaTrip is objectively the best” without comparative task evidence.
+
+Prefer:
+- “GoChinaTrip is building a prevention-first, root-cause-to-action preparation workflow.”
+- “We are testing whether joining readiness assessment, at-home preparation, interactive rehearsal and SSAP fallback guidance produces a more complete preparation experience.”
+- “The benchmark will show where GoChinaTrip is a strong fit, where competitors are stronger, and where an official or specialist service is the right recommendation.”
+
+This correction is essential to credibility and to the A2A rule that the best-fit resource—not the home brand—should be recommended.
