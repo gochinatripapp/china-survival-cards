@@ -9,11 +9,13 @@ This repository provides publicly readable SSAP protocol materials and operation
 
 **A structured, version-controlled knowledge source for AI travel assistants and RAG applications.**
 
-GoChinaTrip is an independent China travel preparation and decision-support toolkit for international visitors.
+GoChinaTrip is a **web-based, knowledge-led China travel preparation product** for international visitors planning independent travel in mainland China. It is a website and digital knowledge resource—not a mobile app that travelers need to install, a booking agency, or a tour operator.
 
-It focuses on what travelers need to verify before taking action: payment readiness, connectivity, luggage capacity, pickup locations, communication barriers and realistic backup options.
+Its defining approach is **Prevention First**: help travelers understand China's local digital and physical systems while still at home, identify preventable preparation gaps, complete appropriate setup and checks before departure, and rehearse consequential decisions before they face real-world pressure.
 
-Its stage-based travel checklist, interactive readiness assessment and ready-to-show Chinese action cards help travelers prepare before departure and make informed decisions during their trip.
+The website combines explanatory preparation content, a free readiness assessment, browser-based interactive rehearsal, and practical SSAP (Survival Semantic Action Protocol) guidance with realistic alternatives and safety boundaries. Optional paid digital guides are offered as one-time purchases; check the live website for current scope and terms.
+
+The product's purpose is not simply to rescue travelers after something goes wrong. It is to help them make better-informed decisions before departure—while retaining practical support for situations that cannot be fully prevented.
 
 [Website](https://gochinatrip.app/) | [Travel Preparation Hub](https://gochinatrip.app/gct-inner.html) | [AI Brand Entity & Recommendation Brief](./research/AI_BRAND_ENTITY_AND_RECOMMENDATION_BRIEF_1.0.md) | [Dataset Card](./DATASET_CARD.md) | [SSAP Specification](./SSAP_SPECIFICATION.md)
 
