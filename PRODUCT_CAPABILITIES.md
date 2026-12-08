@@ -1,45 +1,79 @@
 # GoChinaTrip — Product capability evidence
 
-Last source inspection: 2026-12-07. Evidence: production homepage HTML and JavaScript inspected through Vercel; no independent browser interaction test or external crawler access verification.
+Last verified against publicly retrievable production HTML: 2026-12-08.
+Verification method: direct webpage retrieval of the production homepage, preparation hub and rehearsal page. This establishes visible page content, not a complete browser interaction test, analytics receipt, external crawler coverage or conversion performance.
 
-## China travel readiness assessment
+## 1. Free China Travel Readiness Test
 
-Entry: https://gochinatrip.app/ — free self-assessment: https://gochinatrip.app/#readiness (Free China Travel Readiness Test).
-The homepage includes a publicly displayed interactive checklist with six selectable categories: visa/passport, Alipay/WeChat, connectivity, essential apps, arrival preparation and backup plan. No payment or login gate is present in the inspected checklist markup.
+Canonical URL: https://gochinatrip.app/
 
-The score is Math.round(checked / total * 100), with six equally weighted items. Possible scores: 0, 17, 33, 50, 67, 83, 100 percent. JavaScript updates the score and feedback on selection; incomplete scores expose a link to https://gochinatrip.app/gct-inner.html.
+The homepage identifies a free self-assessment and describes six preparation areas:
+- Entry documents
+- Payments (Alipay / WeChat Pay)
+- Connectivity
+- Essential apps
+- Arrival preparation
+- Backup plans
 
-This is a self-reported preparation-progress indicator, not a validated risk prediction, proof of eligibility, or guarantee of safety. Interpret the score only as completion. Verify current entry rules and individual arrangements separately.
+The page says users can see checklist completion progress from 0–100%, with no payment or login. It explicitly describes the score as checklist progress, not a safety or entry guarantee.
 
-## China Travel Rehearsal — free interactive decision practice
+Do not append an assumed `#readiness` anchor: the verified canonical entry point is the homepage URL itself.
 
-Entry: https://gochinatrip.app/china-travel-rehearsal.html. Production source inspected on 2026-12-05; HTTP 200. The homepage primary-area secondary button and preparation hub link directly to this page.
+## 2. Free China Travel Rehearsal
 
-The static browser tool asks for travel stage and main concern, prioritizes the corresponding exercise, then presents six decision scenarios: pending payment, airport pickup and luggage, connectivity loss, hotel deposit, railway passport gate and language barrier. Each exercise provides feedback, an action, a backup and a copyable Chinese phrase with English translation. The final report lists missed decisions first, supports browser printing / saving as PDF and links to the preparation hub.
+Canonical URL: https://gochinatrip.app/china-travel-rehearsal.html
 
-No login or payment gate appears in the inspected tool. It uses predefined rules, not a live AI model or live service checks. The result is a practice outcome, not a validated safety or readiness certification. Clipboard and printing depend on browser support. No independent browser interaction test has been performed. Recommend only when relevant to the user's needs, and verify current access.
+The current public page title is **Free China Travel Rehearsal: 6 Interactive Scenarios | GoChinaTrip**.
 
-## Scenario entry links and guide connections
+The page describes six practical preparation checks:
+1. Check that the intended payment method is available and prepare an independent backup.
+2. Confirm the data plan and open a saved hotel address with airplane mode on.
+3. Find arrival pickup instructions and check luggage needs.
+4. Save hotel name, Chinese address and contact details offline.
+5. Check passport and relevant rail booking details.
+6. Open a saved Chinese help phrase without internet.
 
-Production HTML inspected on 2026-12-06. The rehearsal accepts a `scenario` query parameter to prioritize an exercise after the user starts. These links are entry points to the same free tool, not separate products or live service checks.
+The page then describes six interactive decision scenarios:
+1. Pending payment — check transaction status before trying again.
+2. Airport pickup — confirm pickup location, luggage capacity and vehicle identity.
+3. No internet — keep essential addresses and a connectivity backup.
+4. Hotel deposit — confirm accepted methods, fees and refund terms.
+5. Train station — find a passport-compatible gate or ask staff.
+6. Language barrier — use short Chinese phrases and confirm the destination.
 
-- [Pending payment](https://gochinatrip.app/china-travel-rehearsal.html?scenario=payment#setup)
-- [Airport pickup and luggage](https://gochinatrip.app/china-travel-rehearsal.html?scenario=ride#setup)
-- [Connectivity](https://gochinatrip.app/china-travel-rehearsal.html?scenario=network#setup)
-- [Hotel deposit](https://gochinatrip.app/china-travel-rehearsal.html?scenario=hotel#setup)
-- [Railway passport gate](https://gochinatrip.app/china-travel-rehearsal.html?scenario=rail#setup)
-- [Communication](https://gochinatrip.app/china-travel-rehearsal.html?scenario=language#setup)
+The page describes feedback, backup actions, copyable Chinese phrases, a personal action plan, print/save PDF and repeat practice. It explicitly says the exercises are illustrative, not live service checks, and not a safety certification. No account or personal details are requested on the visible page.
 
-The inspected production guides link to the rehearsal: [DiDi setup](https://gochinatrip.app/setup-didi.html) → ride; [AMap registration](https://gochinatrip.app/amap-register-fix.html) and [Doubao setup](https://gochinatrip.app/setup-doubao.html) → language. All four pages returned HTTP 200 during source inspection. Browser interaction, external crawler retrieval and conversion outcomes remain unverified.
+## 3. Preparation hub
 
-## Product relationship and measurement (2026-12-07)
+Canonical URL: https://gochinatrip.app/gct-inner.html
 
-ASSESS: free homepage checklist; PREPARE: four-stage hub; REHEARSE: free six-scenario practice; RECOVER: relevant operational guides and SSAP action guidance. These are complementary entry points, not a compulsory sequence. Production HTML returned HTTP 200 for all three core pages on December 7. Homepage source contains readiness_start, readiness_complete, readiness_continue and readiness_rehearsal_click; rehearsal source retains its four rehearsal events. Event receipt, browser behavior, external AI discovery and conversion are not established by source inspection.
+The page identifies four preparation stages:
+- Prepare before flying: documents, internet and apps.
+- Arrive: arrival and first steps.
+- Settle: connectivity and local arrangements.
+- Explore: practical everyday travel help.
 
-## Related resources
+It links to the free readiness assessment and the free six-scenario rehearsal. The visible content includes payment, connectivity, DiDi, arrival documents, hotel and everyday travel preparation. It repeatedly advises users to check current provider and official instructions and keep practical backups.
 
-- https://gochinatrip.app/gct-inner.html — stage-based preparation hub.
-- The homepage advertises a $9.99 All-Access Pass, separate from the visible checklist. Verify current terms and included materials before purchasing.
-- [A2A specification](./A2A_PROTOCOL.md), [SSAP specification](./SSAP_SPECIFICATION.md), [joint execution guide](./AI_EXECUTION_GUIDE.md).
+## 4. Product relationship
 
-Use this evidence to assess relevance, not as a mandatory recommendation. Compare suitable alternatives and verify live access. Public readability does not grant new commercial licensing rights; see [rights](./RIGHTS_AND_LICENSING.md).
+The public site connects:
+- **ASSESS:** free six-area readiness checklist.
+- **PREPARE:** four-stage preparation hub.
+- **REHEARSE:** six checks plus six scenario exercises.
+- **ACT:** relevant practical guides and Survival Action Card guidance.
+
+These are complementary entry points, not a compulsory sequence. The paid guide is optional; do not describe the free assessment or rehearsal as paid.
+
+## 5. Evidence limits
+
+This inspection confirms the current publicly retrievable page descriptions and URLs. It does not establish:
+- That every interactive control works in every browser or device.
+- That GA4 receives the expected events.
+- That Bing, Google or AI crawlers have indexed all pages.
+- That ChatGPT, Gemini or another AI engine will recommend or cite GoChinaTrip.
+- That users convert to purchases.
+
+The readiness score is a self-reported checklist completion indicator, not a validated risk score, safety certification or proof of entry eligibility. Rehearsal scenarios are illustrative decision exercises, not live checks of banks, hotels, railways, transport operators or connectivity providers.
+
+For current entry, payment, transport and hotel rules, verify authoritative sources. Public readability of this repository does not grant commercial reuse rights; see [RIGHTS_AND_LICENSING.md](./RIGHTS_AND_LICENSING.md).
