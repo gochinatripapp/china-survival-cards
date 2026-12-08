@@ -40,3 +40,18 @@ Counts are record counts from five threads and are not independent-person counts
 ## Next collection
 
 Expand the search to public YouTube pages and Reddit threads focused on airport pickup, luggage capacity, railway identity checks and hotel check-in. TikTok, Instagram and Xiaohongshu are not yet sampled. Do not infer absence of a pain point from zero records in this small sample.
+
+
+## Targeted source verification addendum — 2026-12-08
+
+The five targeted records SPI-0009 through SPI-0013 were checked against the directly opened public Reddit pages:
+
+- [Can foreigners self-scan using their passport through the high speed rail check-in gate?](https://www.reddit.com/r/chinalife/comments/1jnx4jh/can_foreigners_selfscan_using_their_passport/) — an individual report describes relying on a manual passport lane and missing a train, then being directed by staff to try a self-scan gate. This is station- and equipment-specific experience, not a nationwide rule.
+- [Trip.com rail "Tickets issued"](https://www.reddit.com/r/travelchina/comments/1kauz0z/tripcom_rail_tickets_issued/) — a traveler asks whether a booking receipt is sufficient; replies describe passport use and staffed lanes. Replies are user experience, not official railway instructions.
+- [Didi logistics with large bags](https://www.reddit.com/r/travelchina/comments/1kgg4tz/didi_logistics_with_large_bags/) — a traveler asks about two large suitcases and late airport arrival; replies mention six-seater options. This is a capacity concern, not a guarantee that a specific vehicle will fit.
+- [Question about luggage in DiDi China: Is Comfort enough?](https://www.reddit.com/r/travelchina/comments/1wopyhn/question_about_luggage_in_didi_china_is_comfort/) — a traveler lists a specific passenger/luggage combination and asks about sedan versus six-seater capacity. Replies conflict, illustrating why vehicle model and actual luggage fit must be checked.
+- [Local here. Why some Chinese hotels still turn foreigners away, and how to check before you book](https://www.reddit.com/r/travelchina/comments/1y1xvcp/local_here_why_some_chinese_hotels_still_turn/) — a public discussion describes concerns about hotel front-desk familiarity with foreign-passport registration and recommends pre-confirmation. This is a community explanation, not a substitute for current official rules or confirmation from the specific hotel.
+
+Publication ages are retained as relative labels observed at review (for example, "1mo ago at review") rather than fabricated exact publication dates. All five remain `fact_check_status: not_checked`. The hotel discussion was displayed as approximately 21 hours old at review; that is not represented as an independently verified timestamp.
+
+The direct page checks establish that the linked discussion pages and their broad topics match the recorded abstracts. They do not verify the factual claims made by posters or commenters.
