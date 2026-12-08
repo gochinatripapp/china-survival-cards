@@ -318,5 +318,36 @@
     "approved_by": null,
     "approved_at": null,
     "publication_allowed": false
+  },
+  "editorial_safety_review": {
+    "reviewed_on": "2026-12-08",
+    "status": "proposed_claims_reviewed_not_adopted_without_evidence",
+    "claims_not_to_publish_as_facts": [
+      {
+        "claim": "A universal Alipay 3% fee for transactions above RMB 200.",
+        "reason": "Current evidence in this research snapshot does not establish a universal fee rule; verify the live product terms for the specific transaction."
+      },
+      {
+        "claim": "SMS verification is often required by all relevant apps or data-only eSIMs generally fail.",
+        "reason": "App, account, provider, device and verification flows vary."
+      },
+      {
+        "claim": "Boutique hotels or guesthouses generally lack a legal registration system or cannot accept foreign guests.",
+        "reason": "No such general conclusion follows; separate national/local rules from the exact property's operational capability."
+      },
+      {
+        "claim": "A universal 15-minute train boarding window, 130 cm luggage restriction, or universal manual passport gate requirement.",
+        "reason": "Requires current route-, train- and station-specific authoritative evidence."
+      },
+      {
+        "claim": "DiDi Express cannot fit two large suitcases, or Premier/seven-seat categories guarantee a particular capacity.",
+        "reason": "Vehicle model, seat configuration, passenger count and luggage dimensions vary; no fixed capacity is supported."
+      },
+      {
+        "claim": "Drivers generally cancel when communication fails.",
+        "reason": "The current sample does not establish prevalence or causation."
+      }
+    ],
+    "publication_rule": "Publish only scoped, current, evidence-supported claims. Treat social signals as demand evidence, not policy evidence or prevalence data."
   }
 }
