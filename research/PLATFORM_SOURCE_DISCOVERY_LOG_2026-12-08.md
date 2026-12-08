@@ -161,3 +161,87 @@ For each source above:
 - retain `fact_check_status: not_checked` until any factual claim is independently verified from authoritative current sources.
 
 **No source in this discovery log authorizes a policy claim or a product ranking.**
+
+
+## F. Directly retrieved source pages — additional verification pass
+
+The following public pages were opened directly during a second research pass on 2026-12-08. This improves provenance beyond a search-result-only lead, but does not mean every comment in each thread was exhaustively reviewed.
+
+### D-01 — Tripadvisor: “Just back from our trip to china - some practical info”
+- **URL:** https://www.tripadvisor.com/ShowTopic-g294211-i642-k15515330-Just_back_from_our_trip_to_china_some_practical_info-China.html
+- **Visible post date:** Mar 22, 2026
+- **Directly retrieved content:** First-time visitors describe downloading Alipay, WeChat, 12306, DiDi and Amap before departure; report activation took effort; describe using an eSIM plus home-provider data; report successful arrival connectivity and payment use, while noting ticketing/mini-program friction.
+- **Research value:** Positive/mixed preparation case. The post explicitly separates pre-trip setup effort from successful in-country use and notes that online setup instructions can be outdated.
+- **Evidence status:** Direct post retrieved; individual experience only. All factual/policy claims remain independently unverified.
+
+### D-02 — Tripadvisor: “Setting up Mobile Apps for China”
+- **URL:** https://www.tripadvisor.com/ShowTopic-g294211-i642-k15296333-Setting_up_Mobile_Apps_for_China-China.html
+- **Visible post date:** approximately 2025 (page shows “1 year ago”); reply dated Apr 3, 2026.
+- **Directly retrieved content:** The initiating traveler asks whether to install/register WeChat, Alipay and DiDi before departure or wait for eSIM activation. A reply recommends setting up accounts at home and checking verification/card linking in advance.
+- **Research value:** Directly expresses the user's intended preparation-stage question: what should be completed at home, and in what order?
+- **Evidence status:** Direct post and one reply retrieved. The advice is community guidance, not provider policy.
+
+### D-03 — Tripadvisor: “do i need a local phone number or esim is fine?”
+- **URL:** https://www.tripadvisor.com/ShowTopic-g294211-i642-k14688477-o10-Do_i_need_a_local_phone_number_or_esim_is_fine-China.html
+- **Visible reply dates:** Aug 24, 2026 and Sep 4, 2026.
+- **Directly retrieved content:** One traveler reports using a travel eSIM plus their normal SIM for banking texts, with Alipay and DiDi working for them. Another contributor says a local Chinese number is not essential for most tourists but recommends checking eSIM compatibility, installing/following provider instructions before arrival, and saving setup details offline; a local number may still be useful for some services.
+- **Research value:** This is a useful counterexample to simplistic “data-only eSIM always fails” claims. It supports a conditional readiness check: verify the exact plan, app flow and SMS need; do not assume a local number is universally mandatory.
+- **Evidence status:** Direct replies retrieved; personal experience and contributor advice only.
+
+### D-04 — Tripadvisor: “My experience with internet and payment apps in China”
+- **URL:** https://www.tripadvisor.com/ShowTopic-g294211-i642-k15446891-My_experience_with_internet_and_payment_apps_in_China-China.html
+- **Visible post date:** Oct 21, 2025.
+- **Directly retrieved content:** Traveler describes anxiety before a 240-hour transit stay, installing a travel eSIM and Alipay before arrival, and reports both worked for their trip.
+- **Research value:** Positive preparation example; supports the hypothesis that arranging connectivity and payment before landing can reduce uncertainty.
+- **Evidence status:** Direct initiating post retrieved; individual historical account. Its broad statements about internet and payment conditions are not adopted as current policy facts.
+
+### D-05 — Tripadvisor: “First time travelling”
+- **URL:** https://www.tripadvisor.com/ShowTopic-g294211-i642-k15517974-First_time_travelling-China.html
+- **Visible reply date:** Apr 3, 2026.
+- **Directly retrieved content:** A traveler recommends preparing Alipay/WeChat in advance, notes that separate service functions (such as ride-hailing or transit) may need separate setup, and suggests downloading offline Chinese dictionary data.
+- **Research value:** Supports the distinction between installing a platform app and configuring the particular service/task inside it. It also highlights offline language preparation.
+- **Evidence status:** Direct reply retrieved; personal advice only, not universal app requirements.
+
+### D-06 — Tripadvisor: “Essential Blueprint for Planning Your First Trip to China”
+- **URL:** https://www.tripadvisor.com/ShowTopic-g294211-i642-k15509691-Essential_Blueprint_for_Planning_Your_First_Trip_to_China-China.html
+- **Directly retrieved content:** Forum advice discusses roaming eSIMs that may be data-only, phone-number/SMS limitations for some Wi-Fi registration flows, variable VPN reliability, passport use for trains/attractions, and Trip.com ticket request timing.
+- **Research value:** Useful discovery of several separate preparation questions. Each must be fact-checked independently and scoped to the relevant provider, station, app, and date.
+- **Evidence status:** Direct page excerpt retrieved; community advice only. No provider or railway rule is verified by this post.
+
+### D-07 — Tripadvisor: “Travel Independently to China in March 2026”
+- **URL:** https://www.tripadvisor.com/ShowTopic-g294211-i642-k15293612-Travel_Independently_to_China_in_March_2026-China.html
+- **Directly retrieved content:** Forum response discusses payment app setup, DiDi, maps, passport use for trains and attractions, and local transport.
+- **Research value:** Useful broad preparation checklist lead; demonstrates the range of unfamiliar systems a first-time independent traveler may need to consider.
+- **Evidence status:** Direct reply excerpt retrieved; advice and experience are not official policy.
+
+### D-08 — Tripadvisor: “Travelling China as a foreigner - UPDATE”
+- **URL:** https://www.tripadvisor.com/ShowTopic-g294211-i642-k14446402-Travelling_China_as_a_foreigner_UPDATE-China.html
+- **Directly retrieved content:** A returning traveler reports that a later trip felt smoother after using Alipay and a locally purchased SIM; the thread excerpt includes earlier difficulties setting up WeChat Pay and DiDi payment.
+- **Research value:** Longitudinal first-person contrast: preparation and tool configuration can change the travel experience, while different payment and connectivity paths have distinct trade-offs.
+- **Evidence status:** Direct post/reply excerpts retrieved; historical individual reports, not current rules.
+
+### D-09 — FlyerTalk: “Opinion: without Alipay and Wechat Pay, you are screwed in Shanghai”
+- **URL:** https://www.flyertalk.com/forum/china/1874720-opinion-without-alipay-and-wechat-pay-you-screwed-shanghai-59-printerfriendly.html
+- **Directly retrieved content:** A traveler asks whether an overseas small Alipay test purchase being rejected predicts failure in mainland China. Replies suggest the test context may differ; another traveler reports an issuer fraud block that was cleared after confirming the transaction.
+- **Research value:** Important nuance for the readiness workflow: a test is only informative if it reproduces the relevant payment route. A failed overseas test should trigger diagnosis, not a blanket conclusion.
+- **Evidence status:** Direct thread excerpt retrieved; historical forum discussion. Not current payment-provider policy.
+
+### D-10 — FlyerTalk: “First time China visitor, how difficult is getting around without Chinese?”
+- **URL:** https://www.flyertalk.com/forum/china/2224545-first-time-china-visitor-how-difficult-getting-around-without-chinese.html
+- **Directly retrieved content:** Recent visible reply recommends downloading Alipay, Amap and Trip.com and preparing apps before travel; also discusses eSIM/SIM options and the usefulness of WeChat.
+- **Research value:** Captures a common planning question and a practical preparation sequence, while inviting a careful distinction between app availability, account setup and actual task readiness.
+- **Evidence status:** Direct reply excerpt retrieved; individual forum advice, not a universal technical requirement.
+
+## G. Revised research interpretation after direct retrieval
+
+The additional direct retrieval materially strengthens one point: the public discussion contains **both successful preparation accounts and friction accounts**. This is important because GoChinaTrip must not frame China travel as inevitably difficult. The strongest product opportunity is to help travelers determine, calmly and before departure, which steps can be completed at home, which should be tested under realistic conditions, which may only complete after arrival, and what fallback is appropriate.
+
+The most useful refinement is to replace blanket messages such as “finish everything before landing” with a three-state preparation model:
+
+1. **Complete at home:** install apps, create accounts where permitted, enter identity/payment details, save addresses and offline essentials.
+2. **Test at home where the provider permits:** device compatibility, eSIM installation/activation instructions, account access, translation/offline resources, and low-risk payment/account checks that genuinely exercise the intended flow.
+3. **Confirm or complete in context:** steps that depend on local networks, issuer authorization, location, provider rules, or arrival-specific identity checks.
+
+This is a research-derived workflow hypothesis, not yet a fully validated product capability or official procedure.
+
+**Source status:** These direct retrieval notes improve provenance for the cited pages. They do not upgrade any social signal's `fact_check_status`; social signals remain demand/experience evidence, not policy facts.
