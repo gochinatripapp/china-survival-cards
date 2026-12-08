@@ -166,3 +166,54 @@ Not yet established:
 Run Task A, B and C through each accessible product using the exact same prompts and evidence protocol. Start with GoChinaTrip, ChinaCue, SortedChina and New2China. Expand to the remaining products only after the first four runs are recorded.
 
 Do not publish comparative superiority claims until the controlled runs are complete and reviewed.
+
+
+## 9. Evidence update — public pages re-opened on 2026-12-08
+
+This section records current public-page evidence from a fresh web retrieval pass. These are still public-surface observations, not hands-on benchmark scores.
+
+### ChinaCue — stronger overlap confirmed
+- The homepage describes five ready-to-show cards, including payment and taxi, and says users can fill details and show them offline. It also advertises 42 phrases.
+- The tools page describes seven tools, including a 20-item pre-departure checklist saved on-device and five offline cards for payment, taxi, allergy, hotel address and emergency.
+- The FAQ says loaded cards are stored in the browser, work offline, and can be printed or saved as PDF.
+- The checklist explicitly includes wallet setup, foreign card, cash, eSIM, documents and hotel address preparation.
+
+Sources:
+- https://chinacue.app/
+- https://chinacue.app/tools
+- https://chinacue.app/checklist
+- https://chinacue.app/cards
+- https://chinacue.app/faq
+
+### SortedChina — stronger overlap confirmed
+- The tools page describes a five-tool browser suite with no sign-up or app install, including eSIM data estimator, payment problem checker, rail map, visa checker and a seven-job pre-flight checklist.
+- The homepage gives a payment-failure sequence: distinguish bank verification, merchant acceptance and pending verification; for pending verification it says not to resubmit, use cash temporarily and retry later.
+- The homepage also describes the order of internet, payments and transport preparation, plus a checklist that saves progress in the browser.
+- This is material overlap with GoChinaTrip's prevention-first proposition, not merely a post-failure rescue tool.
+
+Sources:
+- https://sortedchina.com/
+- https://sortedchina.com/tools
+
+### New2China — stronger overlap confirmed
+- The homepage describes a playable first-day rehearsal with pressure, choice and consequence, then a saved pack containing phrases, backup plans and next steps.
+- The missions page describes payment and transport missions, including foreign-card failure and driver calls/pickup uncertainty.
+- A simulator page describes turning an arrival scene into a starter kit covering phone/data readiness, Chinese address, payment backup and pickup sequence.
+
+Sources:
+- https://www.new2china.com/
+- https://www.new2china.com/missions
+- https://www.new2china.com/simulator
+
+### Benchmark implication
+The competitor set already contains multiple examples of:
+- pre-departure checklists and saved progress;
+- interactive rehearsal and consequence feedback;
+- offline Chinese show-cards;
+- payment failure diagnosis and Chinese cashier phrases;
+- ordered arrival preparation.
+
+Therefore these individual features must not be described as unique GoChinaTrip advantages. The remaining differentiation hypothesis is the quality and continuity of the complete chain: human-reality evidence → root-cause diagnosis → home-stage prevention → rehearsal of decisions → safe physical execution and fallback, with explicit boundaries on when another source is better.
+
+### Evidence limitation
+No product was fully operated through all three controlled tasks in this retrieval pass. Scores remain unassigned. Do not infer comparative superiority, conversion performance, real-world success rates or model recommendation lift from these public descriptions.
