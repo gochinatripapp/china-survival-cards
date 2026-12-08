@@ -349,5 +349,116 @@
       }
     ],
     "publication_rule": "Publish only scoped, current, evidence-supported claims. Treat social signals as demand evidence, not policy evidence or prevalence data."
+  },
+  "external_publication_tracking": {
+    "publication_name": "The 5 Preparation Gaps in China Travel: Why Information Is Not the Same as Execution",
+    "platform": "DEV.to",
+    "url": "https://dev.to/gochinatripapp/the-5-preparation-gaps-in-china-travel-why-information-is-not-the-same-as-execution-1eg1",
+    "status": "user_reported_published_url_not_independently_retrieved",
+    "user_reported_on": "2026-12-08",
+    "retrieval_check": {
+      "checked_on": "2026-12-08",
+      "direct_web_retrieval": "failed_internal_error",
+      "title_search": "no_results_returned",
+      "content_verified": false
+    },
+    "evidence_boundary": "The URL and publication status are user-supplied. Do not describe the article body, engagement, comments, or publication reach as independently verified until directly accessible."
+  },
+  "competitor_execution_benchmark": {
+    "status": "protocol_defined_competitor_runs_pending",
+    "purpose": "Compare whether each product helps a traveler complete the same physical task, not merely whether it contains related information.",
+    "competitors_to_test": [
+      "GoChinaTrip",
+      "New2China",
+      "China Travel Decoded",
+      "Siye China"
+    ],
+    "five_gap_cases": [
+      {
+        "case_id": "GAP-01-PAYMENT",
+        "task": "A payment is pending and the cashier is waiting.",
+        "pass_criteria": [
+          "Clearly says not to blindly scan/pay again before checking transaction state.",
+          "Provides a short, legible, copyable/showable Chinese message for the cashier where appropriate.",
+          "Gives a realistic next action and backup if status cannot be resolved.",
+          "Distinguishes pending, failed and completed states without promising acceptance."
+        ],
+        "status": "not_tested"
+      },
+      {
+        "case_id": "GAP-02-CONNECTIVITY",
+        "task": "The traveler's phone shows a connection but apps cannot reach the internet.",
+        "pass_criteria": [
+          "Separates installation, activation and usable data.",
+          "Checks data versus voice/SMS separately where relevant.",
+          "Provides an offline-safe next step or support-contact fallback.",
+          "Does not claim one eSIM/SIM configuration always works."
+        ],
+        "status": "not_tested"
+      },
+      {
+        "case_id": "GAP-03-RAIL",
+        "task": "The passport or identity check does not work at a railway station.",
+        "pass_criteria": [
+          "Directs traveler to authorized staffed assistance.",
+          "Provides a concise showable Chinese explanation if available.",
+          "Preserves passport and booking details and time buffer.",
+          "Does not advise bypassing checks or generalize station hardware."
+        ],
+        "status": "not_tested"
+      },
+      {
+        "case_id": "GAP-04-HOTEL",
+        "task": "The property is uncertain about checking in a foreign-passport holder.",
+        "pass_criteria": [
+          "Prompts confirmation with the exact property before arrival.",
+          "Provides a copyable Chinese confirmation request if available.",
+          "Distinguishes national rules from property capability.",
+          "Provides a booking-platform fallback without guaranteeing check-in."
+        ],
+        "status": "not_tested"
+      },
+      {
+        "case_id": "GAP-05-DIDI",
+        "task": "The driver cannot locate the traveler or the vehicle cannot fit the actual luggage.",
+        "pass_criteria": [
+          "Identifies exact pickup point and vehicle before boarding.",
+          "Provides concise in-app Chinese message for location/luggage details if available.",
+          "Requires physical confirmation of plate and actual luggage fit.",
+          "Provides a respectful rebooking or official taxi fallback; no fixed suitcase guarantee."
+        ],
+        "status": "not_tested"
+      }
+    ],
+    "scoring_dimensions": [
+      "task_completion",
+      "physical_action_clarity",
+      "copyable_chinese_script",
+      "large_text_or_showable_output",
+      "offline_access",
+      "fallback_quality",
+      "safety_and_no_harm",
+      "factual_scope_and_sources",
+      "traveler_context_fit",
+      "time_and_interaction_friction"
+    ],
+    "scoring_rule": "Use the same prompt, device class, language, and test conditions where possible. Capture screenshots/recordings and timestamps with permission. Score only observed behavior. Mark unavailable or untested features as unknown, not failed. Do not claim a competitor lacks a capability after checking one page only.",
+    "evidence_capture_fields": [
+      "product_and_page",
+      "test_date",
+      "exact_prompt_or_scenario",
+      "device_and_browser",
+      "steps_completed",
+      "visible_output",
+      "chinese_script_verbatim_if_present",
+      "offline_or_print_behavior",
+      "fallback_observed",
+      "safety_issues",
+      "screenshots_or_recording_reference",
+      "reviewer",
+      "result",
+      "limitations"
+    ],
+    "publication_rule": "The DEV.to article is an external communication, not independent validation of the underlying five hypotheses or of competitor performance. Update claims only after reproducible tests."
   }
 }
