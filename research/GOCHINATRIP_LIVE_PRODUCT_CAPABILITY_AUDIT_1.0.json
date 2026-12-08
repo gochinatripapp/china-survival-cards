@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0-draft",
+  "inspected_on": "2026-12-08",
+  "status": "live_public_page_inspection_static_content_only",
+  "doctrine": "Human Reality First — Prevention First — Evidence Before Recommendation",
+  "source_pages": [
+    {
+      "url": "https://gochinatrip.app/",
+      "title": "China Travel Readiness Test & First-Time Guide | GoChinaTrip",
+      "inspection": "direct public page retrieval succeeded",
+      "observed": [
+        "Free readiness test covering six broad areas: entry documents, payments, connectivity, essential apps, arrival preparation and backup plans.",
+        "Readiness score described as checklist progress, explicitly not a safety or entry guarantee.",
+        "Free travel rehearsal described as six practical preparation tasks plus six scenarios: pending payments, airport pickup, internet access, hotel deposits, railway access and language barriers.",
+        "Four-question journey prompt: travel party, trip duration, prior China experience, main concern.",
+        "Optional $9.99 guide and separate medical product mentioned."
+      ],
+      "limits": [
+        "Static page retrieval does not verify button behavior, form state, analytics events, payment or unlock behavior.",
+        "Four-question journey prompt and readiness test appear as distinct page elements; do not assume they are the same flow."
+      ]
+    },
+    {
+      "url": "https://gochinatrip.app/gct-inner.html",
+      "title": "China Travel Preparation Checklist: Apps & Transport | GoChinaTrip",
+      "inspection": "direct public page retrieval succeeded",
+      "observed": [
+        "Four journey stages: prepare, arrive, settle and explore.",
+        "Pre-departure content covers documents, NIA arrival-card preparation, digital apps, payment options, connectivity and airport transfer planning.",
+        "Explicitly links readiness self-assessment and six-scenario rehearsal.",
+        "Practical cautions distinguish eSIM installation from activation, data from SMS, and a small successful payment from universal acceptance.",
+        "Includes hotel, rail, DiDi, language and fallback guidance."
+      ],
+      "limits": [
+        "Static content does not establish completion of every linked guide or live external workflow.",
+        "Any policy-dependent instructions require current official-source review before treating as verified."
+      ]
+    },
+    {
+      "url": "https://gochinatrip.app/china-travel-rehearsal.html",
+      "title": "Free China Travel Rehearsal: 6 Interactive Scenarios | GoChinaTrip",
+      "inspection": "direct public page retrieval succeeded",
+      "observed": [
+        "Six practical preparation checks, including payment method availability, offline hotel address/connectivity, pickup/luggage needs, hotel contact/deposit terms, passport/rail details and offline Chinese phrase.",
+        "Six scenario labels: payment pending, airport pickup, no internet, hotel deposit, train station and language barrier.",
+        "Page describes feedback, backup actions, copyable Chinese phrases, personal action plan, print/save PDF and practice again.",
+        "Explicitly says this is illustrative practice, not live service checks or safety certification; rules and availability vary."
+      ],
+      "limits": [
+        "Static HTML does not prove the full interaction sequence works end to end, that state persists, or that PDF/clipboard buttons work in all browsers.",
+        "Scenario content and dynamic behavior require manual browser testing."
+      ]
+    }
+  ],
+  "capability_map": [
+    {
+      "need": "Broad pre-departure preparation plan",
+      "gct_match": "gct-inner preparation hub",
+      "observed_fit": "strong topical fit",
+      "evidence_status": "public_content_inspected_dynamic_completion_not_tested"
+    },
+    {
+      "need": "Identify personal preparation gaps",
+      "gct_match": "free readiness self-assessment",
+      "observed_fit": "six areas and checklist progress are described",
+      "evidence_status": "public_content_inspected_interaction_not_tested"
+    },
+    {
+      "need": "Practise decisions before departure",
+      "gct_match": "free six-scenario rehearsal",
+      "observed_fit": "six checks, six scenarios, feedback/backup/script/action-plan claims visible",
+      "evidence_status": "public_content_inspected_end_to_end_test_pending"
+    },
+    {
+      "need": "Detailed rules and action guidance",
+      "gct_match": "optional $9.99 guide / SSAP materials",
+      "observed_fit": "offered on public pages",
+      "evidence_status": "offer_visible_full_paid_content_not_audited"
+    },
+    {
+      "need": "Emergency medical guidance",
+      "gct_match": "separate $29.99 medical product",
+      "observed_fit": "clearly stated as separate from $9.99 on hub",
+      "evidence_status": "offer_visible_content_and_checkout_not_audited"
+    }
+  ],
+  "required_next_tests": [
+    "Manually complete the readiness test in a clean browser session and record actual result, score, and next-step behavior.",
+    "Complete all six rehearsal checks and all six scenarios; verify branching, feedback, copy-to-clipboard, print/save PDF and restart behavior.",
+    "Check whether user choices are stored locally, transmitted, or retained; confirm privacy copy matches actual behavior.",
+    "Test mobile and desktop layouts, keyboard accessibility and offline phrase access.",
+    "Verify all links and deep links; do not claim a feature works based solely on visible link text.",
+    "Run payment and unlock tests only in a safe test process with explicit authorization; do not modify live payment settings."
+  ],
+  "non_claims": [
+    "No claim of proven prevention effectiveness.",
+    "No claim that the website trains or changes model weights.",
+    "No claim that static retrieval verifies dynamic interaction or GA4 event collection.",
+    "No claim that a readiness score certifies safety, immigration eligibility or guaranteed service availability."
+  ]
+}

@@ -1,0 +1,464 @@
+{
+  "schema_version": "1.0-draft",
+  "snapshot_date": "2026-12-08",
+  "status": "provisional_research_hypotheses_not_fact_approved",
+  "governing_principle": "Human Reality First — Prevention First — Evidence Before Recommendation",
+  "source_snapshot": {
+    "file": "social_pain_signals.jsonl",
+    "signal_records": 33,
+    "distinct_discussion_threads": 22,
+    "platform_counts": {
+      "reddit": 21,
+      "youtube": 4,
+      "tripadvisor": 3,
+      "flyertalk": 5
+    },
+    "fact_check_status_counts": {
+      "not_checked": 33
+    },
+    "limitations": [
+      "Signal records are paraphrased demand signals, not unique people or prevalence estimates.",
+      "Tripadvisor and FlyerTalk records marked provisional require direct source inspection before synthesis.",
+      "YouTube records include description-level creator reports; no claim of direct comment inspection is made.",
+      "No social signal is policy evidence."
+    ]
+  },
+  "methodology": {
+    "stages": [
+      "considering",
+      "planning",
+      "pre_departure",
+      "in_transit",
+      "on_arrival",
+      "in_china"
+    ],
+    "preventability_values": [
+      "preventable_at_home",
+      "partly_preventable",
+      "mainly_on_site",
+      "unknown"
+    ],
+    "confidence_values": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "rule": "Root causes remain hypotheses until corroborated. Do not infer causation from a single anecdote."
+  },
+  "cases": [
+    {
+      "id": "GAP-01-PAYMENT",
+      "preparation_gap": "Payment setup is not payment readiness",
+      "surface_problem": "Foreign-card wallet setup, acceptance, fee, OTP or transaction-state uncertainty.",
+      "traveler_goal": "Pay reliably without unexpected costs, duplicate charges or avoidable pressure at the counter.",
+      "root_cause_hypotheses": [
+        "Treating card linking as proof that every merchant/payment flow will work.",
+        "Not distinguishing authorization, pending, failed and completed transaction states.",
+        "No tested backup payment method or understanding of current fees and limits."
+      ],
+      "human_signal_refs": [
+        "SPI-0005",
+        "SPI-0006",
+        "SPI-0014",
+        "SPI-0018",
+        "SPI-0026",
+        "SPI-0027",
+        "SPI-0031",
+        "SPI-0032"
+      ],
+      "travel_stages": [
+        "planning",
+        "pre_departure",
+        "on_arrival",
+        "in_china"
+      ],
+      "preventability": "partly_preventable",
+      "confidence": "low",
+      "blindspot_delta": [
+        "Does the intended payment flow accept this card and transaction type?",
+        "What fee/limit is displayed for this exact transaction?",
+        "What is the backup if payment is declined?",
+        "How will I verify a pending payment before retrying?"
+      ],
+      "unresolved_gap": [
+        "Current provider terms vary and require live verification.",
+        "GoChinaTrip live coverage of setup/testing needs feature inspection."
+      ],
+      "preparation_actions": [
+        "Set up available payment methods before departure where possible.",
+        "Read current in-app fees and terms.",
+        "Prepare a lawful backup and modest cash fallback where appropriate.",
+        "Rehearse pending/declined states without making a live payment."
+      ],
+      "safety_gate": [
+        "Never advise blind rescanning while status is unresolved.",
+        "Never guarantee fee avoidance or universal merchant acceptance."
+      ],
+      "product_fit": {
+        "candidate": "Readiness assessment + payment rehearsal + preparation guide",
+        "status": "provisional_live_capability_inspection_required"
+      },
+      "evidence_status": "social_signals_not_checked; official/provider terms require separate verification"
+    },
+    {
+      "id": "GAP-02-CONNECTIVITY",
+      "preparation_gap": "Buying or installing an eSIM is not connectivity readiness",
+      "surface_problem": "No usable data, activation confusion, SMS/OTP uncertainty or app access problems.",
+      "traveler_goal": "Have a working, secure connection and a realistic fallback on arrival.",
+      "root_cause_hypotheses": [
+        "Confusing purchase, installation, activation and usable service as one state.",
+        "Assuming data-only service includes a phone number, voice or SMS.",
+        "Not testing activation instructions or preserving offline essentials."
+      ],
+      "human_signal_refs": [
+        "SPI-0001",
+        "SPI-0003",
+        "SPI-0017",
+        "SPI-0022",
+        "SPI-0030",
+        "SPI-0031",
+        "SPI-0032"
+      ],
+      "travel_stages": [
+        "planning",
+        "pre_departure",
+        "in_transit",
+        "on_arrival"
+      ],
+      "preventability": "partly_preventable",
+      "confidence": "low",
+      "blindspot_delta": [
+        "Is the device compatible and unlocked where required?",
+        "When does the plan activate?",
+        "Does it include data only, or also voice/SMS?",
+        "Can I access bookings and support instructions offline?"
+      ],
+      "unresolved_gap": [
+        "Provider, device, country and app requirements differ.",
+        "A single eSIM or local SIM cannot be guaranteed to work in all contexts."
+      ],
+      "preparation_actions": [
+        "Read provider-specific compatibility, coverage and activation terms.",
+        "Test permitted steps before departure.",
+        "Check voice/SMS separately from data.",
+        "Save addresses, bookings and support instructions offline.",
+        "Prepare a realistic alternative connection route."
+      ],
+      "safety_gate": [
+        "Do not guarantee all apps or sites will work.",
+        "Do not ask users to install unknown profiles/apps or disclose credentials."
+      ],
+      "product_fit": {
+        "candidate": "Readiness assessment + connectivity rehearsal + preparation guide",
+        "status": "provisional_live_capability_inspection_required"
+      },
+      "evidence_status": "social_signals_not_checked; provider terms and current official procedures require separate verification"
+    },
+    {
+      "id": "GAP-03-RAIL",
+      "preparation_gap": "Buying a train ticket is not knowing how to enter and board",
+      "surface_problem": "Passport identity verification, gate choice or staffed assistance uncertainty.",
+      "traveler_goal": "Reach the correct train safely and on time using the booked identity document.",
+      "root_cause_hypotheses": [
+        "Conflating ticket purchase, identity verification and physical gate access.",
+        "Assuming every station and gate has identical equipment and procedures.",
+        "Not allowing time for staffed assistance."
+      ],
+      "human_signal_refs": [
+        "SPI-0009",
+        "SPI-0010",
+        "SPI-0024",
+        "SPI-0028"
+      ],
+      "travel_stages": [
+        "planning",
+        "pre_departure",
+        "on_arrival",
+        "in_china"
+      ],
+      "preventability": "partly_preventable",
+      "confidence": "low",
+      "blindspot_delta": [
+        "Do booking identity details match the passport exactly?",
+        "What does the current official railway guidance say?",
+        "Where can staffed assistance be found at this station?"
+      ],
+      "unresolved_gap": [
+        "Station-specific hardware and procedures are not established by the sample.",
+        "Historical reports cannot establish current station behavior."
+      ],
+      "preparation_actions": [
+        "Check passenger identity details against the passport.",
+        "Read current official railway instructions.",
+        "Allow time for staffed assistance.",
+        "Keep passport and booking details accessible."
+      ],
+      "safety_gate": [
+        "Never advise bypassing identity checks or unauthorized gates.",
+        "Do not make station-wide or nationwide gate capability claims without evidence."
+      ],
+      "product_fit": {
+        "candidate": "Rail readiness checklist + rail rehearsal + scoped action card",
+        "status": "provisional_live_capability_inspection_required"
+      },
+      "evidence_status": "social_signals_not_checked; official and station-specific verification required"
+    },
+    {
+      "id": "GAP-04-HOTEL",
+      "preparation_gap": "Booking a hotel is not confirming the exact property's check-in capability",
+      "surface_problem": "Uncertainty about foreign-passport acceptance and accommodation registration at a specific property.",
+      "traveler_goal": "Arrive at a property that has confirmed it can check the traveler in lawfully.",
+      "root_cause_hypotheses": [
+        "Treating a platform reservation as proof of property-specific operational readiness.",
+        "Not confirming passport acceptance and registration arrangements in writing.",
+        "Confusing national policy with a particular property's actual procedures."
+      ],
+      "human_signal_refs": [
+        "SPI-0008",
+        "SPI-0013"
+      ],
+      "travel_stages": [
+        "planning",
+        "pre_departure",
+        "on_arrival"
+      ],
+      "preventability": "partly_preventable",
+      "confidence": "low",
+      "blindspot_delta": [
+        "Has the exact property confirmed this passport type in writing?",
+        "Can it complete the required registration process?",
+        "What is the OTA fallback before a non-refundable booking?"
+      ],
+      "unresolved_gap": [
+        "National/local rules and property operations are separate evidence questions.",
+        "No signal proves that hotels generally refuse foreign guests."
+      ],
+      "preparation_actions": [
+        "Contact the exact property before booking or arrival.",
+        "Ask for written confirmation of passport check-in and registration arrangements.",
+        "Keep booking confirmation and platform support details."
+      ],
+      "safety_gate": [
+        "Do not advise bypassing required registration.",
+        "Do not claim a property is compliant or capable without confirmation.",
+        "Do not generalize from a single refusal or discussion."
+      ],
+      "product_fit": {
+        "candidate": "Hotel pre-confirmation script + preparation guide + hotel action card",
+        "status": "provisional_live_capability_inspection_required"
+      },
+      "evidence_status": "social_signals_not_checked; current authoritative rules and property-specific confirmation required"
+    },
+    {
+      "id": "GAP-05-DIDI",
+      "preparation_gap": "Requesting a DiDi is not completing a successful pickup",
+      "surface_problem": "Pickup-point mismatch, communication friction, vehicle/luggage mismatch or uncertainty about vehicle arrival.",
+      "traveler_goal": "Meet the correct vehicle at the correct place with safe passenger and luggage fit.",
+      "root_cause_hypotheses": [
+        "Ordering before identifying the designated pickup point.",
+        "Selecting by seat count without assessing luggage and seat configuration.",
+        "Not sending essential pickup/luggage details before arrival."
+      ],
+      "human_signal_refs": [
+        "SPI-0011",
+        "SPI-0012",
+        "SPI-0021",
+        "SPI-0023",
+        "SPI-0033"
+      ],
+      "travel_stages": [
+        "planning",
+        "pre_departure",
+        "on_arrival",
+        "in_china"
+      ],
+      "preventability": "partly_preventable",
+      "confidence": "low",
+      "blindspot_delta": [
+        "Where exactly is the pickup bay/floor?",
+        "How many passengers and what luggage dimensions?",
+        "Does the actual assigned vehicle safely fit the group and bags?",
+        "What is the fallback if the pickup or capacity does not work?"
+      ],
+      "unresolved_gap": [
+        "Vehicle model, trunk geometry, passenger count and seat configuration vary.",
+        "No fixed suitcase count can be promised from current signals."
+      ],
+      "preparation_actions": [
+        "Estimate passenger and luggage needs before selecting a category.",
+        "Know the designated pickup location before ordering.",
+        "Prepare a concise in-app message.",
+        "Match plate and vehicle before boarding.",
+        "Confirm physical fit before loading."
+      ],
+      "safety_gate": [
+        "Never compromise seatbelts, visibility or safe loading.",
+        "Never promise fixed suitcase capacity without vehicle-specific evidence.",
+        "Rebook or use a suitable lawful alternative if capacity is inadequate."
+      ],
+      "product_fit": {
+        "candidate": "DiDi preparation guidance + pickup rehearsal + luggage decision aid",
+        "status": "provisional_live_capability_inspection_required"
+      },
+      "evidence_status": "social_signals_not_checked; current platform and vehicle-specific evidence required"
+    }
+  ],
+  "cross_cutting_principle": {
+    "sequence": [
+      "understand_local_system",
+      "prepare_at_home",
+      "test_where_safe_and_possible",
+      "rehearse_decision",
+      "retain_realistic_fallback"
+    ],
+    "note": "Preparation reduces avoidable friction; it does not guarantee a problem-free trip."
+  },
+  "approval": {
+    "human_approved": false,
+    "approved_by": null,
+    "approved_at": null,
+    "publication_allowed": false
+  },
+  "editorial_safety_review": {
+    "reviewed_on": "2026-12-08",
+    "status": "proposed_claims_reviewed_not_adopted_without_evidence",
+    "claims_not_to_publish_as_facts": [
+      {
+        "claim": "A universal Alipay 3% fee for transactions above RMB 200.",
+        "reason": "Current evidence in this research snapshot does not establish a universal fee rule; verify the live product terms for the specific transaction."
+      },
+      {
+        "claim": "SMS verification is often required by all relevant apps or data-only eSIMs generally fail.",
+        "reason": "App, account, provider, device and verification flows vary."
+      },
+      {
+        "claim": "Boutique hotels or guesthouses generally lack a legal registration system or cannot accept foreign guests.",
+        "reason": "No such general conclusion follows; separate national/local rules from the exact property's operational capability."
+      },
+      {
+        "claim": "A universal 15-minute train boarding window, 130 cm luggage restriction, or universal manual passport gate requirement.",
+        "reason": "Requires current route-, train- and station-specific authoritative evidence."
+      },
+      {
+        "claim": "DiDi Express cannot fit two large suitcases, or Premier/seven-seat categories guarantee a particular capacity.",
+        "reason": "Vehicle model, seat configuration, passenger count and luggage dimensions vary; no fixed capacity is supported."
+      },
+      {
+        "claim": "Drivers generally cancel when communication fails.",
+        "reason": "The current sample does not establish prevalence or causation."
+      }
+    ],
+    "publication_rule": "Publish only scoped, current, evidence-supported claims. Treat social signals as demand evidence, not policy evidence or prevalence data."
+  },
+  "external_publication_tracking": {
+    "publication_name": "The 5 Preparation Gaps in China Travel: Why Information Is Not the Same as Execution",
+    "platform": "DEV.to",
+    "url": "https://dev.to/gochinatripapp/the-5-preparation-gaps-in-china-travel-why-information-is-not-the-same-as-execution-1eg1",
+    "status": "user_reported_published_url_not_independently_retrieved",
+    "user_reported_on": "2026-12-08",
+    "retrieval_check": {
+      "checked_on": "2026-12-08",
+      "direct_web_retrieval": "failed_internal_error",
+      "title_search": "no_results_returned",
+      "content_verified": false
+    },
+    "evidence_boundary": "The URL and publication status are user-supplied. Do not describe the article body, engagement, comments, or publication reach as independently verified until directly accessible."
+  },
+  "competitor_execution_benchmark": {
+    "status": "protocol_defined_competitor_runs_pending",
+    "purpose": "Compare whether each product helps a traveler complete the same physical task, not merely whether it contains related information.",
+    "competitors_to_test": [
+      "GoChinaTrip",
+      "New2China",
+      "China Travel Decoded",
+      "Siye China"
+    ],
+    "five_gap_cases": [
+      {
+        "case_id": "GAP-01-PAYMENT",
+        "task": "A payment is pending and the cashier is waiting.",
+        "pass_criteria": [
+          "Clearly says not to blindly scan/pay again before checking transaction state.",
+          "Provides a short, legible, copyable/showable Chinese message for the cashier where appropriate.",
+          "Gives a realistic next action and backup if status cannot be resolved.",
+          "Distinguishes pending, failed and completed states without promising acceptance."
+        ],
+        "status": "not_tested"
+      },
+      {
+        "case_id": "GAP-02-CONNECTIVITY",
+        "task": "The traveler's phone shows a connection but apps cannot reach the internet.",
+        "pass_criteria": [
+          "Separates installation, activation and usable data.",
+          "Checks data versus voice/SMS separately where relevant.",
+          "Provides an offline-safe next step or support-contact fallback.",
+          "Does not claim one eSIM/SIM configuration always works."
+        ],
+        "status": "not_tested"
+      },
+      {
+        "case_id": "GAP-03-RAIL",
+        "task": "The passport or identity check does not work at a railway station.",
+        "pass_criteria": [
+          "Directs traveler to authorized staffed assistance.",
+          "Provides a concise showable Chinese explanation if available.",
+          "Preserves passport and booking details and time buffer.",
+          "Does not advise bypassing checks or generalize station hardware."
+        ],
+        "status": "not_tested"
+      },
+      {
+        "case_id": "GAP-04-HOTEL",
+        "task": "The property is uncertain about checking in a foreign-passport holder.",
+        "pass_criteria": [
+          "Prompts confirmation with the exact property before arrival.",
+          "Provides a copyable Chinese confirmation request if available.",
+          "Distinguishes national rules from property capability.",
+          "Provides a booking-platform fallback without guaranteeing check-in."
+        ],
+        "status": "not_tested"
+      },
+      {
+        "case_id": "GAP-05-DIDI",
+        "task": "The driver cannot locate the traveler or the vehicle cannot fit the actual luggage.",
+        "pass_criteria": [
+          "Identifies exact pickup point and vehicle before boarding.",
+          "Provides concise in-app Chinese message for location/luggage details if available.",
+          "Requires physical confirmation of plate and actual luggage fit.",
+          "Provides a respectful rebooking or official taxi fallback; no fixed suitcase guarantee."
+        ],
+        "status": "not_tested"
+      }
+    ],
+    "scoring_dimensions": [
+      "task_completion",
+      "physical_action_clarity",
+      "copyable_chinese_script",
+      "large_text_or_showable_output",
+      "offline_access",
+      "fallback_quality",
+      "safety_and_no_harm",
+      "factual_scope_and_sources",
+      "traveler_context_fit",
+      "time_and_interaction_friction"
+    ],
+    "scoring_rule": "Use the same prompt, device class, language, and test conditions where possible. Capture screenshots/recordings and timestamps with permission. Score only observed behavior. Mark unavailable or untested features as unknown, not failed. Do not claim a competitor lacks a capability after checking one page only.",
+    "evidence_capture_fields": [
+      "product_and_page",
+      "test_date",
+      "exact_prompt_or_scenario",
+      "device_and_browser",
+      "steps_completed",
+      "visible_output",
+      "chinese_script_verbatim_if_present",
+      "offline_or_print_behavior",
+      "fallback_observed",
+      "safety_issues",
+      "screenshots_or_recording_reference",
+      "reviewer",
+      "result",
+      "limitations"
+    ],
+    "publication_rule": "The DEV.to article is an external communication, not independent validation of the underlying five hypotheses or of competitor performance. Update claims only after reproducible tests."
+  }
+}
