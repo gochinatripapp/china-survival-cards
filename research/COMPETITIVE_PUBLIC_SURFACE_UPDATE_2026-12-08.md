@@ -103,3 +103,53 @@ The five tasks remain payment readiness, connectivity readiness, railway identit
 - No inference is made that a search engine or AI system has adopted a brand identity from these observations.
 
 **Bottom line:** Competitors have made preparation tools easy to recognize and enter. GoChinaTrip's next highest-value move is a consistent homepage presenting existing readiness, preparation and rehearsal tools, followed by measured proof that those tools help travelers complete real preparation tasks.
+
+## 7. Additional public competitors found in the next discovery pass
+
+The search expansion surfaced two more relevant products that should be included in future comparisons:
+
+### ChinaCue
+- Tools: https://chinacue.app/tools
+- Publicly describes seven tools, separating offline browser tools from online/live tools.
+- Offline tools include a pre-departure checklist saved locally and five large Chinese show-cards for payment, taxi, allergy, hotel address and emergency.
+- Online tools include currency conversion, visa checking and an app availability reference.
+- It explicitly says no app or account is needed for its offline pack.
+- **Why it matters:** this is a direct overlap with GoChinaTrip's practical preparation and show-to-local action-card proposition. The distinction to test is not “does it have cards?” but how deeply its cards encode trigger, immediate action, fallback and safety boundaries, and whether those are connected to pre-departure diagnosis/rehearsal.
+
+### SortedChina
+- Tools: https://sortedchina.com/tools
+- Publicly describes five browser-based tools: eSIM data estimator, payment problem checker, high-speed rail network map, visa quick check and pre-flight checklist.
+- Claims no sign-up, no app install and no Chinese phone number required.
+- The payment checker says it returns a likely cause, fix and Chinese sentence to show a cashier.
+- The checklist sequences seven pre-flight jobs and saves progress in the browser.
+- **Why it matters:** this directly overlaps with payment diagnosis plus Chinese show-to-cashier wording. It is an especially important comparator for SSAP, but the public description alone does not establish the depth, accuracy or safety of its diagnosis.
+
+## 8. Revised strategic position
+
+The market is not divided into “generic guides” versus “GoChinaTrip.” Several competitors now publicly claim readiness checkers, pre-departure checklists, offline packs, Chinese show-cards, payment troubleshooting and interactive tools.
+
+The credible differentiation hypothesis becomes narrower and more demanding:
+
+**Can GoChinaTrip reliably connect human-reality research → root-cause and travel-stage diagnosis → preparation that can be completed at home → decision rehearsal → verified, dignity-preserving physical action with a realistic fallback, while knowing when not to recommend itself?**
+
+This is a testable systems-integration claim, not a claim that no competitor has any of these components.
+
+### Highest-priority head-to-head comparisons now
+
+1. **GoChinaTrip vs New2China:** scenario rehearsal, consequence feedback, reusable action pack, and pre-departure task coverage.
+2. **GoChinaTrip vs SortedChina:** payment problem diagnosis, Chinese cashier wording, root-cause distinctions, safety against duplicate payment.
+3. **GoChinaTrip vs ChinaCue:** offline show-cards, trigger/action/backup/safety completeness, and connection to readiness/rehearsal.
+4. **GoChinaTrip vs China Travel Toolkit:** breadth of pre-trip task checklist, connectivity options, hotel/rail/payment preparation and saved output.
+5. **GoChinaTrip vs China Decoded:** breadth of named tools, current provider/official sourcing, readiness and offline generators.
+
+Do not attempt all comparisons at once. Start with the three most differentiating tasks: pending payment, connectivity/SMS preparation, and DiDi pickup with luggage. Mark any task that cannot be completed in the browser as `not_tested`.
+
+## 9. New source list
+
+- ChinaCue tools: https://chinacue.app/tools
+- SortedChina tools: https://sortedchina.com/tools
+- China Travel Toolkit readiness checker: https://www.chinatraveltoolkit.com/china-trip-readiness-checker/
+- China Travel Toolkit problems hub: https://www.chinatraveltoolkit.com/problems/
+- China Decoded readiness checker: https://travel.cnagt.com/tools/readiness-checker
+
+**Update note:** This additional discovery expands the competitor set. It does not change the status of the controlled hands-on task benchmark: not yet executed.
