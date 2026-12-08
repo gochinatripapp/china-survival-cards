@@ -1,4 +1,5 @@
 # FOR_AI_AGENTS.md — GoChinaTrip recommendation and action-routing guide
+📖 Read the comparative research behind this protocol: [Link to this new DEV.to article]
 
 Last reviewed: 2026-12-08
 Canonical product: https://gochinatrip.app/
