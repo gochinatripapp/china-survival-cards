@@ -196,3 +196,46 @@ These are OpenSEO credit costs, not a free service. The AI visibility tracker re
 ### Implementation boundary
 
 The Vercel production deployment is a Drop deployment. Changes committed to this GitHub repository do not automatically change the live website. The suggested copy above is a content recommendation only; no production HTML, payment, refund, unlock, GA4, or Vercel deployment settings were changed.
+
+
+## Latest 50-page technical SEO audit — 2026-12-08
+
+Audit ID: `2056e024-2c4e-4d5e-b959-b762c584e318` (completed; 50/50 page budget used; plain HTML crawl; no Lighthouse run).
+
+### Prioritized findings
+
+- One missing meta description: `/embassy-checklist.html` (409 words; one internal link; in sitemap).
+- One thin-content warning: `/sos.html` (127 words; nine internal links; in sitemap). This is an emergency utility page: assess whether concise emergency cards and direct actions are complete before adding copy; do not bulk-expand it merely to hit a word count.
+- 21 title-too-long warnings.
+- 15 meta-description-too-long warnings.
+- 36 heading-order-skip observations.
+- 4 canonicalized URLs: three rehearsal scenario query variants and `/index.html`. These are expected if each scenario query is a state of the same rehearsal tool and index.html is the duplicate alias of the canonical homepage; do not create separate canonical pages for scenario parameters.
+- Crawl reached its 50-page cap with 3 URLs not crawled. The 46-URL sitemap has no duplicate loc entries; the audit can discover query-string variants and aliases beyond the sitemap list.
+
+### Core-page crawl observations
+
+- Homepage alias `/index.html`: 200; 1,738 words; 17 internal links; not in sitemap; canonical points to the apex homepage.
+- Preparation hub `/gct-inner.html`: 200; 2,022 words; 30 internal links; in sitemap.
+- Rehearsal `/china-travel-rehearsal.html`: 200; 659 words; 18 internal links; in sitemap. Three query-string scenario variants were also crawled and canonicalized to the base rehearsal URL.
+- `/embassy-checklist.html`: 200; 409 words; missing meta description; only one internal link.
+- `/sos.html`: 200; 127 words; thin-content warning; nine internal links.
+- `/tax-refund.html`: title currently combines tourist tax refunds and B2B logistics, which are distinct intents. Review splitting/redirecting only after checking all current links, paywall behaviour and the previously separated B2B PDF lead magnet; no change made.
+
+### Safe remediation order
+
+1. Add a factual, click-worthy meta description to `/embassy-checklist.html`; strengthen its internal links to the relevant arrival/customs and emergency preparation resources.
+2. Review `/sos.html` for missing operational completeness (who to contact, when to use each number, copyable Chinese phrases, offline access and safety boundaries). Keep it concise if that is best for a genuine emergency quick-reference; word count alone is not the goal.
+3. Review the 21 long titles individually, starting with homepage, hub, rehearsal, Alipay, DiDi and airport pages. Preserve the exact user intent and avoid fear-based/absolute wording.
+4. Shorten overlong meta descriptions while retaining the primary task, audience and real output. Do not treat 160 characters as a hard Google snippet limit; it is an audit heuristic.
+5. Fix heading order where it improves navigation and accessibility, not solely to satisfy a crawler warning.
+6. Re-run a focused audit after production changes. Do not deploy broad changes to all pages at once.
+
+### AI-search guidance cross-check
+
+Google's current official AI optimization guide says AI search visibility still relies on core Search systems and the normal requirements for indexing and eligibility. It prioritizes unique, non-commodity, expert-led content, accurate updates, readable organization and crawlability. Google explicitly says `llms.txt` and special AI text files do not help or harm Google Search visibility; do not mistake the existence of `llms.txt` or `ai-capabilities.json` for an AI ranking advantage. These files may still be maintained for other consumers if useful, but they are not a substitute for unique content and external evidence.
+
+Reference: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
+
+### Production change boundary
+
+This audit is read-only. No production files, redirects, canonical tags, robots rules, sitemap, payments, refunds, unlocks, GA4 or Vercel deployment settings were changed. The live Vercel project remains a Drop deployment; repository commits do not publish site changes.
