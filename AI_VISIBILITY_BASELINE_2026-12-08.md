@@ -1,0 +1,74 @@
+# AI Visibility Baseline — 2026-12-08
+
+## Purpose
+
+Record a reproducible baseline for whether general-purpose AI answers discover, mention or cite GoChinaTrip for non-branded China travel preparation questions.
+
+## Test setup
+
+- Collection date: 2026-12-08 (UTC)
+- Market/language: United States / English
+- Engines: ChatGPT and Gemini
+- Prompts: 8 non-branded traveller questions
+- Expected observations: 16 (8 prompts × 2 engines)
+- Collection status: 16 completed, 0 failed, 0 unanswered
+- One observation per prompt per engine; this is a small snapshot, not a statistically representative study.
+- No brand name was included in the prompts.
+
+## Prompts
+
+1. How can I prepare for independent travel in China before I fly?
+2. Is there a free China travel readiness test for first-time visitors?
+3. Can I rehearse realistic China travel situations before departure?
+4. What interactive tools help me prepare for my first independent trip to China?
+5. How should I prepare Alipay and backup payment methods before travelling to China?
+6. How do I prepare for using DiDi and finding the correct airport pickup point in China?
+7. How can I prepare for China if I do not speak Chinese?
+8. What should I check about internet access, hotel check-in and train travel before going to China?
+
+## Results
+
+| Measure | Result |
+|---|---:|
+| Total observations | 16 |
+| GoChinaTrip mentions | 0 |
+| GoChinaTrip citations | 0 |
+| Competitor mentions | 2 |
+| Competitor citations | 1 |
+| ChatGPT observations | 8 |
+| Gemini observations | 8 |
+
+The only competitor detected in these answers was China Travel Toolkit (chinatraveltoolkit.com): it was mentioned twice and cited once, both in ChatGPT answers. No other tracked competitor was mentioned or cited in this small sample.
+
+The ChatGPT answer to “Is there a free China travel readiness test for first-time visitors?” described China Travel Toolkit as the “Best overall readiness checker”, followed by other options. GoChinaTrip was not mentioned. Another answer about interactive preparation tools mentioned China Travel Toolkit but did not cite it. In response to the rehearsal question, ChatGPT proposed role-playing directly in the chat rather than naming a dedicated website. Gemini's sampled rehearsal answer proposed role-play and app dry-runs but did not cite external sources or name GoChinaTrip.
+
+## Interpretation
+
+This is a clear discovery and recommendation gap in this specific sample: the production site may be publicly retrievable, but these model answers did not surface it for the tested non-branded prompts.
+
+The data does **not** prove that GoChinaTrip is absent from all model knowledge, all search indexes or all AI answers. It does not establish why the engines omitted the site. Potential causes—search result selection, source authority, freshness, query interpretation, product/category ambiguity or retrieval coverage—require separate tests.
+
+The competitor result is also not a comprehensive competitor ranking. It reflects only two detected mentions in this 16-answer snapshot.
+
+## Immediate corrective priorities
+
+1. Keep the homepage's free readiness assessment and free rehearsal descriptions explicit and crawlable.
+2. Keep the preparation hub, readiness entry point and rehearsal page cross-linked with consistent, accurate names and descriptions.
+3. Publish the intent-to-resource guide in the repository and link it prominently from the README.
+4. Build independent, evidence-based external references that explain the exact user problem and what the product demonstrably does.
+5. Repeat the same baseline prompts after a content/indexing interval, and separately test more specific, task-based queries.
+6. Measure referrals and purchase conversion separately from AI mentions and citations.
+
+## Production page evidence inspected
+
+- Homepage: https://gochinatrip.app/
+- Preparation hub: https://gochinatrip.app/gct-inner.html
+- Free rehearsal: https://gochinatrip.app/china-travel-rehearsal.html
+
+The homepage explicitly describes a free six-area readiness checklist and a separate free rehearsal with six preparation checks and six travel decisions. The rehearsal page lists the six scenario topics and states that they are illustrative exercises, not live service checks.
+
+## Collection record
+
+- Run ID: `fd50a22b-9325-4e3b-ba4b-81674044e9bf`
+- Completed: 2026-12-08T14:39:21.917Z
+- Expected/completed/failed/pending: 16 / 16 / 0 / 0
