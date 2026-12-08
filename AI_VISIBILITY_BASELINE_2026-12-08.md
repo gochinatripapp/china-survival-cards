@@ -281,3 +281,72 @@ Homepage descriptor:
 ### Google AI search source-of-truth note
 
 Google's AI optimization guide (updated/consolidated December 2, 2026) says AI search visibility depends on the core Search systems, crawlability, indexing eligibility and useful, unique, expert-led content. It explicitly says `llms.txt` and special AI files do not improve or harm Google Search visibility. The site should keep these files only if useful to other consumers; the main investment should be demonstrable first-hand content, clear product pages and real user value. Source: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
+
+
+## 2026-12-09 follow-up — latest production and measurement verification
+
+### Latest Vercel production state
+
+The Vercel deployment list was checked again on 2026-12-09. The newest production deployment returned is still:
+- Deployment ID: `dpl_6XW8UfwLoehfUqt216ANFsFi4r6c`
+- State: `READY`
+- Source type: Drop (not Git-linked)
+- File inventory: 129 files
+
+No newer production deployment was returned by the deployment list during this check. Do not claim that a new upload was performed in this session.
+
+### Live page checks
+
+All fetched live URLs returned HTTP 200:
+- Homepage: `/`
+- Preparation hub: `/gct-inner.html`
+- Free rehearsal: `/china-travel-rehearsal.html`
+- Checkout page: `/payment.html`
+- Shared tracker: `/tracking.js`
+- Consent script: `/consent.js`
+
+The live homepage currently has:
+- Title: `China Travel Readiness Test & First-Time Guide | GoChinaTrip`
+- Description: “Prepare for independent travel in China with a free readiness test, practical checklist and interactive rehearsal of real-world travel decisions.”
+- The homepage Entity Grid markup is present.
+- GA4 measurement ID `G-HB3WFPGWDD` is present.
+- `tracking.js` is loaded.
+- The two homepage All-Access links point to `payment.html?product=allaccess&return=index.html`.
+
+The live preparation hub currently has:
+- Title: `China Travel Preparation Checklist: Apps & Transport | GoChinaTrip`
+- Description: “Prepare for independent travel in China with a four-stage checklist for documents, payments, internet, transport and arrival. Find free readiness and rehearsal tools.”
+- GA4 measurement ID `G-HB3WFPGWDD` is present.
+- `tracking.js` is loaded.
+- Its All-Access links point to `payment.html?product=allaccess&return=gct-inner.html`.
+
+The rehearsal page currently has:
+- Title: `Free China Travel Rehearsal: 6 Interactive Scenarios | GoChinaTrip`
+- A distinct, accurate meta description and self-referencing canonical.
+- `consent.js` with `data-analytics="true"`; this consent script loads GA4 only after the visitor allows optional analytics. The measurement ID is in the consent script, not inline in the rehearsal HTML. The script was fetched and returned HTTP 200.
+- The page itself does not load `tracking.js` directly; do not infer that it does.
+- The payment page returns HTTP 200 and loads `tracking.js`.
+
+These checks verify public HTTP content and script references, not visual mobile layout, JavaScript runtime behaviour, real checkout completion, or GA4 real-time event receipt. No test payment was made and no production change was made.
+
+### GA4 Admin measurement-health check
+
+The connected GA4 property `properties/567097493` (Gochinatrip.app) returned:
+- 1 web stream, measurement ID `G-HB3WFPGWDD`.
+- Enhanced Measurement enabled, including page changes, outbound clicks, scrolls, form interactions and file downloads.
+- 3 key events: `purchase`, `close_convert_lead`, `qualify_lead`.
+- 1 event-scoped custom dimension: `Rehearsal Scenario`, parameter `scenario`.
+- Admin measurement-health issue count: 0.
+
+This is an Admin configuration check. It does not prove that each rehearsal event (`rehearsal_start`, `rehearsal_complete`, `rehearsal_phrase_copy`, `rehearsal_continue`) was actually received. The GA4 reporting API returned `ga4_quota_exhausted` for the attempted 2026-11-08 to 2026-12-05 overview, event and page reports. Runtime/Realtime verification remains pending until reporting quota recovers or the GA4 UI is inspected.
+
+### AI benchmark raw data
+
+The full provider-returned answers and source lists for all 16 observations were separately published at:
+`AI_VISIBILITY_RAW_ANSWERS_2026-12-08.md`
+
+The benchmark remains: 8 non-branded prompts × 2 engines; 16/16 completed; GoChinaTrip mentions 0/16 and citations 0/16; China Travel Toolkit mentions 2/16 and citations 1/16. Do not rerun the same paid benchmark merely to restate the same baseline. A second post-change benchmark should only be run after material public-page changes and explicit confirmation of the estimated cost.
+
+### Release decision
+
+No production upload is authorized or required solely to replace the current homepage/hub title and description: the live production metadata is already accurate and specific, and the homepage Entity Grid plus GA4 references are present. Preserve the current deployment unless a verified defect is found. Any future full Drop upload must first be based on the user's actual complete local site folder and a pre/post deployment comparison; that local folder was not available in this check.
