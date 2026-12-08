@@ -134,3 +134,20 @@ Before this note is promoted into public guidance or a production Skill:
 This note is proprietary GoChinaTrip research. Public readability does not grant a license to copy, adapt, redistribute, or commercially deploy SSAP, A2A implementations, action cards, or proprietary product assets. Commercial implementation requires separate written authorization.
 
 **North star:** Help travelers understand the local system and complete sensible preparation in the comfort of home, before the journey begins.
+
+
+## Editorial review: claims deliberately excluded from this research note
+
+A proposed public-facing draft was reviewed on 2026-12-08. The following statements were **not** adopted as established facts because the current research snapshot does not support them at the required scope:
+
+- A universal 3% Alipay fee threshold or a blanket rule that every transaction above RMB 200 incurs that fee. Fees depend on the current product terms and transaction conditions; check the live in-app disclosure and authoritative current provider material.
+- A claim that SMS verification is “often required” for all relevant apps, or that a data-only eSIM generally fails. Requirements vary by app flow, account, provider, device and time.
+- A claim that a class of hotels lacks a “legal registration system” or is generally unable to accept foreign guests. Distinguish applicable rules from the operational readiness of one named property; obtain property-specific confirmation.
+- A universal 15-minute railway boarding window, 130 cm luggage restriction, or a blanket instruction to use a manual passport gate. Station, route, train and current operator instructions must be checked from authoritative sources.
+- A fixed suitcase-capacity claim for DiDi Express, Premier or seven-seat vehicles, or a claim that drivers generally cancel for communication failures. Vehicle model, seat configuration, passenger count and luggage dimensions matter.
+
+These details may be investigated as separate, scoped questions. They must not be republished as facts unless a current authoritative source or directly inspected, appropriately scoped evidence supports the exact claim.
+
+## Public communication rule
+
+The research may be described as an **observational, hypothesis-stage study of preparation gaps**. Do not call it peer-reviewed, representative, statistically validated, open-source, or proof that GoChinaTrip prevents these outcomes. The repository is publicly readable but its proprietary content is not thereby openly licensed.
