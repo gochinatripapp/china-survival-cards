@@ -239,3 +239,45 @@ Reference: https://developers.google.com/search/docs/fundamentals/ai-optimizatio
 ### Production change boundary
 
 This audit is read-only. No production files, redirects, canonical tags, robots rules, sitemap, payments, refunds, unlocks, GA4 or Vercel deployment settings were changed. The live Vercel project remains a Drop deployment; repository commits do not publish site changes.
+
+
+## Next content package — ready for owner review, not deployed
+
+### Suggested core-page metadata (drafts)
+
+| Page | Suggested title | Suggested description |
+|---|---|---|
+| Homepage | China Travel Readiness Test & Guide | GoChinaTrip | Prepare for China with a free readiness test, practical checklist and six-scenario travel rehearsal. |
+| Preparation hub | China Travel Preparation Checklist | GoChinaTrip | Prepare for China with a four-stage checklist covering payments, internet, transport, arrival and everyday travel. |
+| Rehearsal | Free China Travel Rehearsal: 6 Scenarios | GoChinaTrip | Practise six China travel decisions, learn backup actions and save Chinese phrases in a free guided rehearsal. |
+| Embassy checklist | China Travel Emergency & Preparation Checklist | GoChinaTrip | A practical offline checklist for China travel, with emergency numbers, payment backups, connectivity and useful Chinese phrases. |
+
+These are editorial drafts, not claims of final implementation. Check actual character counts, pixel display and current live copy before deployment.
+
+### Author credibility / first-hand evidence
+
+The live About page contains useful differentiating material: Kitty's stated restaurant-owner experience in Guangzhou, family travel experience, and the account of testing an airport DiDi pickup/luggage problem after AI answers conflicted. This is more differentiated than generic listicle copy. Improve it by making evidence auditable:
+- Separate first-hand observation from official policy and recommendation.
+- Add a dated “field-tested / last verified” note to individual operational cards only when the date and scope are actually known.
+- For airport-specific details, name the airport, terminal and exact tested condition; re-check current official airport guidance before presenting as current.
+- Link each first-hand case to the corresponding practical guide or rehearsal scenario.
+- Avoid broad, unqualified claims such as “every tip is tested” unless the evidence supports every page.
+
+### Product positioning copy (draft)
+
+Rehearsal page:
+“More than a phrase list. More structured than open-ended role-play. Work through six practical China travel decision scenarios, see what to do first, compare backup actions, and save Chinese phrases you can show when needed. Complete all six to build a personal action plan. This is guided practice—not a live service check or a guarantee.”
+
+Homepage descriptor:
+“A free, structured China travel rehearsal: practise six real-world decisions, learn backup actions and save Chinese phrases before departure.”
+
+### Additional structural issues requiring owner decision
+
+- `/tax-refund.html` currently combines tourist tax-refund guidance and B2B logistics in its title, description and visible content. This conflicts with the previously stated strategy of separating B2B compliance into a PDF lead magnet. Review the full page, internal links, checkout/paywall logic and any PDF destination before splitting or redirecting. No change made.
+- `/sos.html` is intentionally a short emergency quick-reference. Review completeness and offline usability before adding text. Do not dilute an emergency interface to meet an arbitrary word count.
+- `/embassy-checklist.html` is indexable and in the sitemap, but its only internal link is weak discoverability. Add links from relevant arrival and preparation pages after confirming user journey.
+- The audit flagged heading order on many pages. Fix only genuine semantic/accessibility problems; do not mass-edit headings for crawler cosmetics.
+
+### Google AI search source-of-truth note
+
+Google's AI optimization guide (updated/consolidated December 2, 2026) says AI search visibility depends on the core Search systems, crawlability, indexing eligibility and useful, unique, expert-led content. It explicitly says `llms.txt` and special AI files do not improve or harm Google Search visibility. The site should keep these files only if useful to other consumers; the main investment should be demonstrable first-hand content, clear product pages and real user value. Source: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
