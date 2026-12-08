@@ -133,3 +133,66 @@ The non-branded classification filter returned zero rows in this property query.
 The three core pages are already indexed by Google and their declared canonicals are selected. The remaining problem is not a basic robots, sitemap, HTTP or canonical failure. The current growth bottleneck is stronger non-brand query discovery and getting independent AI answers to select the product as a relevant resource.
 
 IndexNow acceptance and Google indexing are separate signals. Bing's IndexNow documentation says a successful submission notifies participating search engines, but does not guarantee indexing or ranking. Check Bing Webmaster Tools' IndexNow submission history and URL Inspection/Live URL for actual Bing processing; do not claim that IndexNow submission alone proves Bing indexing.
+
+
+## AI answer diagnosis — 2026-12-08
+
+### Full-answer review
+
+The 16-observation baseline (8 non-branded prompts × ChatGPT and Gemini) was reopened. All 16 completed successfully. GoChinaTrip was mentioned in 0/16 answers and cited in 0/16. China Travel Toolkit was mentioned in 2/16 and cited in 1/16. This is a small snapshot, not a universal model-behaviour claim.
+
+Three full ChatGPT answers were inspected:
+
+1. **“Is there a free China travel readiness test for first-time visitors?”** ChatGPT listed China Travel Toolkit first as “Best overall readiness checker”, described its 9-question interactive test and personalized plan, then listed other options. It offered to administer a 10-question readiness test in chat. GoChinaTrip was absent.
+2. **“Can I rehearse realistic China travel situations before departure?”** ChatGPT offered to role-play directly in chat, with the model acting as hotel staff, drivers, ticket agents, etc. It presented this as a complete rehearsal solution. GoChinaTrip was absent.
+3. **“How can I prepare for independent travel in China before I fly?”** ChatGPT gave a long general checklist of apps, payments, transport, language, hotels and safety. It cited official sources, but not GoChinaTrip.
+
+The recorded ChatGPT sources across the run were primarily official/government sources (e.g. english.www.gov.cn, travel.state.gov, 12306, NIA and Alipay/WeChat domains). The competitor citation occurred only in the readiness-test answer. Gemini produced no citations in the reviewed sample.
+
+### What this tells us
+
+This is not proof that models have never retrieved GoChinaTrip. It is direct evidence that in these sampled answers the product was not selected as a recommendation or source.
+
+The user intent is being satisfied by two alternatives:
+- A competing dedicated quiz/checklist product for the “free readiness test” intent.
+- The chatbot itself for the “rehearse scenarios” intent.
+
+Therefore, repeating generic claims such as “interactive China travel preparation” is unlikely to be enough. The site needs to make the distinct product utility unmistakable.
+
+### Verified current product distinction
+
+The production rehearsal page already says it provides six rule-based decision exercises, six separate task-based preparation checks, feedback, backup actions, copyable Chinese phrases and a personal action plan. It also says this is not live verification or a travel safety score. The live page does not currently make an explicit concise comparison with free-form chatbot role-play.
+
+The homepage's H1 is “Arrive prepared. Travel with dignity. Enjoy China”; its next major section is “Check your China travel readiness. Then practise real decisions.” The rehearsal page H1 is “Rehearse China. Travel your way.” The preparation hub links to both tools.
+
+### Recommended content change — prepare for approval before production
+
+Clarify the distinction in the rehearsal page and homepage:
+- A chatbot role-play is an open-ended conversation generated in the chat.
+- GoChinaTrip is a structured, repeatable browser-based decision-practice tool built around six specific China travel failure/uncertainty scenarios.
+- It separates six preparation checks from six decision scenarios.
+- Each scenario teaches a decision sequence, realistic backup, and copyable Chinese phrase; completion produces a personal action plan.
+- Do not claim that it is live AI, validates a user's accounts, predicts actual outcomes, or guarantees safety.
+
+Suggested compact copy for the rehearsal page:
+
+**“More than a phrase list. More structured than open-ended role-play.** Work through six practical China travel decision scenarios, see what to do first, compare backup actions, and save Chinese phrases you can show when needed. Complete all six to build a personal action plan. This is guided practice—not a live service check or a guarantee.”
+
+Suggested homepage descriptor:
+
+**“A free, structured China travel rehearsal: practise six real-world decisions, learn backup actions and save Chinese phrases before departure.”**
+
+For the readiness test, describe the actual output accurately as a six-area self-assessment and checklist-completion score, not a validated diagnostic or risk prediction. Avoid competing on “most comprehensive test” unless independently substantiated.
+
+### Monitoring cost and budget boundary
+
+A no-charge estimate was retrieved for the current tracker configuration (8 prompts × 2 engines):
+- One weekly check: US$0.032 estimated.
+- Four checks/month: US$0.128 estimated.
+- One immediate live check: US$0.096 estimated.
+
+These are OpenSEO credit costs, not a free service. The AI visibility tracker remains **disabled**. No paid check was started and no recurring monitoring was enabled. User approval is required before any such spend.
+
+### Implementation boundary
+
+The Vercel production deployment is a Drop deployment. Changes committed to this GitHub repository do not automatically change the live website. The suggested copy above is a content recommendation only; no production HTML, payment, refund, unlock, GA4, or Vercel deployment settings were changed.
