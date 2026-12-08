@@ -98,3 +98,38 @@ The previously observed old-looking `/index.html` search snippet was a stale cra
 This cross-check does not establish that Bing or Google has processed the latest sitemap, that any AI crawler has actually fetched the pages, or that the pages are selected as sources in generated answers. Those require their respective webmaster logs/index reports or fresh AI answer observations.
 
 The current Vercel project is deployed from a Drop upload. GitHub documentation commits alone do not publish website changes. Do not claim that a production site change occurred from the repository updates.
+
+
+## IndexNow submission and Google Search Console cross-check — 2026-12-08
+
+### IndexNow
+
+Submitted only the three recently updated core public URLs (not the entire site):
+- `https://gochinatrip.app/`
+- `https://gochinatrip.app/gct-inner.html`
+- `https://gochinatrip.app/china-travel-rehearsal.html`
+
+The submission service returned host status `submitted`, with 3 URLs and no skipped URLs. The root key file was then fetched from production and returned HTTP 200 with the expected 32-character key content. This verifies that the key file is publicly retrievable; it does not prove that Bing has crawled or indexed the three URLs.
+
+### Google Search Console
+
+The connected property is `sc-domain:gochinatrip.app`. Inspection of all three core URLs returned:
+- Homepage: PASS, “Submitted and indexed”; last crawl 2026-12-07T02:52:23Z; robots allowed; page fetch successful; Google-selected canonical matches declared canonical.
+- Preparation hub: PASS, “Submitted and indexed”; last crawl 2026-12-07T02:50:47Z; robots allowed; page fetch successful; Google-selected canonical matches declared canonical.
+- Rehearsal: PASS, “Submitted and indexed”; last crawl 2026-12-07T02:52:23Z; robots allowed; page fetch successful; Google-selected canonical matches declared canonical.
+
+### Search performance snapshot
+
+Google Search Console last-28-day window returned by the connected property: 2026-11-08 through 2026-12-05 (Google's recent data lag applies).
+
+- Homepage: 55 impressions, 1 click, 1.82% CTR, average position 8.5.
+- Preparation hub: 24 impressions, 0 clicks, average position 7.4.
+- Rehearsal: no query rows returned for the exact page filter in this date window.
+
+The non-branded classification filter returned zero rows in this property query. Do not interpret that alone as proof that every query is branded; the overall query report contains non-brand topic terms, and Google's branded classification is available only when the property has sufficient data.
+
+### Interpretation and next action
+
+The three core pages are already indexed by Google and their declared canonicals are selected. The remaining problem is not a basic robots, sitemap, HTTP or canonical failure. The current growth bottleneck is stronger non-brand query discovery and getting independent AI answers to select the product as a relevant resource.
+
+IndexNow acceptance and Google indexing are separate signals. Bing's IndexNow documentation says a successful submission notifies participating search engines, but does not guarantee indexing or ranking. Check Bing Webmaster Tools' IndexNow submission history and URL Inspection/Live URL for actual Bing processing; do not claim that IndexNow submission alone proves Bing indexing.
