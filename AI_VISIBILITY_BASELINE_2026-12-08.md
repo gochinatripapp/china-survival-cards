@@ -72,3 +72,29 @@ The homepage explicitly describes a free six-area readiness checklist and a sepa
 - Run ID: `fd50a22b-9325-4e3b-ba4b-81674044e9bf`
 - Completed: 2026-12-08T14:39:21.917Z
 - Expected/completed/failed/pending: 16 / 16 / 0 / 0
+
+
+## Production technical cross-check — 2026-12-08
+
+The Vercel project was checked directly, rather than inferred from an old search-engine crawl.
+
+- Project: `gochinatrip`; latest Production deployment: `READY`.
+- Deployment source is `drop`, not a Git-backed deployment. The live site's production source is therefore not automatically updated by commits to this documentation repository.
+- The deployment aliases include `gochinatrip.app`, `www.gochinatrip.app` and `gochinatriptest.vercel.app`.
+- Production homepage `/`: HTTP 200; title: **China Travel Readiness Test & First-Time Guide | GoChinaTrip**; canonical: `https://gochinatrip.app/`.
+- `/index.html`: HTTP 200 and byte-for-byte identical HTML to `/`; it declares the same canonical URL. The older search result that showed different legacy content was stale and must not be treated as the current production page.
+- `/gct-inner.html`: HTTP 200; canonical points to itself.
+- `/china-travel-rehearsal.html`: HTTP 200; canonical points to itself.
+- `/robots.txt`: HTTP 200. General crawlers, named AI crawlers (including GPTBot and OAI-SearchBot), and Bingbot are allowed to crawl public pages. Sensitive payment, login, admin and API paths are disallowed.
+- `/sitemap.xml`: HTTP 200; 46 URLs, 46 unique entries, no duplicate loc entries. It includes the homepage, preparation hub and rehearsal page.
+- `www.gochinatrip.app` returns a permanent redirect to the apex domain. The test alias serves the same homepage title and content and declares the canonical apex URL.
+
+### Corrected interpretation
+
+The previously observed old-looking `/index.html` search snippet was a stale crawl artifact, not evidence of a current duplicate-homepage content conflict. The live homepage and `/index.html` are identical and canonicalized to the apex URL. Do not change redirects, canonical tags, robots.txt or sitemap on the basis of that stale snippet.
+
+### Remaining technical checks
+
+This cross-check does not establish that Bing or Google has processed the latest sitemap, that any AI crawler has actually fetched the pages, or that the pages are selected as sources in generated answers. Those require their respective webmaster logs/index reports or fresh AI answer observations.
+
+The current Vercel project is deployed from a Drop upload. GitHub documentation commits alone do not publish website changes. Do not claim that a production site change occurred from the repository updates.
