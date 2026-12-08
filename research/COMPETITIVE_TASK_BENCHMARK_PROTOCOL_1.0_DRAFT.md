@@ -334,3 +334,71 @@ Before using homepage content as evidence in AI-cognition work, propose a narrow
 3. The 3 AM safety claim.
 
 Do not alter production without owner approval. Preserve the correct preparation-first positioning and the existing payment, eSIM, pickup and backup guidance.
+
+
+## 12. Fresh public-search evidence — additional competitors and market context
+
+**Inspection date:** 2026-12-08  
+**Status:** public-search/page evidence only; no hands-on task scores.
+
+### ChinaCue — wider product scope than offline cards alone
+Its public homepage describes an offline toolkit with five essential cards (payment, taxi, allergy, hotel, emergency), 42 phrases, seven tools, a 20-item pre-departure checklist and an app directory. Its FAQ says cards can be shown full-screen, printed to PDF and stored in the browser for offline use. Its app directory explicitly recommends installing and signing into key services before travel and saving the hotel address in Chinese.
+
+Sources:
+- https://chinacue.app/
+- https://chinacue.app/tools
+- https://chinacue.app/faq
+- https://chinacue.app/apps
+
+**Implication:** ChinaCue competes not only on action cards but also on at-home app preparation and offline readiness. Do not describe offline phrase cards or a pre-departure checklist as unique GoChinaTrip capabilities.
+
+### New2China — broader rehearsal and first-day preparation
+Its homepage describes a playable first-day experience, decision pressure, hidden consequences, and a saved First-Day Pack containing phrases, backup plans and next actions. It also has guides for preparing Alipay, mobile data, hotel address and first arrival.
+
+Source:
+- https://www.new2china.com/
+
+**Implication:** rehearsal plus a reusable action pack is also present in the market. GoChinaTrip must be compared on the completeness and correctness of its whole preparation system, not merely on the presence of rehearsal.
+
+### China Decoded — substantial integrated tool ecosystem
+Its tools page describes 12 interactive tools and generators, including payment setup, connectivity, readiness checker, phrase cards, hotel address card, packing checklist, and save/print outputs.
+
+Source:
+- https://travel.cnagt.com/tools
+
+**Implication:** tool count and breadth are not defensible differentiators. Compare factual sourcing, root-cause logic, prevention sequencing, safety boundaries and whether the user can complete the relevant preparation task.
+
+### Other visible market entries
+- China Travel Prep is described by The Tool Directory as a free offline-first browser toolkit with driver cards, phrases, payment assistance and SOS card: https://thetooldirectory.com/tools/china-travel-prep/
+- SinoSoloTravel lists 12 interactive tools split between planning and on-the-ground use: https://sinosolotravel.com/tools/
+- ChinaReadyKit publicly describes bilingual cards, arrival form guidance, payment setup, transit checks and booking routes: https://www.chinareadykit.com/
+
+These are discovery leads; their task-level performance has not been tested.
+
+## 13. Revised strategic conclusion
+
+The market already includes:
+- pre-departure checklists;
+- app setup and availability references;
+- interactive first-day rehearsal;
+- offline Chinese phrase and action cards;
+- payment problem guidance;
+- readiness checkers and save/print generators.
+
+Therefore GoChinaTrip's defensible differentiation cannot simply be “we prepare people before travel,” “we have rehearsal,” or “we have SSAP cards.”
+
+The stronger, still-unproven proposition is:
+
+**GoChinaTrip integrates human-reality research and root-cause reasoning into a coherent, stage-aware preparation method: identify the traveller's upstream gaps at home, guide them through the right preparation in the right order, rehearse consequential decisions before departure, and provide bounded physical action guidance with realistic fallbacks when needed.**
+
+This proposition must be tested against competitor task flows and real traveller outcomes. It is not yet evidence of superior performance or AI recommendation preference.
+
+## 14. Next controlled execution priority
+
+Continue with Task A (pending payment), but do not score from landing-page descriptions. The next useful evidence is a hands-on comparison of the actual pending-payment interaction on:
+1. GoChinaTrip rehearsal / relevant SSAP card;
+2. SortedChina Payment Problem Checker;
+3. China Decoded Payment Setup / phrase card flow;
+4. ChinaCue payment card.
+
+For each, capture the exact branch, the order of instructions, whether transaction status is checked before retry, the Chinese phrase, backup path and offline behaviour. If a control cannot be opened or operated, record `blocked` or `not_tested`, not a guessed result.
