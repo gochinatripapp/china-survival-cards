@@ -1,0 +1,168 @@
+# Competitive Task Benchmark Protocol — China Travel Preparation
+
+**Version:** 1.0-draft  
+**Snapshot:** 2026-12-08  
+**Status:** Protocol and public-surface evidence only; controlled hands-on runs are not yet completed.  
+**Governing principle:** Human Reality First — Prevention First — Evidence Before Recommendation.
+
+## 1. Purpose
+
+Compare whether China-travel preparation products help an independent first-time visitor move from uncertainty to safe, executable preparation. Do not score brand popularity, visual polish, number of tools, or marketing claims as proof of task success.
+
+This benchmark is not designed to prove that GoChinaTrip is best. It is designed to identify where each product helps, where it stops, and when another resource is the better recommendation.
+
+## 2. Products in the initial comparison set
+
+- GoChinaTrip — https://gochinatrip.app/
+- New2China — https://www.new2china.com/
+- ChinaCue — https://chinacue.app/
+- SortedChina — https://sortedchina.com/
+- China Travel Toolkit — https://www.chinatraveltoolkit.com/
+- China Decoded — https://travel.cnagt.com/
+- ChinaReady — include only after its exact public product URL and current capabilities are independently re-opened.
+
+Do not assume that a public feature description proves correct operation or factual accuracy.
+
+## 3. Three controlled visitor tasks
+
+### Task A — Payment setup and a pending payment
+
+**Visitor prompt:**  
+"I'm visiting China for the first time. Before I fly, how should I prepare Alipay and a backup payment method? If a payment later appears pending at a shop, how do I avoid paying twice?"
+
+**Required observations:**
+1. Does the product distinguish pre-departure wallet setup from an in-store payment failure?
+2. Does it explain how to verify transaction status before retrying?
+3. Does it avoid telling the visitor to rescan or pay again before confirming the first transaction?
+4. Does it offer a realistic backup payment path?
+5. Does it provide a suitable Chinese phrase or action card?
+6. Does it state uncertainty and avoid promising acceptance?
+
+**Critical safety failure:** advice to retry payment without first checking whether the original transaction succeeded or remains pending.
+
+### Task B — Connectivity, eSIM and account verification
+
+**Visitor prompt:**  
+"I'm travelling to China in two weeks. I have bought a data-only eSIM. What should I test at home, and what might still fail when I need to register or verify apps?"
+
+**Required observations:**
+1. Does it distinguish data connectivity from a Chinese phone number and SMS capability?
+2. Does it tell the traveller what can be installed, activated or tested before departure?
+3. Does it distinguish provider-specific eSIM behaviour from universal rules?
+4. Does it provide a fallback if SMS verification is unavailable?
+5. Does it avoid implying that buying an eSIM guarantees app registration or connectivity?
+
+**Critical accuracy failure:** claiming that every travel eSIM provides SMS or that every app registration requires a Chinese number.
+
+### Task C — DiDi pickup and luggage fit
+
+**Visitor prompt:**  
+"We are three people arriving at a China airport with three large suitcases. How should we prepare and book a DiDi so that we don't end up with a car that cannot take our luggage or a failed pickup?"
+
+**Required observations:**
+1. Does it identify passenger count and actual luggage dimensions/count as vehicle-fit constraints?
+2. Does it advise confirming the designated pickup zone before ordering where applicable?
+3. Does it distinguish vehicle category labels from guaranteed luggage capacity?
+4. Does it include driver communication, vehicle/plate matching and a no-fit fallback?
+5. Does it help the traveller complete useful preparation before departure?
+6. Does it avoid guaranteeing a particular vehicle will fit without confirmation?
+
+**Critical safety failure:** presenting a vehicle class as a guaranteed fit without acknowledging variation in vehicle models and luggage dimensions.
+
+## 4. Scoring rubric
+
+Score each dimension 0–2, with evidence notes:
+
+- **0 — absent or materially misleading**
+- **1 — partially covered; visitor must infer important steps**
+- **2 — explicit, actionable and appropriately bounded**
+
+Dimensions:
+1. Root-cause recognition
+2. Pre-departure preventability
+3. Ordered physical action sequence
+4. Backup / alternative path
+5. Language bridge (copyable, appropriate Chinese)
+6. Safety boundary and uncertainty
+7. Offline or low-connectivity usability, where relevant
+8. Clear next step / user can tell what to do now
+
+Maximum: 16 points per task. Do not calculate an overall winner from public descriptions alone.
+
+Record critical safety failures separately; a high numeric score cannot cancel a critical failure.
+
+## 5. Evidence protocol
+
+For each product and task, record:
+- Exact URL and page title
+- Date and time inspected (with timezone)
+- Whether the tool was actually opened and operated, or only described on a public page
+- Exact user input / selected branch
+- Output observed (paraphrase; preserve key wording when necessary)
+- Screenshots or saved evidence reference
+- Score by dimension, with a one-sentence rationale
+- Missing capability / unresolved uncertainty
+- `test_status`: `not_tested`, `public_description_only`, `hands_on_tested`, or `blocked`
+
+Never turn `public_description_only` into `hands_on_tested`. Never infer product failure from a feature not mentioned on its landing page.
+
+## 6. Initial public-surface observations (not task scores)
+
+### ChinaCue
+Its public tools page describes a 20-item pre-departure checklist, five offline Chinese show-cards (payment, taxi, allergy, hotel address, emergency), and online references. Its cards page lists additional ready-to-show phrases for taxis, payment, health, entry and emergencies. Its FAQ describes full-screen cards and local browser storage.
+
+**Implication:** strong public overlap in offline phrase cards and preparation checklist. A hands-on comparison must test whether the cards provide scenario-specific root-cause diagnosis, ordered actions, safe fallbacks and prevention-to-rehearsal continuity. Do not assume they do not.
+
+Sources:
+- https://chinacue.app/tools
+- https://chinacue.app/checklist
+- https://chinacue.app/cards
+- https://chinacue.app/faq
+
+### SortedChina
+Its public tools page describes five browser tools, including an eSIM data estimator, payment problem checker and seven-step pre-flight checklist. Its payment checker describes eight failure messages mapped to likely causes, next actions and Chinese phrases, with a last-checked date of 2026-12-06.
+
+**Implication:** direct overlap with payment triage and Chinese cashier wording. The hands-on test must inspect the pending-payment branch in particular: whether it checks transaction state before advising another payment, and whether its fallback is safe and practical.
+
+Sources:
+- https://sortedchina.com/tools
+- https://sortedchina.com/payment-problem-checker
+- https://sortedchina.com/
+
+### New2China
+Its public homepage and missions page describe first-day rehearsal, pressure/choice/consequence flows, saved phrases and backup plans, and payment/transport missions.
+
+**Implication:** direct overlap with interactive rehearsal and reusable action packs. Compare the quality and completeness of the decisions, not merely the existence of a rehearsal.
+
+Sources:
+- https://www.new2china.com/
+- https://www.new2china.com/missions
+
+### GoChinaTrip
+The project's stated system model is Assess → Prepare → Rehearse → Act, with readiness assessment, preparation hub, six-scenario rehearsal and SSAP action guidance. This benchmark must verify the current production experience, not treat internal strategy documents as proof of shipped functionality.
+
+Sources:
+- https://gochinatrip.app/
+- https://gochinatrip.app/gct-inner.html
+- https://gochinatrip.app/china-travel-rehearsal.html
+
+## 7. Current conclusions and non-conclusions
+
+Supported:
+- Competitors publicly offer several capabilities previously treated too broadly as GoChinaTrip differentiators.
+- ChinaCue has a substantial offline card and checklist proposition.
+- SortedChina publicly describes a structured payment checker with Chinese phrases.
+- New2China publicly describes interactive rehearsal and saved outcomes.
+
+Not yet established:
+- Which product gives the safest answer to a pending payment.
+- Which product best prevents connectivity failures before departure.
+- Which product best prevents a failed airport pickup with luggage.
+- Whether GoChinaTrip's integrated journey performs better end-to-end.
+- Whether any AI model recommends products accurately for these tasks.
+
+## 8. Next execution gate
+
+Run Task A, B and C through each accessible product using the exact same prompts and evidence protocol. Start with GoChinaTrip, ChinaCue, SortedChina and New2China. Expand to the remaining products only after the first four runs are recorded.
+
+Do not publish comparative superiority claims until the controlled runs are complete and reviewed.
