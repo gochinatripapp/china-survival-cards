@@ -102,3 +102,50 @@ This is a **hypothesis about product differentiation**, not a proven competitive
 This is a focused public-web scan, not an exhaustive audit. A page's existence does not prove that its advice is correct, its feature works, or users achieve better outcomes. No competitor backend, analytics, private GitHub activity or conversion data was accessed. No competitor was ranked by effectiveness.
 
 **Conclusion:** Prevention-first positioning is strategically important, but competitors are already active in pre-trip preparation. GoChinaTrip must prove its advantage through the complete chain—human insight, root-cause diagnosis, personalized readiness, rehearsal, safe action and measurable user outcomes—not through claims of being the only preparation site.
+
+
+## Additional direct-search findings: established pre-trip competitors
+
+A second targeted search on 2026-12-08 surfaced several additional pages whose visible content directly competes for pre-departure preparation intent. These are added as a separate discovery batch; they were not part of the original six-page list above.
+
+### New2China — “China first-day arrival checklist: what to prepare before you land”
+URL: https://www.new2china.com/guides/china-first-day-arrival-checklist
+
+The visible page instructs travelers to save passport and booking details offline, choose a primary data path and fallback, prepare two payment paths, pre-check the airport-to-hotel route and pickup point, and prepare a first-meal phrase. It explicitly frames rehearsal as a low-pressure small-purchase test. This is meaningful overlap with GoChinaTrip's preparation-first logic, not merely an arrival-day emergency guide.
+
+### China Travel Decoded — homepage
+URL: https://chinatraveldecoded.com/
+
+The visible homepage organizes information by “before you go” and “on the ground,” and highlights visa/arrival, phone and eSIM setup, Alipay/WeChat, maps, translation, rail, metro and DiDi. It states that high-risk claims are checked against official/operator sources, with last-checked dates and a correction channel. This is a competitor for stage-based preparation and evidence presentation.
+
+### Siye China — “China Travel Preparation Checklist for First-Time Visitors”
+URL: https://siyechina.com/china-travel-checklist/
+
+The visible page covers mobile data, SMS, Alipay, WeChat, maps, DiDi, Chinese addresses, rail bookings, passport workflows, backups and power-bank rules, with a stated update date of June 20, 2026. This is direct overlap with the digital-foundation preparation layer.
+
+### Additional checklist publishers
+
+The search also surfaced:
+- CathayGuide, “Your China travel checklist” (updated 24 Nov 2026): https://cathayguide.com/china-checklist/
+- ChinaTailorMade, “The China trip checklist: six weeks out to arrival day” (updated 28 Oct 2026): https://chinatailormade.com/guides/china-trip-checklist/
+- TravelHubChina, “China Trip Checklist 2026: T-90 to Landing”: https://travelhubchina.com/articles/china-trip-checklist-2026/
+- Go China, “25 things to sort out before you fly”: https://gochinabuy.com/guides/china-travel-checklist/
+- ChinaReady, “The Complete China Travel Checklist”: https://chinaready.org/guides/china-travel-checklist/
+- China Travel Insider Guides, “China 30-Day Pre-Trip Checklist 2026”: https://chinatravelinsiderguides.com/blog/china-30-day-prep-checklist-2026
+- China Travel Manual, “China Travel Checklist: Before Departure to Journey Home”: https://www.chinatravelmanual.com/china-travel-checklist/
+- LocallyChina, “What to Prepare Before You Go”: https://locallychina.com/travel-essentials/china-travel-checklist
+
+These are search-discovery findings. Their presence establishes that pre-trip checklist content is widespread; it does not establish accuracy, usage, completeness, interactive functionality or successful traveler outcomes. Each page requires individual inspection before detailed scoring.
+
+## Revised strategic implication
+
+The evidence now makes one point unavoidable: **“prepare before departure” alone is not a defensible unique selling proposition.** New2China explicitly covers advance data and payment preparation, offline details, airport pickup planning and a small rehearsal test. China Travel Decoded and Siye China also cover broad pre-trip digital and transport setup.
+
+GoChinaTrip must therefore prove a more specific end-to-end advantage:
+- not just listing what to prepare, but diagnosing which preparation steps matter for this traveler and itinerary;
+- not just saying “test it,” but providing an actual safe, usable rehearsal with feedback and next-step guidance;
+- not just explaining a local system, but identifying the root cause behind a mistaken assumption and showing the relevant trade-offs;
+- not just an action card, but a coherent progression from readiness assessment to preparation, rehearsal and conditional fallback;
+- not just asserting superiority, but demonstrating better task completion and user outcomes in controlled comparison.
+
+Do not claim competitors lack readiness assessment or rehearsal until their live products have been inspected against the same task protocol. In particular, New2China's visible page already describes a small practical rehearsal, so the benchmark must compare depth and feedback quality rather than claim rehearsal as exclusive.
