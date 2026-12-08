@@ -20,7 +20,7 @@ REQUIRED = {
 }
 
 def git_blob_sha1(raw: bytes) -> str:
-    header = f"blob {len(raw)}\\0".encode("ascii")
+    header = b"blob " + str(len(raw)).encode("ascii") + bytes([0])
     return hashlib.sha1(header + raw).hexdigest()
 
 def valid_date(value):
