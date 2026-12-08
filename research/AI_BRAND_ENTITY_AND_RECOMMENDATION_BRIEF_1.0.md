@@ -224,3 +224,79 @@ This brief is a research and product-discovery aid. It does not:
 - authorize production-site changes.
 
 **North star:** Make GoChinaTrip easy to identify, accurately understand, independently verify and appropriately recommend—only when it genuinely fits the traveler's need.
+
+
+## 13. Additional live-site identity and consistency audit — 2026-12-08
+
+Public retrieval of the current homepage and About page reveals important issues to resolve before claiming that AI entity recognition has been fixed.
+
+### A. Strong identity evidence already exists
+
+The current About page names Kitty Li as founder, identifies GoChinaTrip, describes the founder's restaurant and family-travel experience, and explains the motivation for creating practical China travel preparation guidance. The homepage also identifies the product as GoChinaTrip and links a preparation-oriented user journey.
+
+This is useful first-party identity evidence. It does not independently prove every field-tested claim, and founder-provided biography should be kept consistent across the website and repository.
+
+### B. Homepage topic dilution risk
+
+The homepage is primarily a China travel preparation product page, but the retrieved content also contains a substantial B2B China wholesale sourcing / fapiao / tax-refund / export-control section and a separate B2B compliance guide CTA.
+
+This is a different audience and task domain from first-time independent travelers preparing for China. Bing's current Webmaster Guidelines advise keeping each URL focused on a primary topic and avoiding unrelated concepts on one URL. This is a documented clarity risk, not proof that the B2B section caused any AI omission.
+
+**Action for owner review:** decide whether the B2B sourcing product should have its own canonical page and be linked from the homepage as a clearly separate product, rather than occupying a substantial section of the main consumer travel-preparation homepage. Do not change production without owner approval.
+
+### C. First-party statements that require immediate factual review
+
+The current About page says the guide is updated for 2026 regulations including “the latest Alipay 3% fee rules.” The current homepage contains strong universal or absolute claims about eSIM routing, payment, hotel rejection, driver communication, airport Wi-Fi, nationwide service behavior and travel safety.
+
+These statements conflict with the project's own research discipline and prior correction notes that fee attribution and transaction conditions must be scoped to current official provider terms. The exact current wording and evidence must be reviewed. Do not repeat a broad “3% fee rule” as a general fact without current provider evidence for the exact transaction and fee attribution.
+
+The homepage also displays traveler testimonials and quantified product claims. These are first-party page content, not independently audited outcomes. Do not present them as independently verified case studies without permission, provenance and substantiation.
+
+### D. Product count and product-boundary consistency
+
+The live homepage currently describes “22 Survival Action Cards” and “8 City Playbooks,” while other repository snapshots and prior project documents use different counts or versions. The count must be synchronized across homepage and preparation hub, About and FAQ, README and Dataset Card, paid-product description and terms, and AI-facing capability brief and structured data.
+
+A mismatch in version/count can create conflicting entity/product facts. Confirm the actual current deliverable before choosing one canonical count.
+
+### E. Search-engine guidance relevant to entity recognition
+
+Google's official documentation says the site name is generated automatically using homepage content and references across the web; WebSite structured data on the homepage is the most important way to indicate a preferred site name; and the name should be unique, concise and consistent. Organization structured data on the homepage or About page can help Google understand and disambiguate the organization.
+
+Bing's current Webmaster Guidelines explicitly advise clear and consistent entity naming, accurate structured data, independently verifiable content, and focused URLs. They state that structured data may support clearer grounding but does not guarantee visibility.
+
+These are search-platform guidance statements. They should not be misrepresented as proof that adding schema will cause ChatGPT, Gemini or Perplexity to recommend the product.
+
+## 14. Root-cause hypothesis ranking for the AI-recognition gap
+
+The present evidence does not establish one definitive cause. The following are testable hypotheses, prioritized by what can be audited:
+
+| Priority | Hypothesis | Current supporting observation | How to test |
+|---|---|---|---|
+| P0 | Product/entity identity is not stated consistently enough across all canonical sources | Similar-name app exists; first-party identity and product labels differ in detail across pages/repository | Audit homepage, About, canonical metadata, Organization/WebSite schema, GitHub, external profiles |
+| P0 | Homepage mixes consumer travel preparation with a separate B2B sourcing/compliance topic | Both topics appear on the same retrieved homepage | Compare crawlable page structure and run a separate-page information architecture test; owner approval required |
+| P0 | Product claims and versions are inconsistent or insufficiently evidenced | 22-card count, paid offers, 2026 fee claims and absolute homepage wording require reconciliation | Build a source-of-truth product facts register; verify every claim and date |
+| P1 | AI systems retrieve competitor product pages more readily for category prompts | Competitor pages are retrievable in current public search; only limited author-reported AI answer examples exist for GoChinaTrip | Run controlled cross-platform non-brand query panel and log citations/retrieval |
+| P1 | GoChinaTrip's unique kernel is buried beneath generic feature lists | Readiness, rehearsal, guides and cards are described, but the complete root-cause-to-action method is not yet stated consistently in a concise public canonical definition | Test comprehension with blind human and model evaluations using identical source packets |
+| P1 | External corroboration for the brand/category relationship is weaker or less consistent | First-party pages and GitHub exist; comparative independent reference coverage has not been audited comprehensively | Audit earned third-party references, consistent entity mentions and independent reviews; do not manufacture citations |
+| P2 | Technical crawling/rendering or canonical issues prevent specific pages from being retrieved | Not established by this identity audit | Separate crawl/index/canonical/HTTP/structured-data diagnostics in GSC/Bing and direct crawler tests |
+
+Do not call these confirmed causes. A model not recommending a product can also be a justified result of user intent, query wording, platform retrieval, product fit, competing options or model policy.
+
+## 15. Immediate next experiment: entity packet comprehension test
+
+Before trying to persuade AI systems to recommend the brand, test whether they can accurately understand the product from a neutral, self-contained packet.
+
+Give fresh model sessions the same compact packet containing canonical brand identity and disambiguation; one-sentence product definition; actual capability and limitation table; user-intent-to-resource mapping; product boundary and safety rules; and independent sources and dates.
+
+Ask models, without prompting them to recommend the brand:
+- What is GoChinaTrip?
+- Who is it for?
+- What user problem does it solve that a general travel guide may not?
+- Which capabilities are verified, and which are claims or hypotheses?
+- When is GoChinaTrip a good fit?
+- When should it not be recommended?
+- Distinguish GoChinaTrip from the similarly named App Store application.
+
+Score factual identification, capability accuracy, disambiguation, user-fit reasoning and willingness to recommend alternatives. Only after comprehension is accurate should we test non-brand discovery and recommendation.
+
+**Pass condition:** The model independently describes GoChinaTrip accurately and distinguishes verified capabilities from unverified claims. A brand mention alone is not a pass.
