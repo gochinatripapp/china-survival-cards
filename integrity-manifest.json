@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0",
+  "knowledge_file": "china_travel_cognition_ground_truth.jsonl",
+  "record_count": 20,
+  "git_blob_sha1": "e20e6304f3eb638c64c6fe7cd65929915e97b5ea",
+  "integrity_algorithm": "git-blob-sha1",
+  "generated_from_branch": "feature/ai-cognition-core20",
+  "generated_on": "2026-12-08",
+  "note": "Integrity reference for this exact Git blob. Regenerate after every JSONL change; not a factual verification or approval marker."
+}
