@@ -8,11 +8,11 @@
 
 ## Executive summary
 
-The current SPI snapshot contains **25 paraphrased demand signals from 14 distinct discussion threads**: 21 signal records from Reddit and 4 from YouTube. These are not 25 unique travelers, not a representative survey, and not 25 verified incidents. All 25 records are explicitly marked `fact_check_status: not_checked`.
+The current SPI snapshot contains **33 paraphrased demand-signal records across 22 distinct discussion threads**: Reddit 21, YouTube 4, Tripadvisor 3, and FlyerTalk 5. These are not 33 unique travelers, not a representative survey, and not 33 verified incidents. All 33 records are explicitly marked `fact_check_status: not_checked`.
 
 The strongest current research value is not a claim about how common each problem is. It is the recurring shape of the execution gap: travelers may know that an app, passport, booking, eSIM, or ride-hailing service is relevant, yet still lack a reliable next step, a tested fallback, or the right preparation before departure.
 
-The initial dataset is heavily weighted toward Reddit. YouTube is represented by only two video discussion sources and four signal records. No TikTok, Instagram, Facebook Groups, Tripadvisor, FlyerTalk, or Quora sample is included in this snapshot. Cross-platform generalization is therefore not justified.
+The sample is broader than the previous snapshot but remains heavily weighted toward Reddit. The four YouTube records are description-level creator reports; no direct comment transcript review is claimed. All three Tripadvisor and all five FlyerTalk records are currently marked provisional because direct page retrieval was unavailable; they are discovery leads, not source-verified evidence. No TikTok, Instagram, Facebook Groups, or Quora records are included. Cross-platform generalization is therefore not justified.
 
 ## 1. Research scope and counting rules
 
@@ -20,12 +20,14 @@ The initial dataset is heavily weighted toward Reddit. YouTube is represented by
 
 | Measure | Current snapshot |
 |---|---:|
-| Signal records | 25 |
-| Distinct discussion threads | 14 |
+| Signal records | 33 |
+| Distinct discussion threads | 22 |
 | Reddit signal records | 21 |
 | YouTube signal records | 4 |
+| Tripadvisor signal records (provisional) | 3 |
+| FlyerTalk signal records (provisional) | 5 |
 | Fact-checked social signals | 0 |
-| Signals marked not checked | 25 |
+| Signals marked not checked | 33 |
 
 A signal record is a paraphrased demand or experience abstraction. Several records may come from one thread. A thread may contain more than one topic. Counts must never be described as unique users, prevalence, or market share.
 
@@ -33,21 +35,21 @@ A signal record is a paraphrased demand or experience abstraction. Several recor
 
 | Category | Signal records |
 |---|---:|
-| Language barrier | 5 |
-| Payment failure / uncertainty | 5 |
-| No network / connectivity | 3 |
-| Rail gate / passport | 3 |
-| Readiness unknown | 3 |
+| Language barrier | 6 |
+| Payment failure / uncertainty | 7 |
+| No network / connectivity | 4 |
+| Rail gate / passport | 4 |
+| Readiness unknown | 5 |
 | Hotel passport / registration | 2 |
 | Luggage capacity | 2 |
-| DiDi pickup | 2 |
-| **Total** | **25** |
+| DiDi pickup | 3 |
+| **Total** | **33** |
 
 These counts describe the current manually curated sample only. They do not rank the most common China-travel problems in the global traveler population.
 
 ### Source coverage
 
-The current records include 12 Reddit threads and 2 YouTube video discussion sources. Two Reddit records are represented in the JSONL by short source identifiers rather than a complete canonical URL; these require source-link completion before public citation. The four YouTube signals are associated with two video IDs. The current data does not establish that all four signals came from directly inspected comments rather than other reviewed public material; preserve the source-level review notes and do not overstate comment-level access.
+The 33 records resolve to 22 distinct source-thread identifiers. The four YouTube signals are associated with two video IDs and are explicitly description-level creator reports, not directly inspected comment evidence. The three Tripadvisor and five FlyerTalk records have source URLs but their review notes state that direct page retrieval was unavailable; treat all eight as provisional discovery leads until the original discussion pages and relevant replies are inspected. A URL or search result alone is not source verification. Preserve each source-level review note and do not overstate access.
 
 ## 2. What the sample suggests about the human problem
 
@@ -198,8 +200,8 @@ The current dataset is too small and too Reddit-heavy to represent the wider tra
 Priority work:
 1. Complete the canonical source URLs and exact source-review notes for all existing records.
 2. Verify whether YouTube records came from video content, directly inspected comments, or another public source; label the method accurately.
-3. Add independent Tripadvisor and FlyerTalk discussions for planning, hotel, payment, rail, and service-expectation themes.
-4. Add Quora and public social-video discussion only where content is publicly accessible and source provenance can be recorded.
+3. Directly inspect the eight existing Tripadvisor and FlyerTalk candidate threads; either upgrade their source-review status with a reproducible note or exclude them from the evidence synthesis while retaining them in a clearly marked discovery queue.
+4. Add Quora and public social-video discussion only where content is publicly accessible and source provenance can be recorded; do not add more platforms merely to increase the platform count.
 5. Do not bypass login walls, access controls, or platform restrictions; do not copy long user comments. Store short paraphrased abstractions and source links.
 6. Sample both successful preparation stories and negative experiences to avoid complaint-only bias.
 7. Deduplicate by thread and theme; report thread count separately from signal count.
@@ -223,4 +225,4 @@ The current sample points toward that opportunity, but it is not yet broad or ve
 
 **Human Reality First. Prevention First. Evidence Before Recommendation.**
 
-*Prepared from the research-branch snapshot inspected on 2026-12-08. Social signals are demand evidence only; official facts require separate authoritative sources and scope review.*
+*Reconciled against `social_pain_signals.jsonl` on 2026-12-08. Social signals are demand evidence only; official facts require separate authoritative sources and scope review. The report remains a working draft and has not been approved for publication.*
