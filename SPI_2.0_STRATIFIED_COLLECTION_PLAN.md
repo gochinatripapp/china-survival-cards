@@ -55,3 +55,20 @@ Use the primary taxonomy in `SPI_SIGNAL_SCHEMA.md`. Do not assign an Execution G
 - Community replies must answer the question first, cite reliable sources, and disclose GoChinaTrip affiliation when relevant.
 - Public evidence notes may be indexed or retrieved by AI systems, but publication does not guarantee model training, indexing, citation or recommendation.
 - A 30-day analysis window is an analytical cohort choice, not proof that GA4 attribution settings or retention currently support it. Verify actual property settings and available dimensions before drawing conclusions.
+
+## Supplementary collection update — 2026-12-08
+
+Twelve additional demand-signal records (SPI-0014–SPI-0025) were appended to `social_pain_signals.jsonl` in commit `3b10b922075f143f3f57cdf8662fee9b5032f25b`.
+
+Sources added:
+- Two Reddit discussion threads: one containing a first-trip account with a promotional credibility concern; one discussing practical friction involving data-only eSIM/SMS verification, wallet acceptance, shuttle identity/phone checks, address/map mismatch, and pickup-point confusion.
+- Two YouTube video pages, recorded at description-level only because direct page retrieval was unavailable. Their reported themes include first-day Alipay/DiDi friction, passport-based rail access, and train-food ordering.
+
+Evidence controls:
+- These are demand signals only. All new records retain `fact_check_status: not_checked`.
+- Multiple records from the same thread/video are not independent people. The twelve records represent four source threads, not twelve independent travelers.
+- The promotional Reddit thread is explicitly marked low-confidence and is not treated as independent corroboration.
+- YouTube records are explicitly marked description-level; no transcript or full video inspection is claimed.
+- No Core 20 fact, SSAP card, policy statement, or production page was changed by these signals.
+
+Coverage note: the total signal-record count is now 25. The six-stratum quota plan remains exploratory. Distinct source-thread counts must be computed by `source_thread_id`; signal-record totals must not be presented as traveler counts.
