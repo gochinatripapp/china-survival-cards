@@ -119,3 +119,40 @@ The market is more crowded in pre-departure preparation than the earlier three-c
 The defensible hypothesis is narrower and testable: GoChinaTrip combines a readiness self-assessment, stage-based preparation hub, six-scenario browser rehearsal, and documented A2A + SSAP methodology, with explicit fallbacks and evidence boundaries. Whether this integration is more useful than alternatives must be tested with matched user tasks and outcomes.
 
 Sources: https://gochinaready.com/en/ ; https://www.readychinatravel.com/ ; https://gogochinatrip.com/ . These are public-page feature observations, not quality rankings or user-outcome evidence.
+
+
+## 10. Expanded search verification — product overlap and public research discoverability
+
+A fresh search on 2026-12-08 returned the following relevant pages:
+
+- New2China homepage: https://www.new2china.com/ — explicitly says “Before you come to China, play your first day”, offers a 60-second playable demo, missions, practical guides, ready phrases and a locally saved First-Day Pack.
+- New2China simulator: https://www.new2china.com/simulator — describes a three-minute arrival mission that lets users practise data, address, payment and ride setup before landing, then creates a Starter Kit.
+- New2China missions: https://www.new2china.com/missions — organizes payment, transport and food missions around practical pressure points.
+- Land in CN homepage: https://landincn.com/ — explicitly includes a “Get Ready (Before Flight)” path, pre-departure checklist, offline bilingual cards, payment, rail, maps and emergency tools.
+- GoChinaReady: https://gochinaready.com/en/ — offers a browser-based private preparation plan and paths for entry, payments/connectivity, accommodation/transport and medical/emergency preparation.
+- GoTrip: https://gotrip.asia/ — offers arrival-card guidance and travel preparation services, including China entry preparation. It is a distinct brand and service, not GoChinaTrip.
+- GoChinaTrip DEV article: https://dev.to/gochinatripapp/can-generative-ai-turn-travel-advice-into-verified-actions-a-practical-evaluation-of-a2a-systems-484c — now surfaced in public search with a summary describing A2A as evaluating physical constraints and checking tool capability before recommendation. The article snippet calls GoChinaTrip an “open-source project”; this wording should be reconciled with the repository's more precise rights notice stating that public readability does not grant an open-source or commercial implementation license. Avoid describing proprietary SSAP materials as open source unless a specific license actually grants those rights.
+- GoChinaTrip About page: https://gochinatrip.app/about.html — publicly identifies Kitty Li as founder and describes firsthand restaurant and travel experience. Its anecdotal AI blind-spot story is founder-reported, not an independently reproduced benchmark result.
+
+### Important competitive correction
+
+New2China's current homepage and simulator make the overlap more substantial than “a 60-second demo” alone: its stated output includes a saved first-day pack with practical phrases, backups and next actions. Its simulator explicitly positions rehearsal as something to do before departure. Therefore it is a direct competitor in the pre-departure preparation and rehearsal journey, not merely an arrival-day tool.
+
+Land in CN also clearly competes in pre-flight preparation and offline action tools. GoChinaReady competes in browser-based preparation planning. A claim that these competitors do not teach prevention or preparation is not supported by their public pages.
+
+### GoChinaTrip's current evidence-backed positioning
+
+The product can credibly describe its own architecture as a combination of:
+1. a self-reported readiness assessment;
+2. a stage-organized preparation hub;
+3. browser-based decision rehearsal across six scenarios;
+4. practical SSAP guidance with scripts, alternatives and safety boundaries;
+5. A2A as a documented intent-to-action and resource-matching framework.
+
+This describes the combination, not a proven superiority claim. The differentiator must be tested through matched tasks: can a traveler identify a preventable gap, complete a pre-departure check, rehearse a decision and correctly identify a fallback? Compare completion quality, omissions, confidence calibration and task time across products.
+
+### Public identity consistency issue
+
+The search result for the DEV article currently uses the phrase “open-source project”, while the research repository states that public readability is not a blanket open-source or commercial implementation license. This is a public messaging inconsistency worth correcting in a future article/profile update, without retroactively changing what the article actually said. Prefer “publicly documented research project” or “publicly readable research repository” where that is the accurate description.
+
+No external model benchmark was executed in this search pass. Search result visibility does not prove model training, stable entity recognition or recommendation lift.
