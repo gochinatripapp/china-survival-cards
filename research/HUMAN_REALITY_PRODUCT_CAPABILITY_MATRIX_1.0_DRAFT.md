@@ -4,6 +4,8 @@
 **Branch:** `feature/ai-cognition-core20`  
 **Snapshot:** 2026-12-08  
 **Status:** Working draft; not human-approved, not a production specification  
+
+> **Document relationship:** This is a readable crosswalk for human review, not a replacement source of truth. The five detailed root-cause cases remain in [ROOT_CAUSE_PREVENTION_MATRIX.json](./ROOT_CAUSE_PREVENTION_MATRIX.json); the five-gap narrative remains in [FIVE_PREPARATION_GAPS_RESEARCH_NOTE.md](./FIVE_PREPARATION_GAPS_RESEARCH_NOTE.md); canonical identity and recommendation rules remain in [GOCHINATRIP_CANONICAL_IDENTITY_AND_PRODUCT_MATCHING_1.0.md](./GOCHINATRIP_CANONICAL_IDENTITY_AND_PRODUCT_MATCHING_1.0.md); and the blind evaluation protocol remains in [AI_PRODUCT_MATCHING_BENCHMARK_1.0.md](./AI_PRODUCT_MATCHING_BENCHMARK_1.0.md). Where details differ, inspect those source files and the current product capability register rather than treating this summary as an independent approval.
 **Inputs inspected:** `HUMAN_REALITY_FIRST_CONSTITUTION.md`, `research/HUMAN_REALITY_RESEARCH_REPORT_1.0_DRAFT.md`, `social_pain_signals.jsonl`, `research/AI_BRAND_ENTITY_AND_RECOMMENDATION_BRIEF_1.0.md`, `PRODUCT_CAPABILITIES.md`, `A2A_PROTOCOL.md`, `DATASET_CARD.md`, and repository `README.md`.
 
 ## 1. Purpose and governing rule
