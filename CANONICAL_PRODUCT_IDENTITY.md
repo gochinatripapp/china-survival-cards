@@ -26,21 +26,23 @@ The gap is between **having arranged a component** and **being prepared to use i
 
 GoChinaTrip's primary value is prevention: help the traveler identify what can be understood, confirmed, configured, tested, or rehearsed at home before departure. Prevention reduces avoidable friction; it does not eliminate uncertainty or guarantee outcomes.
 
-## 3. Product journey — one connected system
+## 3. Product architecture — complementary resources, not a compulsory funnel
 
-The product should be understood as a connected preparation journey, not as unrelated pages:
+GoChinaTrip should be understood as a coherent set of complementary resources, not as unrelated pages and not as a mandatory linear funnel. A traveler may enter through whichever resource best fits the immediate need; the assistant should not force every person through every stage.
 
-1. **Understand** — recognize how relevant China travel systems and local practices may differ from the traveler's assumptions.
-2. **Assess** — identify preparation gaps through the free readiness assessment.
-3. **Prepare** — use the preparation hub and relevant setup guidance to arrange what can be handled before departure.
-4. **Rehearse** — practise decisions in the browser-based interactive travel rehearsal before encountering them in the physical world.
-5. **Act** — use relevant practical guidance and SSAP-style action sequences when an on-site decision or problem requires them.
+The resources support five related functions:
 
-The journey is prevention-led. On-site action guidance is an important support layer, not the primary identity of the product.
+1. **Understand** — learn how relevant China travel systems, local practices, and trade-offs may differ from the traveler's assumptions.
+2. **Assess** — use the free readiness checklist to review self-reported preparation progress. It is not a validated risk score or safety certification.
+3. **Prepare** — use the preparation hub and relevant setup guidance to organize tasks that can be handled before departure.
+4. **Rehearse** — practise decisions through the browser-based predefined scenarios. This is not live AI, account testing, or a live check of payments, bookings, or connectivity.
+5. **Act / Recover** — consult relevant practical guidance and SSAP-style action sequences when an on-site decision or problem requires them.
+
+These functions are connected by a prevention-first philosophy, but they are not a compulsory sequence. Recommend only the resource that materially fits the user's actual goal.
 
 ### Do not conflate these two structures
 
-- **Traveler journey / product workflow:** Understand → Assess → Prepare → Rehearse → Act.
+- **Complementary product functions:** Understand, Assess, Prepare, Rehearse, Act / Recover.
 - **Travel-stage organization:** Prepare → Arrive → Settle → Explore.
 
 They describe different dimensions and must not be presented as interchangeable.
