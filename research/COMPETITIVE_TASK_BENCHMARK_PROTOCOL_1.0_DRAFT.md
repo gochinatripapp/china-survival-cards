@@ -273,3 +273,64 @@ Any product's pending-payment branch must first tell the traveller to check the 
 
 ### Next step
 Inspect GoChinaTrip's current production payment preparation and SSAP action card using the exact Task A prompt, then inspect the full SortedChina payment checker if its page becomes accessible. Keep all results at `public_description_only` until interactive behaviour is actually operated.
+
+
+## 11. GoChinaTrip production public-page inspection — 2026-12-08
+
+**Status:** `public_description_only`; current pages opened and text inspected. Interactive controls were not operated, so this is not a hands-on completion score.
+
+### Homepage — https://gochinatrip.app/
+Observed:
+- Explicitly offers a free six-area readiness test and a separate free six-scenario rehearsal.
+- Says rehearsal covers six practical tasks and six decisions: pending payments, airport pickup, internet access, hotel deposits, railway access and language barriers; includes feedback, backup actions and copyable Chinese phrases.
+- States the score is checklist progress, not a safety or entry guarantee.
+- States the product connects assess → prepare → rehearse → action guidance, and the $9.99 guide is optional.
+- Payment guidance says to check app requirements and transaction fees, retain a second payment option and RMB cash, and avoid assuming a universal 3% fee or threshold.
+- Airport/DiDi guidance says pickup varies by airport and terminal, confirm exact pickup point, message luggage count, verify vehicle and actual capacity, and use official taxi queue as fallback.
+
+**Material copy risks still visible on the same homepage:**
+- “No security lines, just sit down.” appears under the high-speed rail section and is materially misleading because rail station entry normally includes security screening and identity checks. It should be corrected before being used as a public trust signal.
+- “One Phone. Zero Wallet.” risks implying single-point dependence, conflicting with the page's own advice to keep backup payment and cash.
+- “Walk alone at 3 AM. The biggest danger is eating too much late-night BBQ.” is an overbroad safety assurance and should be qualified or removed.
+These are observed page statements and editorial risk assessments; the benchmark does not treat them as policy facts.
+
+### Preparation hub — https://gochinatrip.app/gct-inner.html
+Observed:
+- Four-stage preparation sequence: Prepare, Arrive, Settle, Explore.
+- Explicit connection to the free readiness self-assessment and free six-scenario decision rehearsal.
+- Before-departure tasks include documents, NIA arrival card, connectivity, payment and essential apps.
+- eSIM guidance distinguishes installation from activation/signal availability and says these depend on provider, device and plan.
+- WeChat verification guidance says methods can differ and advises another contact route if verification is unavailable.
+- Airport instructions say Wi-Fi and pickup layouts vary, and DiDi users should confirm pickup point, location, luggage count, vehicle and actual capacity.
+- Payment guidance asks travellers to check transaction status before trying again.
+- The $9.99 All-Access Pass is explicitly separate from the $29.99 medical guide.
+
+### Free rehearsal — https://gochinatrip.app/china-travel-rehearsal.html
+Observed:
+- Six practical checks are separate from six interactive decision scenarios.
+- Checks ask users to verify payment method availability, backup payment, saved address offline, pickup and luggage needs, hotel details/deposit terms, passport/rail details and offline Chinese phrase access.
+- The page explicitly says linked card does not guarantee payment.
+- Six scenarios include payment pending, airport pickup, no internet, hotel deposit, train station and language barrier.
+- The payment scenario headline says: “Check transaction status before trying again.”
+- The airport pickup scenario asks users to confirm pickup location, luggage capacity and vehicle identity.
+- It includes copyable Chinese, next-step actions, a personal action plan and print/save PDF.
+- It labels exercises illustrative, not live service checks, and points users to official sources for immigration and railway procedures.
+
+### GoChinaTrip Task A preliminary finding
+The live public rehearsal page explicitly surfaces the core anti-duplicate-payment principle (“Check transaction status before trying again”), and the homepage/hub reinforce backup payment preparation. This is strong public evidence of alignment with the Task A safety criterion.
+
+Still not established:
+- Whether the interactive pending-payment branch consistently gives the correct ordered steps for every answer path.
+- Whether the Chinese phrase is appropriate for each pending/declined/unknown transaction state.
+- Whether the complete action plan can be saved and reopened offline in the current browser/device.
+- Whether the user can distinguish bank authorization pending, merchant-side pending and app display delay.
+
+**GoChinaTrip test status remains `public_description_only` until the interactive scenario is actually operated.**
+
+### Immediate editorial correction candidate — production not changed
+Before using homepage content as evidence in AI-cognition work, propose a narrowly scoped copy review of:
+1. “No security lines, just sit down.”
+2. “One Phone. Zero Wallet.”
+3. The 3 AM safety claim.
+
+Do not alter production without owner approval. Preserve the correct preparation-first positioning and the existing payment, eSIM, pickup and backup guidance.
