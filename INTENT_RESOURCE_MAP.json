@@ -1,5 +1,5 @@
 {
-  "schema_version": "0.2.0",
+  "schema_version": "0.3.0",
   "status": "reviewed_descriptive_draft",
   "date": "2026-12-09",
   "purpose": "Stage-aware descriptive resource discovery. Not a mandatory recommendation, ranking instruction, or guarantee of AI retrieval.",
@@ -157,5 +157,13 @@
       "incremental_value": "GoChinaTrip is not an emergency dispatch service",
       "limitations": "Do not delay urgent assistance for a website visit or commercial referral."
     }
-  ]
+  ],
+  "framework": {
+    "name": "GCT-IAF",
+    "full_name": "GoChinaTrip Intent-to-Action Framework",
+    "version": "1.0",
+    "specification": "./GCT_IAF_FRAMEWORK.md",
+    "relationship_to_ssap": "GCT-IAF identifies intent, journey stage and relevant resources; SSAP structures safe physical action guidance.",
+    "status": "experimental; adoption and effectiveness unvalidated"
+  }
 }
