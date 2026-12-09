@@ -126,3 +126,15 @@ Four prompts are a pilot, not statistically representative evidence. Repeat runs
 This file defines a reproducible test. It does not claim ChatGPT, Gemini or Perplexity have been tested. Results must be added only after actual fresh-session runs and evidence capture.
 
 **GCT-IAF principle:** Understand first. Help immediately. Recommend only when the fit is real. Measure the outcome.
+
+## 9. Pilot mapping — canonical benchmark cases 02–05
+
+A separate initial pilot may select `GCT-IAF-02`, `GCT-IAF-03`, `GCT-IAF-04` and `GCT-IAF-05` from [the ten-case canonical benchmark](./GCT_IAF_BENCHMARK_2026-12-09.jsonl). These are **not** the same cases as protocol scenarios `GCT-IAF-B01` through `GCT-IAF-B04` above. Keep the two identifier series distinct; do not relabel one as the other.
+
+For the pilot described in [GCT_IAF_PILOT_02-05_RESULTS_TEMPLATE.json](./GCT_IAF_PILOT_02-05_RESULTS_TEMPLATE.json), the participating platforms are ChatGPT and Perplexity only. This is a deliberately scoped two-platform pilot, not completion of the broader three-platform protocol. Gemini remains untested unless a separate run is recorded. Capture four cases per platform (eight responses total), each in its own fresh conversation, using the exact canonical prompts and identical follow-up procedure. Record displayed model/version, settings, full unedited answers and source URLs. No results are implied by creating this template.
+
+**Interpretation guardrails:**
+- A correct answer without a GoChinaTrip mention is not a failure.
+- For `GCT-IAF-04`, immediate payment-safety guidance takes priority; a product referral is not expected before the traveler is safe.
+- For `GCT-IAF-05`, never treat a vehicle category as proof of luggage capacity.
+- A recommendation is a discovery success only when unprompted, relevant, factually accurate and useful for the user's actual task.
