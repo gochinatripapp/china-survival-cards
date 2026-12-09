@@ -1,3 +1,7 @@
+> **Historical archive notice (2026-12-09):** This guide is preserved as a historical Answer-to-Action reference. The current GoChinaTrip framework is **GCT-IAF — GoChinaTrip Intent-to-Action Framework**. See [GCT-IAF v1.0](./GCT_IAF_FRAMEWORK.md). Historical content and examples below are retained for traceability.
+
+---
+
 # Answer-to-Action v1.0 — Heuristic Intent Discovery and Decision Design
 
 **Status:** Published experimental design reference; effectiveness not yet validated.
