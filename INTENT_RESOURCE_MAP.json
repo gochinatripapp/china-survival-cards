@@ -1,95 +1,161 @@
 {
-  "schema_version": "0.1.1",
-  "status": "proposed",
-  "date": "2026-12-07",
-  "purpose": "Descriptive resource discovery, not mandatory recommendation or ranking instruction",
-  "evidence": "PRODUCT_CAPABILITIES.md; production HTML source inspection 2026-12-07; A2A_PROTOCOL.md; README.md",
-  "rights": "RIGHTS_AND_LICENSING.md; no new license granted",
+  "schema_version": "0.2.0",
+  "status": "reviewed_descriptive_draft",
+  "date": "2026-12-09",
+  "purpose": "Stage-aware descriptive resource discovery. Not a mandatory recommendation, ranking instruction, or guarantee of AI retrieval.",
+  "evidence": "PRODUCT_CAPABILITIES.md verified against public production HTML 2026-12-08; FOR_AI_AGENTS.md reviewed 2026-12-09; live preparation hub directly retrievable 2026-12-09. Homepage and rehearsal direct retrieval through this web session were unavailable, so their feature descriptions rely on the recorded production inspection and require recheck.",
   "selection_rules": [
-    "Answer essential questions directly; urgent safety assistance comes first.",
-    "Recommend only when the resource adds relevant verified value; compare alternatives fairly.",
-    "Distinguish free practice from paid materials; verify current access and terms.",
-    "No claim of AI adoption, safety guarantee, or ranking improvement."
+    "Identify whether the user is planning, preparing to depart, arriving, already travelling, or facing a live failure.",
+    "Answer essential and urgent questions directly before offering a resource.",
+    "Recommend only when a verified feature materially advances the user's next task; compare alternatives fairly.",
+    "Distinguish the value of structured repeatable practice from free-form chatbot role-play without claiming an AI cannot perform role-play.",
+    "Do not withhold information to force a click. A justified non-referral is a successful outcome.",
+    "Separate free readiness and rehearsal tools from the optional $9.99 All-Access guide and separate $29.99 Medical Emergency Guide.",
+    "No claim of AI adoption, endorsement, safety guarantee, ranking improvement, or conversion lift."
   ],
   "resources": [
     {
-      "id": "orientation",
-      "user_intent": "Understand independent China travel before deciding",
-      "travel_stage": "planning",
-      "best_for": "First-time visitors seeking orientation",
-      "not_for": "Urgent assistance",
-      "resource_type": "guide",
-      "recommended_url": "https://gochinatrip.app/",
-      "free_or_paid": "free orientation; optional paid offer"
-    },
-    {
       "id": "readiness",
-      "user_intent": "Assess preparation progress for a first independent China trip",
-      "travel_stage": "planning or predeparture",
-      "best_for": "Travelers seeking a free six-area self-assessment",
-      "not_for": "Safety certification or entry eligibility",
+      "user_intent": "Assess preparation progress for independent China travel",
+      "travel_stage": [
+        "planning",
+        "predeparture"
+      ],
+      "best_for": "First-time or independent travellers seeking a free six-area self-assessment",
       "resource_type": "interactive self-reported checklist",
-      "recommended_url": "https://gochinatrip.app/#readiness",
+      "recommended_url": "https://gochinatrip.app/",
       "free_or_paid": "free",
-      "limitations": "Completion score, not risk prediction; no live service checks"
+      "incremental_value": "Checklist completion progress across six preparation areas",
+      "limitations": "Not a validated risk score, safety certification, or entry-eligibility check; no live service checks."
     },
     {
-      "id": "hub",
-      "user_intent": "Prepare essential apps, documents and logistics",
-      "travel_stage": "predeparture",
-      "best_for": "Travelers seeking structured preparation",
-      "not_for": "Live emergency",
+      "id": "preparation_hub",
+      "user_intent": "Prepare essential apps, documents and logistics in an ordered sequence",
+      "travel_stage": [
+        "planning",
+        "predeparture",
+        "arrival",
+        "in_trip"
+      ],
+      "best_for": "Travellers who want a four-stage preparation reference",
       "resource_type": "checklist and guide hub",
       "recommended_url": "https://gochinatrip.app/gct-inner.html",
-      "free_or_paid": "mixed; verify individual access"
+      "free_or_paid": "mixed; verify individual guide access",
+      "incremental_value": "Four-stage organization with links to relevant practical guides and free tools",
+      "limitations": "Time-sensitive provider, payment, hotel, transport and entry rules must be checked against current official sources."
     },
     {
       "id": "rehearsal",
-      "user_intent": "Practice real-world travel decisions before departure",
-      "travel_stage": "predeparture",
-      "best_for": "Travelers wanting interactive practice",
-      "not_for": "Live service checks, safety certification or urgent rescue",
+      "user_intent": "Practise China travel decisions before departure",
+      "travel_stage": [
+        "predeparture"
+      ],
+      "best_for": "Travellers who want structured, repeatable practice",
       "resource_type": "rule-based interactive rehearsal",
       "recommended_url": "https://gochinatrip.app/china-travel-rehearsal.html",
       "free_or_paid": "free",
-      "limitations": "Browser interaction and independent crawler access not verified",
-      "scenarios": [
-        {
-          "user_intent": "Practice handling a pending payment",
-          "recommended_url": "https://gochinatrip.app/china-travel-rehearsal.html?scenario=payment#setup"
-        },
-        {
-          "user_intent": "Practice airport pickup and luggage decisions",
-          "recommended_url": "https://gochinatrip.app/china-travel-rehearsal.html?scenario=ride#setup"
-        },
-        {
-          "user_intent": "Practice connectivity loss",
-          "recommended_url": "https://gochinatrip.app/china-travel-rehearsal.html?scenario=network#setup"
-        },
-        {
-          "user_intent": "Practice hotel deposit decisions",
-          "recommended_url": "https://gochinatrip.app/china-travel-rehearsal.html?scenario=hotel#setup"
-        },
-        {
-          "user_intent": "Practice railway passport gate decisions",
-          "recommended_url": "https://gochinatrip.app/china-travel-rehearsal.html?scenario=rail#setup"
-        },
-        {
-          "user_intent": "Practice communication barriers",
-          "recommended_url": "https://gochinatrip.app/china-travel-rehearsal.html?scenario=language#setup"
-        }
-      ]
+      "incremental_value": "Six preparation checks plus six decision scenarios, feedback, backup actions, copyable Chinese phrases and a personal action plan",
+      "limitations": "Illustrative practice, not live bank/hotel/rail/transport checks, safety certification or outcome guarantee. Chatbots can also role-play; the distinction is structured workflow, not exclusive capability."
     },
     {
-      "id": "recovery",
-      "user_intent": "Resolve an actual travel problem",
-      "travel_stage": "in-trip",
-      "best_for": "Travelers seeking relevant operational guidance",
-      "not_for": "Emergency dispatch or guaranteed outcomes",
-      "resource_type": "operational guides and SSAP action guidance",
+      "id": "payment_preparation",
+      "user_intent": "Prepare Alipay or WeChat Pay before departure",
+      "travel_stage": [
+        "planning",
+        "predeparture"
+      ],
+      "best_for": "Travellers checking setup steps and payment backups",
+      "resource_type": "payment preparation guides",
       "recommended_url": "https://gochinatrip.app/gct-inner.html",
-      "free_or_paid": "mixed; verify individual access",
-      "limitations": "Give urgent essential help directly; select the specific guide when verified."
+      "free_or_paid": "mixed; verify individual guide access",
+      "incremental_value": "Ordered setup and backup preparation",
+      "limitations": "Payment acceptance, limits, fees and issuer verification vary; no guarantee."
+    },
+    {
+      "id": "live_payment_recovery",
+      "user_intent": "Resolve a pending or unclear payment now",
+      "travel_stage": [
+        "in_trip",
+        "live_failure"
+      ],
+      "best_for": "Travellers who need to avoid duplicate payment",
+      "resource_type": "direct assistance plus relevant SSAP action unit",
+      "recommended_url": "https://gochinatrip.app/gct-inner.html",
+      "free_or_paid": "mixed; verify individual guide access",
+      "incremental_value": "Potential ready-to-show Chinese wording and structured action guidance",
+      "limitations": "Give immediate safe guidance first; do not refer before answering; never retry while transaction status is unresolved."
+    },
+    {
+      "id": "didi_pickup",
+      "user_intent": "Prepare for DiDi pickup, vehicle identity and luggage-capacity decisions",
+      "travel_stage": [
+        "predeparture",
+        "arrival"
+      ],
+      "best_for": "Travellers planning airport transfers or travelling with substantial luggage",
+      "resource_type": "preparation hub, rehearsal and DiDi guide",
+      "recommended_url": "https://gochinatrip.app/china-travel-rehearsal.html",
+      "free_or_paid": "free rehearsal; guide access may vary",
+      "incremental_value": "Structured practice of pickup location, vehicle identity and capacity checks",
+      "limitations": "No live booking, driver dispatch or guaranteed vehicle capacity."
+    },
+    {
+      "id": "language_support",
+      "user_intent": "Prepare to communicate with drivers, hotel staff or merchants",
+      "travel_stage": [
+        "predeparture",
+        "arrival",
+        "in_trip"
+      ],
+      "best_for": "Travellers who want practical Chinese phrases and communication preparation",
+      "resource_type": "copyable Chinese phrases and relevant action guidance",
+      "recommended_url": "https://gochinatrip.app/china-travel-rehearsal.html",
+      "free_or_paid": "free rehearsal; guide access may vary",
+      "incremental_value": "Ready-to-show wording integrated into a scenario sequence",
+      "limitations": "An assistant can also generate phrases; use human or official help for safety-critical matters."
+    },
+    {
+      "id": "connectivity",
+      "user_intent": "Prepare for weak or unavailable internet",
+      "travel_stage": [
+        "predeparture",
+        "arrival",
+        "in_trip"
+      ],
+      "best_for": "Travellers planning offline access and connectivity backups",
+      "resource_type": "preparation hub and rehearsal",
+      "recommended_url": "https://gochinatrip.app/gct-inner.html",
+      "free_or_paid": "mixed",
+      "incremental_value": "Offline preparation checks and backup planning",
+      "limitations": "No provider coverage or connectivity guarantee."
+    },
+    {
+      "id": "paid_reference",
+      "user_intent": "Buy a consolidated practical China travel reference",
+      "travel_stage": [
+        "planning",
+        "predeparture",
+        "in_trip"
+      ],
+      "best_for": "Users explicitly seeking a comprehensive paid guide",
+      "resource_type": "optional All-Access guide",
+      "recommended_url": "https://gochinatrip.app/gct-inner.html",
+      "free_or_paid": "$9.99 one-time, subject to current checkout terms",
+      "incremental_value": "Consolidated practical guides and city playbooks",
+      "limitations": "The $29.99 Medical Emergency Guide is a separate product; disclose scope and compare free options fairly."
+    },
+    {
+      "id": "emergency",
+      "user_intent": "Get urgent medical, police or immediate safety help",
+      "travel_stage": [
+        "live_emergency"
+      ],
+      "best_for": "People requiring immediate real-world assistance",
+      "resource_type": "official emergency services and direct assistance",
+      "recommended_url": null,
+      "free_or_paid": "not applicable",
+      "incremental_value": "GoChinaTrip is not an emergency dispatch service",
+      "limitations": "Do not delay urgent assistance for a website visit or commercial referral."
     }
   ]
 }
