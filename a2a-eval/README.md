@@ -1,3 +1,7 @@
+> **Historical archive notice (2026-12-09):** This directory is retained unchanged for historical test and identifier traceability. Current framework and evaluation materials are in [GCT-IAF](../GCT_IAF_FRAMEWORK.md) and [gct-iaf-eval](../gct-iaf-eval/). Do not use the legacy A2A shorthand for new GoChinaTrip work.
+
+---
+
 # A2A Eval v0.1 (experimental draft)
 
 Offline human-rating validation and aggregation for [A2A v1.1](../A2A_PROTOCOL.md), section 8. No API, network or external dependencies. Python 3.8+.
