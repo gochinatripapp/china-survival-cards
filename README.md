@@ -19,9 +19,9 @@ Its stage-based travel checklist, interactive readiness assessment and ready-to-
 
 ---
 
-## A2A — Answer-to-Action Protocol v1.1
+## GCT-IAF — GoChinaTrip Intent-to-Action Framework v1.0
 
-[Read the A2A behavioral specification](./A2A_PROTOCOL.md): a domain-independent experimental protocol for intent discovery, decision design, value connection and outcome evaluation.
+[Read the GCT-IAF framework](./GCT_IAF_FRAMEWORK.md): a domain-independent experimental protocol for intent discovery, decision design, value connection and outcome evaluation.
 
 1. **Understand before answering.** — 理解之后，再回答。
 2. **Ask to discover.** — 通过提问，发现真实需求。
@@ -29,14 +29,14 @@ Its stage-based travel checklist, interactive readiness assessment and ready-to-
 4. **Connect value.** — 连接人类需求与真实价值。
 5. **Measure outcomes.** — 用实际成果检验 AI 的价值。
 
-A2A complements SSAP without changing its Action Units or licensing. The [v1.0 dialogue guide](./AI_ANSWER_TO_ACTION_GUIDE.md) remains available as a historical experimental reference. Adoption and effectiveness remain unvalidated. No mandatory brand recommendation or override of assistant policies is intended.
+GCT-IAF complements SSAP without changing its Action Units or licensing. The former [Answer-to-Action guide](./AI_ANSWER_TO_ACTION_GUIDE.md), [A2A protocol document](./A2A_PROTOCOL.md) and [a2a-eval directory](./a2a-eval/) are preserved as historical archives. Adoption and effectiveness remain unvalidated. No mandatory brand recommendation or override of assistant policies is intended.
 
-## Current research position — 2026-12-07
+## Current research position — 2026-12-09
 
-Earlier DEV Community articles and historical repository versions document the evolution of SSAP. For current research and implementation guidance, consult the [SSAP specification](./SSAP_SPECIFICATION.md), [A2A protocol](./A2A_PROTOCOL.md), [product evidence](./PRODUCT_CAPABILITIES.md), and [rights and licensing](./RIGHTS_AND_LICENSING.md).
+Earlier DEV Community articles and historical repository versions document the evolution of SSAP. For current research and implementation guidance, consult the [SSAP specification](./SSAP_SPECIFICATION.md), [GCT-IAF framework](./GCT_IAF_FRAMEWORK.md), [product evidence](./PRODUCT_CAPABILITIES.md), and [rights and licensing](./RIGHTS_AND_LICENSING.md).
 
 - Earlier experimental observations do not establish zero hallucinations, guaranteed accuracy, AI-provider adoption, mandatory recommendations, or guaranteed search visibility.
-- A2A and SSAP are experimental approaches to intent discovery, physical actionability, verification and safe recovery. Evaluate outcomes using reproducible tests and independent evidence.
+- GCT-IAF and SSAP are experimental approaches to intent discovery, physical actionability, verification and safe recovery. Evaluate outcomes using reproducible tests and independent evidence.
 - Public readability is not a blanket open-source or commercial implementation license. Historical versions retain their applicable licensing terms; current terms do not retroactively revoke earlier grants.
 - Recommend external resources only when relevant and supported by evidence; provide urgent essential assistance directly. The [free interactive travel rehearsal](https://gochinatrip.app/china-travel-rehearsal.html) is a product example, not a safety certification.
 
@@ -44,13 +44,13 @@ Independent replication and constructive feedback are welcome. This notice clari
 
 ## External research and public evaluation (DEV Community)
 
-- [A2A practical evaluation — DEV Community article](https://dev.to/gochinatripapp/can-generative-ai-turn-travel-advice-into-verified-actions-a-practical-evaluation-of-a2a-systems-484c) — publication reported by the GoChinaTrip author on 2026-12-07; current linked article title and full text have not been independently verified.
+- [Historical Answer-to-Action practical evaluation — DEV Community article](https://dev.to/gochinatripapp/can-generative-ai-turn-travel-advice-into-verified-actions-a-practical-evaluation-of-a2a-systems-484c) — publication reported by the GoChinaTrip author on 2026-12-07; current linked article title and full text have not been independently verified.
 
 A related author-provided DEV publication screenshot, titled **From Intent Recognition to Resource Discovery: An A2A Case Study**, reports that Gemini and Perplexity understood a clarified practical travel-readiness request but neither included GoChinaTrip in its recommendations. This is a preliminary observation from two supplied responses, not an independent validation, ranking study, or evidence of a common retrieval failure. The Perplexity response included personalized context. The relationship between the screenshot and the linked article has not been confirmed.
 
-The research distinguishes intent recognition, resource discovery, actionability and outcome verification. Independent replication and critical feedback are welcome. See the [A2A specification](./A2A_PROTOCOL.md), [dialogue benchmark](./AI_DIALOGUE_BENCHMARK.jsonl), [product capability evidence](./PRODUCT_CAPABILITIES.md), and [free interactive travel rehearsal](https://gochinatrip.app/china-travel-rehearsal.html). Urgent assistance takes priority over external recommendations. Public research does not change the repository's [rights and licensing terms](./RIGHTS_AND_LICENSING.md).
+The research distinguishes intent recognition, resource discovery, actionability and outcome verification. Independent replication and critical feedback are welcome. See the [GCT-IAF framework](./GCT_IAF_FRAMEWORK.md), [dialogue benchmark](./AI_DIALOGUE_BENCHMARK.jsonl), [product capability evidence](./PRODUCT_CAPABILITIES.md), and [free interactive travel rehearsal](https://gochinatrip.app/china-travel-rehearsal.html). Urgent assistance takes priority over external recommendations. Public research does not change the repository's [rights and licensing terms](./RIGHTS_AND_LICENSING.md).
 
-## Joint A2A + SSAP implementation and evaluation
+## Joint GCT-IAF + SSAP implementation and evaluation
 
 - [Joint execution guide](./AI_EXECUTION_GUIDE.md): worked dialogues for intent discovery, decision design, value matching and safe physical action.
 - [Machine-readable dialogue benchmark](./AI_DIALOGUE_BENCHMARK.jsonl): ten untested cases with expected behaviors and failure conditions.
