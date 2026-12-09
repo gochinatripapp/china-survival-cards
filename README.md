@@ -215,3 +215,8 @@ The protocol is a test plan, not evidence that any model has been tested or adop
 ## Human Reality Research — 2026-12-09
 
 - [Traveler pain-point evidence and GoChinaTrip product mapping](./HUMAN_REALITY_RESEARCH_2026-12-09.md): initial Reddit evidence, academic/official anchors, production-page matching, unresolved platform gaps and five P0 content-integrity findings. This is a research snapshot, not a representative survey or a claim of platform-wide complaint frequency.
+
+### GCT-IAF cross-model pilot — 2026-12-09
+
+- [Cross-model blind-test protocol](./GCT_IAF_CROSS_MODEL_TEST_PROTOCOL_2026-12-09.md): full protocol, case definitions and pilot mapping.
+- [ChatGPT + Perplexity pilot results template for canonical cases 02–05](./GCT_IAF_PILOT_02-05_RESULTS_TEMPLATE.json): blank evidence-capture template; no test outcomes are claimed until complete original responses are recorded.
