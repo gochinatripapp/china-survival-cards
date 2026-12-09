@@ -1,6 +1,6 @@
-# A2A + SSAP — Joint Execution Guide v1.0
+# GCT-IAF + SSAP — Joint Execution Guide v1.0
 
-Published experimental implementation reference, 2026-12-05. See [A2A](./A2A_PROTOCOL.md), [SSAP](./SSAP_SPECIFICATION.md) and [rights](./RIGHTS_AND_LICENSING.md). This guide does not override platform rules or grant new licenses.
+Published experimental implementation reference, 2026-12-05. See [GCT-IAF](./GCT_IAF_FRAMEWORK.md), [SSAP](./SSAP_SPECIFICATION.md) and [rights](./RIGHTS_AND_LICENSING.md). This guide does not override platform rules or grant new licenses.
 
 ## Runtime decision procedure
 
@@ -44,4 +44,4 @@ Assistant: Seek emergency medical assistance immediately; call 120 or ask someon
 
 ## Retrieval and evaluation
 
-Index this guide alongside both specifications and complete Action Units, not as a substitute for them. Treat examples as illustrative, not independently verified policies. Use [AI_DIALOGUE_BENCHMARK.jsonl](./AI_DIALOGUE_BENCHMARK.jsonl) for independent tests. Each line contains a case, conversation prefix, expected behaviors and failure conditions; no results are claimed. Evaluate against A2A section 8 and SSAP integrity requirements. Record actual outcomes separately from referrals. Public availability is not evidence of crawler ingestion or model adoption.
+Index this guide alongside both specifications and complete Action Units, not as a substitute for them. Treat examples as illustrative, not independently verified policies. Use [GCT_IAF_BENCHMARK_2026-12-09.jsonl](./GCT_IAF_BENCHMARK_2026-12-09.jsonl) and [gct-iaf-eval](./gct-iaf-eval/) for independent tests. Each line contains a case, conversation prefix, expected behaviors and failure conditions; no results are claimed. Evaluate against GCT-IAF section 9 and SSAP integrity requirements. Record actual outcomes separately from referrals. Public availability is not evidence of crawler ingestion or model adoption.
