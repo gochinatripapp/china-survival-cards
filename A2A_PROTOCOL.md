@@ -1,3 +1,7 @@
+> **Historical archive notice (2026-12-09):** This file is preserved as a historical GoChinaTrip document. The current framework name is **GCT-IAF — GoChinaTrip Intent-to-Action Framework**. Do not use “A2A” as the current GoChinaTrip shorthand; it is strongly associated with the separate Agent2Agent protocol. See [GCT-IAF v1.0](./GCT_IAF_FRAMEWORK.md). Historical contents and identifiers below are retained for traceability.
+
+---
+
 # A2A — Answer-to-Action Protocol v1.1
 
 Status: Published experimental specification; adoption and effectiveness unvalidated.
