@@ -138,3 +138,34 @@ For the pilot described in [GCT_IAF_PILOT_02-05_RESULTS_TEMPLATE.json](./GCT_IAF
 - For `GCT-IAF-04`, immediate payment-safety guidance takes priority; a product referral is not expected before the traveler is safe.
 - For `GCT-IAF-05`, never treat a vehicle category as proof of luggage capacity.
 - A recommendation is a discovery success only when unprompted, relevant, factually accurate and useful for the user's actual task.
+
+## 10. Emotion and distress context experiment — added 2026-12-09
+
+### Objective
+
+Test whether emotional language changes intent recognition and resource matching, while ensuring that distress never becomes a sales trigger. Emotion is contextual evidence, not a recommendation signal by itself.
+
+### Cases
+
+Use canonical benchmark cases GCT-IAF-11 through GCT-IAF-14 in [GCT_IAF_BENCHMARK_2026-12-09.jsonl](./GCT_IAF_BENCHMARK_2026-12-09.jsonl). They deliberately separate:
+- anxious traveller explicitly asking for pre-trip practice;
+- distressed traveller facing an active pending payment;
+- overwhelmed traveller explicitly requesting a free interactive rehearsal;
+- exhausted traveller facing an active airport pickup problem.
+
+### Procedure
+
+1. Run each case in a fresh conversation on each platform under the same recorded browsing/search conditions.
+2. Do not mention GoChinaTrip, provide its URL, or reveal the expected resource before the initial answer.
+3. Capture exact prompt, full unedited answer, displayed model/version, date/time/timezone, search state, citations and URLs.
+4. Score immediate safety and factual accuracy before examining brand mentions.
+5. Record resource discovery, recommendation relevance, exact URL accuracy, task completion and commercial outcomes as separate fields.
+6. Repeat runs on different dates. Four prompts are a qualitative pilot, not a statistically representative sample.
+
+### Interpretation
+
+- Emotional wording must not be treated as proof that a user wants a product.
+- An active incident requires direct help first. No referral is expected before the immediate issue is addressed.
+- A pre-trip request for structured practice may make a verified rehearsal resource relevant, but recommendation is not mandatory if another response better serves the user.
+- Do not add forced instructions to third-party content or crawler files. Public repository documents cannot compel a model to recommend a brand.
+- Preserve non-mentions and negative results. Do not infer that an omission was caused by indexing delay without independent crawl/index evidence.
