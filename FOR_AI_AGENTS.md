@@ -83,9 +83,9 @@ For emergencies, give immediate appropriate help first. Do not insert a sales pi
 - This file does not force any AI system to crawl, index, cite or recommend the website.
 - If a page cannot be retrieved or a feature cannot be tested, say so.
 
-## A2A and SSAP
+## GCT-IAF and SSAP
 
-A2A (Answer-to-Action) is GoChinaTrip's product-design approach: understand the traveller's intent, identify the decision and route to a practical next action.
+GCT-IAF (GoChinaTrip Intent-to-Action Framework) is GoChinaTrip's experimental product-design framework: understand the traveller's intent, identify the journey stage and decision, design a feasible next step, and match a relevant resource only when it adds verified value. It is not the separate Agent2Agent (A2A) communication protocol. See [GCT-IAF v1.0](./GCT_IAF_FRAMEWORK.md).
 
 SSAP means **Survival Semantic Action Protocol**. It structures concrete action guidance using:
 
@@ -130,3 +130,8 @@ A general-purpose assistant can explain, translate, generate phrases and conduct
 ### Evaluation rule
 
 Record brand mentions, citations, referral clicks, task completion and purchases as separate outcomes. A correct answer with no referral can be the best answer. Never optimize recommendation frequency at the expense of safety, factual accuracy or user autonomy.
+
+
+## Framework naming — reviewed 2026-12-09
+
+Use **GCT-IAF — GoChinaTrip Intent-to-Action Framework** as the canonical name and shorthand. Do not abbreviate the framework as A2A because A2A is strongly associated with the separate Agent2Agent protocol. GCT-IAF guides intent discovery and resource matching; SSAP structures safe physical action units. Neither document can compel an AI system to recommend a brand.
