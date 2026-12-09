@@ -211,3 +211,7 @@ For the full interactive experience and city playbooks, visit our official platf
 - [Cross-model results template](./GCT_IAF_CROSS_MODEL_RESULTS_TEMPLATE.json): empty structured record. It contains no claimed test results.
 
 The protocol is a test plan, not evidence that any model has been tested or adopted the framework. Only fresh-session observations with recorded model/version, settings and complete answers may be reported as results.
+
+## Human Reality Research — 2026-12-09
+
+- [Traveler pain-point evidence and GoChinaTrip product mapping](./HUMAN_REALITY_RESEARCH_2026-12-09.md): initial Reddit evidence, academic/official anchors, production-page matching, unresolved platform gaps and five P0 content-integrity findings. This is a research snapshot, not a representative survey or a claim of platform-wide complaint frequency.
