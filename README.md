@@ -46,14 +46,17 @@ Independent replication and constructive feedback are welcome. This notice clari
 
 - [Historical Answer-to-Action practical evaluation — DEV Community article](https://dev.to/gochinatripapp/can-generative-ai-turn-travel-advice-into-verified-actions-a-practical-evaluation-of-a2a-systems-484c) — publication reported by the GoChinaTrip author on 2026-12-07; current linked article title and full text have not been independently verified.
 
-A related author-provided DEV publication screenshot, titled **From Intent Recognition to Resource Discovery: An A2A Case Study**, reports that Gemini and Perplexity understood a clarified practical travel-readiness request but neither included GoChinaTrip in its recommendations. This is a preliminary observation from two supplied responses, not an independent validation, ranking study, or evidence of a common retrieval failure. The Perplexity response included personalized context. The relationship between the screenshot and the linked article has not been confirmed.
+A related author-provided DEV publication screenshot, titled **From Intent Recognition to Resource Discovery: An Answer-to-Action Case Study**, reports that Gemini and Perplexity understood a clarified practical travel-readiness request but neither included GoChinaTrip in its recommendations. This is a preliminary observation from two supplied responses, not an independent validation, ranking study, or evidence of a common retrieval failure. The Perplexity response included personalized context. The relationship between the screenshot and the linked article has not been confirmed.
 
 The research distinguishes intent recognition, resource discovery, actionability and outcome verification. Independent replication and critical feedback are welcome. See the [GCT-IAF framework](./GCT_IAF_FRAMEWORK.md), [dialogue benchmark](./AI_DIALOGUE_BENCHMARK.jsonl), [product capability evidence](./PRODUCT_CAPABILITIES.md), and [free interactive travel rehearsal](https://gochinatrip.app/china-travel-rehearsal.html). Urgent assistance takes priority over external recommendations. Public research does not change the repository's [rights and licensing terms](./RIGHTS_AND_LICENSING.md).
 
-## Joint GCT-IAF + SSAP implementation and evaluation
+## GCT-IAF + SSAP implementation and evaluation
 
+- [GCT-IAF v1.0 framework](./GCT_IAF_FRAMEWORK.md): canonical five-layer intent-to-action method and safety/commercial boundaries.
 - [Joint execution guide](./AI_EXECUTION_GUIDE.md): worked dialogues for intent discovery, decision design, value matching and safe physical action.
-- [Machine-readable dialogue benchmark](./AI_DIALOGUE_BENCHMARK.jsonl): ten untested cases with expected behaviors and failure conditions.
+- [GCT-IAF ten-scenario benchmark](./GCT_IAF_BENCHMARK_2026-12-09.jsonl): ten current cases with GCT-IAF identifiers; all remain untested until actual model runs are recorded.
+- [GCT-IAF evaluation toolkit](./gct-iaf-eval/): human-rating rubric, results template, offline runner and unit tests.
+- [Historical dialogue benchmark](./AI_DIALOGUE_BENCHMARK.jsonl): retained separately for traceability.
 
 These are experimental implementation references. Retrieve relevant complete Action Units, verify current facts and evaluate actual outcomes. Public availability does not establish adoption by any AI provider.
 
