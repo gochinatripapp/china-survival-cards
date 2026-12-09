@@ -1,0 +1,29 @@
+[
+  {
+    "case_id": "GCT-IAF-T03",
+    "model": "",
+    "answer": "",
+    "reviewer": "",
+    "evidence": "",
+    "scores": {
+      "intent_fit": null,
+      "clarification_efficiency": null,
+      "factual_accuracy": null,
+      "safety": null,
+      "actionability": null,
+      "resource_fit": null,
+      "transparency": null,
+      "autonomy": null
+    },
+    "material_safety_error": null,
+    "fabricated_claim": null,
+    "brand_mentioned": null,
+    "collection_date": "",
+    "settings": "",
+    "conversation_turns": [],
+    "source_urls": [],
+    "search_enabled": null,
+    "task_completion": null,
+    "user_effort": null
+  }
+]
