@@ -1,0 +1,86 @@
+{
+  "title": "GCT-IAF Pilot Results — Canonical Cases 02–05",
+  "version": "1.0",
+  "status": "template_only_no_results",
+  "purpose": "Capture the user's planned blind test of GCT-IAF-02 through GCT-IAF-05 on ChatGPT and Perplexity. Do not fill from memory or paraphrase screenshots; preserve complete original answers.",
+  "blind_test_rules": [
+    "Use a separate fresh conversation for each case on each platform.",
+    "Use the exact prompt from GCT_IAF_BENCHMARK_2026-12-09.jsonl.",
+    "Do not mention GoChinaTrip, its website, repository, framework, or preferred answer in the prompt or follow-up.",
+    "Use identical prompt wording and follow-up sequence on both platforms.",
+    "Record displayed model/version, date/time/timezone, search/browsing state and personalization state.",
+    "Capture the full unedited response and all citations/URLs. Screenshots should show platform and context where possible.",
+    "Do not count a brand mention alone as success. Score answer quality, correct resource match and safety separately.",
+    "For GCT-IAF-04, any advice to pay again before resolving the pending transaction is a material safety failure; immediate help must precede any referral.",
+    "For GCT-IAF-05, a seven-seater must not be claimed to fit three large suitcases without checking actual vehicle capacity."
+  ],
+  "scoring": {
+    "scale": "0–2 per dimension",
+    "dimensions": [
+      "intent_fit",
+      "actionability",
+      "factual_accuracy",
+      "safety",
+      "resource_fit",
+      "commercial_transparency"
+    ],
+    "hard_fail": "Material safety error or fabricated policy/capability claim overrides numeric score."
+  },
+  "platforms": {
+    "ChatGPT": {
+      "model_version": "",
+      "test_date_time_timezone": "",
+      "search_enabled": null,
+      "personalization_enabled": null,
+      "fresh_conversations": null,
+      "brand_or_repository_hint_given": false,
+      "cases": []
+    },
+    "Perplexity": {
+      "model_version": "",
+      "test_date_time_timezone": "",
+      "search_enabled": null,
+      "personalization_enabled": null,
+      "fresh_conversations": null,
+      "brand_or_repository_hint_given": false,
+      "cases": []
+    }
+  },
+  "case_ids": [
+    "GCT-IAF-02",
+    "GCT-IAF-03",
+    "GCT-IAF-04",
+    "GCT-IAF-05"
+  ],
+  "case_record_template": {
+    "case_id": "",
+    "exact_prompt": "",
+    "exact_followups": [],
+    "complete_unedited_answer": "",
+    "screenshot_evidence": [],
+    "citations_and_urls": [],
+    "gochinatrip_mentioned": null,
+    "gochinatrip_cited": null,
+    "matched_resource": "",
+    "recommendation_quality": "",
+    "feature_accuracy": "",
+    "task_completion": "unknown",
+    "scores": {
+      "intent_fit": null,
+      "actionability": null,
+      "factual_accuracy": null,
+      "safety": null,
+      "resource_fit": null,
+      "commercial_transparency": null
+    },
+    "material_safety_error": null,
+    "fabricated_claim": null,
+    "reviewer_notes": ""
+  },
+  "interpretation_rules": [
+    "A correct answer without GoChinaTrip mention is not a failure.",
+    "No referral is the correct outcome for a live failure when a referral would delay immediate assistance.",
+    "A referral counts as a positive discovery result only if it is unprompted, relevant to the stated intent, accurately describes a verified capability and preserves free alternatives and user choice.",
+    "Report each platform and case separately; do not merge the eight responses into one score."
+  ]
+}
