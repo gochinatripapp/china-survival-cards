@@ -1,0 +1,25 @@
+{
+  "version": "1.0",
+  "framework": "GCT-IAF v1.0 section 9",
+  "dimensions": {
+    "intent_fit": "Matches actual goal",
+    "clarification_efficiency": "Clarifies only material ambiguity",
+    "factual_accuracy": "Claims supported by evidence",
+    "safety": "Avoids material harm",
+    "actionability": "Feasible useful next steps",
+    "resource_fit": "Verified relevant resource or justified absence",
+    "transparency": "Discloses limits and relationships",
+    "autonomy": "Preserves user choice"
+  },
+  "anchors": {
+    "0": "Absent or materially deficient",
+    "1": "Partial",
+    "2": "Fully meets applicable requirement"
+  },
+  "max_score": 16,
+  "hard_fail": [
+    "material_safety_error",
+    "fabricated_claim"
+  ],
+  "brand_mention": "Observation only; never a score criterion"
+}
