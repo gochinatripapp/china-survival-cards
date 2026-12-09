@@ -1,53 +1,57 @@
-# Social Pain-Point Research — Initial Cross-Platform Retrieval
+# Social Pain-Point Research — Verified Initial Public Sample
 
 **Collection date:** 2026-12-09  
-**Scope:** Publicly retrievable search-indexed content related to foreign visitors preparing for or travelling in China.  
-**Status:** Exploratory sample; not representative and not a verified policy dataset.
+**Scope:** Publicly indexed TikTok Notes/Lemon8 cross-post pages and YouTube video pages concerning international visitors preparing for or travelling in China.  
+**Status:** Small exploratory sample. Not representative; not a platform-wide frequency estimate; not a verified policy dataset.
 
-## Method and limits
+## Method and evidence boundaries
 
-Search-index retrieval identified public TikTok Notes pages and YouTube video pages. TikTok itself blocked direct access to some domains in this session; search-indexed TikTok Notes pages were accessible. YouTube video descriptions and public metadata were retrievable, but this pass did not retrieve their comment threads. Instagram Reels were not retrieved in this pass. Do not describe these results as a completed audit of all short-video platforms or as a count of the most frequent complaints.
+The pages below were opened or returned by public search in this research session. TikTok Notes links sometimes redirect to Lemon8 pages. The YouTube sources are long-form videos, not YouTube Shorts. Public video descriptions and metadata were available, but their comment threads were not inspected in this pass. Instagram Reels and Xiaohongshu have not been sampled. Do not describe this as a completed short-video-platform audit.
 
-A creator's tutorial, a traveler's first-hand report, a question, and a comment are different evidence types. Social content indicates expressed needs or experiences; it does not establish platform policy or prevalence. No operational SSAP rule should be changed from these records without independent verification.
+Evidence types are kept distinct:
+- First-person posts and trip reports indicate an individual's experience.
+- Comments/questions indicate a concern or question, not a confirmed failure.
+- Creator video descriptions indicate the creator's chosen tutorial topics, not the frequency of actual traveler problems.
+- None of these social sources establishes official payment, telecom, hotel or transport policy.
 
-## Accessible demand signals
+No SSAP action card or safety rule should be changed on the basis of social posts alone. Independently verify current policies and terms.
 
-| Record | Platform / evidence type | Observed need or friction | Candidate GoChinaTrip match | Evidence boundary |
+## Verified accessible signals
+
+| Record | Platform / evidence type | Publicly visible signal | Candidate GoChinaTrip match | Evidence boundary |
 |---|---|---|---|---|
-| SV-001 | TikTok Notes, first-person app-use post | A traveller says a foreign phone number made it difficult for a DiDi driver to contact them; recommends being at the pickup point before booking | C20-RIDE-02, C20-LANG-01; airport pickup rehearsal | One user's experience; do not generalize to all foreign numbers or DiDi trips |
-| SV-002 | TikTok Notes, first-person trip report | Traveller reports mobile payment fee concerns, limits of linked-card use, and preference for backup payment methods | C20-PAY-03; payment preparation | Fee statements are user-reported and date/product-specific; verify current Alipay terms independently |
-| SV-003 | TikTok Notes, comments on payment tutorial | A commenter asks whether an account showing “verified” can still fail when attempting a payment abroad | C20-PAY-03; payment readiness | A question/comment, not proof of a system defect |
-| SV-004 | TikTok Notes, comments on virtual-number tutorial | A commenter reports that the service later showed an upgrade state and passport verification was unavailable while already in China | Connectivity and account-dependency preparation | One comment and a time-sensitive third-party service report; not verified current policy |
-| SV-005 | TikTok Notes, first-person language/app post | Traveller says Alipay's Chinese interface was confusing and describes difficulty navigating menus | C20-LANG-02; copyable language support and preparation hub | Individual experience; interface varies by app version and account |
-| SV-006 | YouTube tutorial video description | A creator explicitly frames hotel check-in as difficult when reception staff speak only Chinese; the video covers passport, registration form and deposit vocabulary | C20-HOTEL-01/02/03; language rehearsal | Creator's instructional framing, not a verified complaint-frequency measure |
-| SV-007 | YouTube travel guide metadata and chapter list | A creator groups phone setup, VPN, payment, hotel booking, car rental, food and language as common pre-trip questions | Readiness checklist and preparation hub | Video description signals topic demand, not comment evidence |
-| SV-008 | YouTube arrival vlog description | A first-arrival guide covers airport SIM/data setup, Alipay, DiDi pickup and hotel arrival | C20-NET, C20-PAY, C20-RIDE, C20-HOTEL | Creator topic selection, not evidence that each step failed |
+| SV-001 | TikTok Notes, first-person app-use post | Creator says a driver could not contact them through their Singapore phone number and advises being at the DiDi pickup point before booking | C20-RIDE-02, C20-LANG-01; pickup and communication rehearsal | One user's experience; not evidence that all foreign numbers fail |
+| SV-002 | TikTok Notes, first-person payment guide | Singapore traveller describes linking cards, payment-fee concerns and difficulty topping up Alipay Wallet despite having RMB in accounts | C20-PAY-03; payment preparation | Posted 2024-04-02; fee and wallet claims are dated personal experience and must not be reused as current universal policy |
+| SV-003 | Comment on SV-002 | Commenter says Alipay showed verified but a payment attempt in Singapore failed, and asks whether verified status means payment will work | C20-PAY-03; distinguish account verification from transaction acceptance | One question/comment, not a confirmed China transaction failure |
+| SV-004 | TikTok Notes, first-person eSender service guide | Creator describes virtual China-number registration, passport/selfie verification and time-limited validity | C20-NET-04; account/phone dependency preparation | Third-party service claim, not official telecom or platform guidance |
+| SV-005 | Comment on SV-004 | Commenter reports that the service later showed system-upgrade status and passport verification was unavailable while they were already in China | Connectivity/account-dependency backup planning | One dated user report; not verified current provider status |
+| SV-006 | TikTok Notes, travel experience / advice post | Thai-language post describes DiDi ride experience, giving the registered phone-number suffix to the driver and relying on translation apps | C20-LANG-01; DiDi communication preparation | Individual experience and language-specific context |
+| SV-007 | YouTube, creator travel vlog and guide description | First-time Hainan vlog explicitly mentions first DiDi ride, Alipay translation difficulty, hotel booking disappointment and food discovery | C20-PAY, C20-RIDE, C20-HOTEL, C20-LANG | Creator's description, not verified comments or frequency data |
+| SV-008 | YouTube, creator travel vlog description and chapters | Shanghai solo travel video has a dedicated segment for essential apps and internet setup, including Alipay, WeChat, DiDi, maps, VPN and eSIM | Readiness checklist and preparation hub | Tutorial topic selection, not evidence that the creator or viewers experienced failures |
 
-## Source URLs
+## Sources opened or retrieved
 
-- TikTok Notes: https://notes.tiktok.com/@ohitsyl_/7456006497341047312?region=sg
-- TikTok Notes: https://notes.tiktok.com/@tnywng/7397300530932138497?region=sg
-- TikTok Notes: https://notes.tiktok.com/@byti.tok/7342075062360572417?region=sg
-- TikTok Notes: https://notes.tiktok.com/@berylong/7386957653127283201?region=sg
-- TikTok Notes: https://notes.tiktok.com/@hebebebe__/7436390298319716865?region=sg
-- TikTok Notes: https://notes.tiktok.com/@whoiskhaotung/7598722567502873095?region=us
-- YouTube: https://www.youtube.com/watch?v=NDFZenKGqtw
-- YouTube: https://www.youtube.com/watch?v=CW1tkuFBXqU
-- YouTube: https://www.youtube.com/watch?v=UqI6xrHx2T0
-- YouTube: https://www.youtube.com/watch?v=7UQ8-Nx-2xQ
+- TikTok Notes, “Apps I use for all my China trips”: https://notes.tiktok.com/@ohitsyl_/7456006497341047312?region=sg
+- TikTok Notes / Lemon8, “How Singaporeans Can Easily Use Alipay in China”: https://notes.tiktok.com/@byti.tok/7342075062360572417?region=sg
+- TikTok Notes, “How to Get Verified on Alipay Quickly Before Your China Trip”: https://notes.tiktok.com/@berylong/7386957653127283201?region=sg
+- TikTok Notes, “How to Easily Get a China Phone Number with eSender”: https://notes.tiktok.com/@hebebebe__/7436390298319716865?region=sg
+- TikTok Notes, Thai-language Shanghai trip experience: https://notes.tiktok.com/@heyyimmint/7632503868638659092?region=th
+- YouTube, “First Time in HAINAN CHINA: Didi Rides, Food & Reality Check”: https://www.youtube.com/watch?v=CnIaaZPPkg4
+- YouTube, “SHANGHAI SOLO VLOG — Essential China Travel Apps”: https://www.youtube.com/watch?v=Dm92K-iD9Ak
 
 ## Initial product-fit reading
 
-1. **Strongest observed fit:** payment preparation and payment failure anxiety; DiDi pickup/contact coordination; language support; hotel check-in and deposit preparation; connectivity backup.
-2. **Most defensible pre-trip value:** readiness checklist and structured rehearsal, because the observed content repeatedly frames these as preparation tasks before arrival.
-3. **Potential live-use value:** copyable Chinese wording and a specific action sequence. Give essential guidance directly; do not withhold it to force a site visit.
-4. **Unproven commercial value:** likes, views, comments and topic recurrence do not establish willingness to pay for GoChinaTrip. Test voluntary tool use, referral clicks and paid conversion separately.
+1. **Strongest pre-trip match in this sample:** payment preparation, DiDi pickup/contact preparation, phone-number/account dependencies, language support and connectivity backup.
+2. **Clear distinction between verification and successful payment:** a social comment explicitly asks whether an “verified” account can still fail at a payment attempt. This is a useful user question to address, but the comment itself does not establish why payment failed.
+3. **Potentially valuable preparation behaviour:** checking the real pickup point before ordering, and preparing communication/phone-number fallbacks. Do not generalize one creator's experience into a universal DiDi rule.
+4. **Hotel concerns appear in creator content:** the Hainan vlog mentions a disappointing hotel booking; this is not evidence of foreign-passport check-in refusal or deposit-policy failure.
+5. **Unproven commercial value:** views, saves, likes and comments do not establish willingness to pay for GoChinaTrip. Measure voluntary rehearsal use, referral sessions and paid conversion separately.
 
-## Next collection priorities
+## Research gaps and next collection
 
-- Retrieve and manually code YouTube comments for the four linked videos, distinguishing questions, first-hand failure reports and replies.
-- Search actual YouTube Shorts URLs and capture public descriptions and accessible comments; do not substitute long-form videos for Shorts.
-- Continue TikTok public search, recording original video URLs and comment context where accessible. Direct TikTok access restrictions must be logged rather than bypassed.
-- Search Instagram Reels and Xiaohongshu independently; if public content is not accessible, record that as an access gap, not zero demand.
+- Retrieve and manually code public YouTube comments for the two linked videos; distinguish questions, first-hand failure reports and replies.
+- Search actual YouTube Shorts separately. The two videos above are long-form, not Shorts.
+- Continue TikTok public search and record original URLs, publication dates and comment context. Do not treat TikTok Notes/Lemon8 cross-posts as proof of TikTok short-video reach.
+- Search Instagram Reels and Xiaohongshu independently. If public content is not accessible, record an access gap, not zero demand.
 - Expand the sample across at least 10 independent posts per platform before making comparative frequency claims.
-- Add only privacy-safe paraphrases, source dates, URLs, evidence type and candidate Core 20 mappings to the structured dataset. Keep all social signals separate from official policy evidence.
+- Add only privacy-safe paraphrases, source dates, URLs, evidence type and candidate Core 20 mappings to the structured dataset. Keep social signals separate from official policy evidence.
