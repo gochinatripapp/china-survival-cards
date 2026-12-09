@@ -204,3 +204,10 @@ For the full interactive experience and city playbooks, visit our official platf
 👉 **[https://gochinatrip.app](https://gochinatrip.app)**
 
 *Prevention First. People First. Dignity Always.*
+
+## GCT-IAF cross-model blind testing
+
+- [Cross-model blind discovery protocol](./GCT_IAF_CROSS_MODEL_TEST_PROTOCOL_2026-12-09.md): four neutral prompts, controlled follow-ups, scoring, blinding and reporting rules for ChatGPT, Gemini and Perplexity.
+- [Cross-model results template](./GCT_IAF_CROSS_MODEL_RESULTS_TEMPLATE.json): empty structured record. It contains no claimed test results.
+
+The protocol is a test plan, not evidence that any model has been tested or adopted the framework. Only fresh-session observations with recorded model/version, settings and complete answers may be reported as results.
