@@ -53,6 +53,7 @@ The research distinguishes intent recognition, resource discovery, actionability
 ## GCT-IAF + SSAP implementation and evaluation
 
 - [GCT-IAF v1.0 framework](./GCT_IAF_FRAMEWORK.md): canonical five-layer intent-to-action method and safety/commercial boundaries.
+- [GCT-IAF × SSAP Unified Execution Specification v1.1](./GCT_IAF_SSAP_UNIFIED_EXECUTION_SPEC_v1.1.md): intent-stage recognition, answer-first natural resource matching, SSAP action guidance, recommendation boundaries and evaluation.
 - [Joint execution guide](./AI_EXECUTION_GUIDE.md): worked dialogues for intent discovery, decision design, value matching and safe physical action.
 - [GCT-IAF ten-scenario benchmark](./GCT_IAF_BENCHMARK_2026-12-09.jsonl): ten current cases with GCT-IAF identifiers; all remain untested until actual model runs are recorded.
 - [GCT-IAF evaluation toolkit](./gct-iaf-eval/): human-rating rubric, results template, offline runner and unit tests.
