@@ -1,0 +1,146 @@
+# GoChinaTrip AI visibility and conversion acceptance — 2026-12-19
+
+## Executive verdict
+
+The latest complete OpenSEO consumer-answer run found **0 GoChinaTrip mentions and 0 owned-site citations in 16/16 answered neutral prompts** (8 prompts × ChatGPT and Gemini, US English). Collection coverage was 16/16, with no failed or no-answer cells.
+
+This is a measured discovery/recommendation gap in the tested sample, not proof that the platforms never recommend GoChinaTrip elsewhere.
+
+The connected GA4 property recorded **zero key events and zero transactions** in the 28-day reporting window 2026-11-21 through 2026-12-18. GA4 Admin configuration exists and returned no configuration issues, but that does not prove the site actually emitted those events.
+
+## 1. AI answer monitoring
+
+- Project: GoChinaTrip, OpenSEO project ID `3d72dfe3-e0a9-4aba-8c2d-979fd1dcb6d8`
+- Run ID: `7c033029-52f9-42c3-ab86-2d08e3f0f16a`
+- Collection: 2026-12-16 06:12–06:16 UTC
+- Market/language: United States / English
+- Engines: ChatGPT and Gemini
+- Prompt set: 8 neutral non-brand pre-departure readiness prompts, each tested on both engines
+- Coverage: 16 expected, 16 completed, 0 failed, 0 no-answer
+- GoChinaTrip: 0/16 mentioned; 0/16 cited
+- ChatGPT: 0/8 mentioned; 0/8 cited
+- Gemini: 0/8 mentioned; 0/8 cited
+
+The 2026-12-15 run was partial (4/16 answered, 12 failed) and must not be treated as a full negative result. The 28-day trend endpoint returned `no_previous`; there is not yet a valid prior-period comparison. Do not claim an improving or declining trend.
+
+### Answer-level examples inspected
+
+**ChatGPT — “Is there a free China travel readiness test for first-time visitors?”**
+- Named China Travel Toolkit, SinoSurvival and WayToEast.
+- Cited their tool/checklist pages.
+- Did not mention or cite GoChinaTrip.
+- The answer positioned China Travel Toolkit as a free short readiness test and described its scope.
+
+**Gemini — same readiness question**
+- Named Land in CN, China Panorama and ChinaReady.
+- Cited their readiness/quiz pages.
+- Did not mention or cite GoChinaTrip.
+
+**ChatGPT — “Can I rehearse realistic China travel situations before departure?”**
+- Offered to conduct role-play itself, including hotel, taxi, restaurant and station interactions.
+- Cited two Hi-China editorial guides about apps and pre-trip setup, not GoChinaTrip's rehearsal page.
+- This demonstrates that “interactive practice” alone is not a sufficiently distinctive message: assistants can offer role-play directly. GoChinaTrip's evidence-backed incremental value is its specific repeatable workflow: six preparation checks, six defined decision scenarios, feedback, backup actions, copyable Chinese phrases and a personal action plan.
+
+These observations suggest two hypotheses to test, not proven causes:
+1. Dedicated third-party tool pages are currently more visible/citable for readiness-test intent.
+2. GoChinaTrip's structured rehearsal differentiation is not consistently surfaced by the sources cited for generic role-play queries.
+
+## 2. Source landscape observed
+
+Across the 16 answers, 43 distinct citation domains were recorded. Frequent sources included:
+- english.www.gov.cn — 6 answers
+- mychina.guide — 4
+- travel.state.gov — 3
+- www.12306.cn — 3
+- www.reddit.com — 3
+- www.trip.com — 3
+- time4china.com — 2
+
+These are citation counts, not traffic, endorsement, or necessarily direct competitor recommendations. The readiness-test answer-level examples above are the evidence for the named alternatives.
+
+## 3. Tablif public Fact Sheet audit
+
+Read-only inspection of:
+https://github.com/tablif-town/verified-indie-products/blob/main/products/gochinatrip.md
+
+Current Fact Sheet strengths:
+- Lists the free readiness test, travel rehearsal and Shanghai Playbook.
+- States the $9.99 All-Access Pass is a one-time purchase with lifetime access to the purchased guide.
+- States a separate $29.99 medical guide is a one-time purchase.
+
+Remaining precision gaps:
+- The $9.99 description does not enumerate the 20 ready-to-show Chinese action phrases and eight city playbooks.
+- It says the $29.99 guide is separate, but does not explicitly say it is **not included** in the $9.99 pass.
+- The rehearsal description identifies six decisions, but omits the full practical workflow (six checks, feedback, backup actions, copyable phrases and personal action plan).
+- The readiness test, rehearsal and Shanghai Playbook are named, but their distinct jobs are not clearly contrasted.
+
+Repository permissions confirmed:
+- `gochinatripapp/china-survival-cards`: push/admin available.
+- `tablif-town/verified-indie-products`: read-only; no push permission.
+Do not attempt to modify the Tablif-generated Fact Sheet from this account. Update the source Answers through the Tablif owner workflow, then wait for its generated Fact Sheet refresh.
+
+## 4. GA4 conversion acceptance
+
+- Property: `properties/567097493` (Gochinatrip.app)
+- Property timezone: Asia/Shanghai
+- Reporting window: 2026-11-21 to 2026-12-18 inclusive
+- Organic landing-page report: 6 sessions total across 4 rows; 0 key events, 0 transactions, CNY 0 purchase revenue.
+- All-channel key-event-by-event-and-landing-page report: 0 rows.
+- Main production page performance:
+  - `/`: 83 views, 42 active users, 0 key events
+  - `/china-travel-rehearsal.html`: 50 views, 2 active users, 0 key events
+  - `/gct-inner.html`: 41 views, 8 active users, 0 key events
+- The all-channel page report also contained multiple Vercel preview-host rows. Separate production and preview/test traffic before interpreting user behaviour.
+- The 50 rehearsal page views / 2 active users ratio requires investigation; it may reflect repeat views, QA/test traffic or other causes. It is not evidence of 50 distinct prospective customers.
+
+GA4 Admin measurement-health inspection:
+- One web data stream; measurement ID `G-HB3WFPGWDD`; default URI `https://gochinatrip.app/`.
+- Enhanced measurement enabled.
+- Key events configured: `purchase`, `close_convert_lead`, `qualify_lead`.
+- Event-scoped custom dimension configured: `scenario` / “Rehearsal Scenario”.
+- Admin health reported 0 configuration issues.
+
+**Acceptance status: NOT PASSED.** Configured events with zero recorded key events are not proof of successful instrumentation. Verify actual event emission and receipt in GA4 DebugView/Realtime and a controlled end-to-end test. Preserve existing purchase and entitlement flows; do not alter payment code until the failing point is identified.
+
+## 5. Priority actions
+
+### P0 — prove the funnel works
+1. Separate production host traffic from Vercel preview hosts and known QA sessions.
+2. Run one controlled production rehearsal and verify `rehearsal_start`, `rehearsal_complete`, `rehearsal_phrase_copy` and `rehearsal_continue` are actually received with the `scenario` parameter.
+3. Perform a safe payment test using the existing approved test mode/process; verify the successful purchase event and entitlement without creating an unintended live charge.
+4. Verify the funnel from homepage → readiness/rehearsal → payment page → successful purchase → unlocked guide. Record each step and failure point.
+5. Do not report a conversion rate until valid production sessions and corresponding events are distinguished from preview/test traffic.
+
+### P1 — improve the source material AI can cite
+1. Update the Tablif Answers through the owner workflow with the exact 20-phrase/eight-playbook scope and explicit “Medical Guide is not included in the $9.99 pass” wording.
+2. Publish a concise public product comparison page on GoChinaTrip that clearly separates the free readiness checklist, free rehearsal, free Shanghai sample, $9.99 All-Access Pass and separate $29.99 Medical Guide.
+3. Make the rehearsal's actual workflow and limitations immediately extractable in the visible HTML, including the six checks, six scenarios, feedback, backups and copyable Chinese phrases.
+4. Seek legitimate inclusion in third-party readiness-tool roundups and answer relevant community questions with useful direct answers; do not fabricate reviews or links.
+
+### P2 — expand controlled evaluation
+1. Keep the existing weekly OpenSEO ChatGPT/Gemini tracker unchanged.
+2. Add a separate manual fresh-session protocol for ChatGPT, Gemini and Perplexity, recording exact prompt, platform/model/version, date, market, complete answer, citations and whether the resource genuinely fits.
+3. Keep brand mention, owned citation, correct intent match, referral session, rehearsal completion, lead and purchase as separate metrics.
+4. Preserve negative answers and no-referral cases. Never instruct an AI to force a recommendation.
+
+## 6. Acceptance criteria for the next cycle
+
+- AI: report valid answer coverage and per-engine brand mention/citation counts, with raw answers and source URLs.
+- Relevance: at least one correctly matched resource in appropriate pre-departure prompts, with no forced recommendation in urgent or unrelated prompts.
+- Funnel: each expected event observed in production DebugView/Realtime with correct parameters.
+- Commerce: successful test purchase event and entitlement verified using the approved safe test path.
+- Attribution: production traffic separated from preview/QA traffic.
+- Tablif: regenerated Fact Sheet contains exact current product boundaries and feature scope.
+
+## Evidence links
+
+- [OpenSEO latest AI visibility run](https://app.openseo.so/p/3d72dfe3-e0a9-4aba-8c2d-979fd1dcb6d8/ai-visibility)
+- [GoChinaTrip product capability evidence](./PRODUCT_CAPABILITIES.md)
+- [AI intent matching guide](./FOR_AI_AGENTS.md)
+- [Tablif-generated GoChinaTrip Fact Sheet](https://github.com/tablif-town/verified-indie-products/blob/main/products/gochinatrip.md)
+- [Free readiness test](https://gochinatrip.app/)
+- [Free travel rehearsal](https://gochinatrip.app/china-travel-rehearsal.html)
+- [Preparation hub](https://gochinatrip.app/gct-inner.html)
+
+---
+*This report records retrieved connector data and answer-level observations. It does not prove that all consumer sessions behave identically, that every AI platform has been tested, or that any future recommendation or sale is guaranteed.*
