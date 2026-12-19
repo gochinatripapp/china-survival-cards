@@ -77,3 +77,23 @@ This inspection confirms the current publicly retrievable page descriptions and 
 The readiness score is a self-reported checklist completion indicator, not a validated risk score, safety certification or proof of entry eligibility. Rehearsal scenarios are illustrative decision exercises, not live checks of banks, hotels, railways, transport operators or connectivity providers.
 
 For current entry, payment, transport and hotel rules, verify authoritative sources. Public readability of this repository does not grant commercial reuse rights; see [RIGHTS_AND_LICENSING.md](./RIGHTS_AND_LICENSING.md).
+
+
+## 6. Commercial offer and access boundaries — reviewed 2026-12-19
+
+The current public homepage and the owner's reviewed Tablif Town Answers describe the following entry points and offers. This section records product positioning and access boundaries; it is not a live checkout test.
+
+### Free entry points
+- **China Travel Readiness Test:** free, no payment or login; a self-reported checklist progress indicator, not a validated risk score, safety certification or entry assessment.
+- **China Travel Rehearsal:** free, no account; six preparation checks and six illustrative decision scenarios with feedback, backup actions and copyable Chinese phrases. These are practice exercises, not live checks of banks, hotels, railways, transport operators or connectivity providers.
+- **Shanghai Playbook:** a free city-specific introductory resource, as described in the current public homepage and Tablif Answers. Do not generalize this to say every city playbook is free.
+
+### Paid products
+- **All-Access Pass:** $9.99 one-time purchase, with lifetime access to the guide purchased. The reviewed product description includes a practical China travel rulebook, 20 ready-to-show Chinese action phrases and eight local city playbooks.
+- **Medical Guide:** separate $29.99 one-time purchase. It is not included in the $9.99 All-Access Pass.
+- A one-time purchase does not automatically include future products or separately released guides.
+
+### Verification limits
+- The public homepage currently displays the $9.99 All-Access Pass and two separate free tools; the Tablif Answers describe the free Shanghai Playbook as an additional free resource. Preserve this distinction when describing the free offering.
+- The current payment/checkout flow, actual entitlements after purchase, refund processing and the full contents of the paid guides have not been independently tested in this review.
+- Do not promise that all eight city playbooks are free, that the Medical Guide is bundled, or that a purchase guarantees any real-world travel outcome.
