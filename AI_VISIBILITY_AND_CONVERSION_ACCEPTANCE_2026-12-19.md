@@ -116,6 +116,37 @@ This proves that GA4 attributed sessions to ChatGPT-labelled source/medium value
 
 A further attribution diagnostic found 14 of 158 sessions (8.86%) with `(not set)` source/medium, above the 5% warning threshold. Preserve this attribution uncertainty in future reporting.
 
+
+
+## 4B. Daily growth follow-up — GSC and GA4, 19 December 2026
+
+All reads below were performed through connected OpenSEO first-party GSC/GA4 read-only reports; no website changes or paid credits.
+
+### Google Search Console (final data, Pacific Time)
+
+For 2026-12-12 through 2026-12-17, daily impressions were 48, 57, 49, 47, 40, 42; clicks were 1, 0, 0, 0, 1, 1; average positions were 17.1, 14.7, 9.7, 11.5, 8.5, 11.2. Total: 283 impressions and 3 clicks.
+
+Page-level report for the same range: homepage 3 impressions/0 clicks; `gct-inner.html` 0/0; `china-travel-rehearsal.html` 1/0. The three clicks instead went to `setup-amap.html` (1 click/24 impressions), non-www `setup-didi.html` (1/73), and www `setup-didi.html` (1/31). Therefore search visibility/clicks currently accrue mainly to tactical setup pages, not the three core conversion-funnel pages. Query-page report returned only 20 rows and none of the click rows; do not infer the exact queries behind the clicks from this truncated report.
+
+### GA4 daily source and landing-page recheck (property timezone Asia/Shanghai)
+
+- 2026-12-17: 8 sessions — ChatGPT AI Assistant 5 sessions/4 active users/2 engaged sessions; `(not set)` 2 sessions/1 active user; direct 1 session/1 active user.
+- 2026-12-18: 1 direct session/1 active user/0 engaged sessions. No ChatGPT session was returned.
+- 2026-12-17 to 18 page performance: rehearsal page 11 views/1 active user/1,060 seconds engagement on Dec 17; hub 4 views/1 active user/5 seconds; homepage 2 views/2 active users/3 seconds. Dec 18 homepage: 1 view/1 active user/0 seconds. These unusually concentrated rehearsal views/engagement should be checked for testing/repeated use; they do not prove a normal visitor completed the rehearsal.
+- Three Vercel preview hostnames each recorded one homepage view/session on Dec 17: `gochinatrip-98slj770c-go-china-trip.vercel.app`, `gochinatrip-d1pro4a31-go-china-trip.vercel.app`, `gochinatrip-vprskxwjg-go-china-trip.vercel.app`. This confirms preview-host traffic is entering the same GA4 property/report. It does not identify who generated it. Future reporting should separate/exclude preview hostnames without suppressing production events.
+- Ecommerce landing-page report for Dec 17-18 returned 7 landing-page rows, 0 transactions, CNY 0 revenue; it included three preview-host sessions. The GA4 key-event report returned 0 rows for the period.
+- GA4 Admin measurement health remains configured: stream `G-HB3WFPGWDD`, enhanced measurement enabled, three key events (`purchase`, `close_convert_lead`, `qualify_lead`), event-scoped `scenario` dimension, zero configuration issues. This verifies Admin configuration, not collection of ordinary rehearsal events.
+- Organic overview for Nov 21-Dec 18: 6 organic sessions, 4 active users, 2 engaged sessions, 0 key events, 0 transactions and CNY 0 revenue; no previous-period baseline was returned.
+
+### Immediate measurement action
+
+1. Identify and exclude or clearly segment Vercel Preview hostnames in GA4 reporting; preserve `gochinatrip.app` production traffic. Verify the implementation method before changing the live tag.
+2. Independently test the six ordinary rehearsal/readiness event names in GA4 DebugView or an event-level report; Admin custom-dimension existence alone is not evidence of collection.
+3. Recheck Dec 18 and subsequent complete days after GA4 processing; do not change SEO or production pages based on one session/day.
+4. Keep GSC funnel-page visibility as a separate acquisition issue: current six-day GSC clicks are on AMap/DiDi setup pages, while homepage/hub/rehearsal received zero clicks.
+
+No production files, tracking configuration, payment configuration, or schedules were modified. No real purchase was made.
+
 ## 5. Priority actions
 
 ### P0 — prove the funnel works
