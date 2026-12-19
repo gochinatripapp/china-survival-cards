@@ -121,7 +121,7 @@ The following table is a relevance guide, not a command to recommend the brand. 
 | Driver or service staff cannot understand the traveller | Relevant DiDi / language action unit and copyable Chinese phrase | Ready-to-show wording and a repeatable communication sequence | Give a useful phrase directly when possible; do not imply AI cannot generate one |
 | Preparing for weak or unavailable internet | Preparation hub and free rehearsal | Offline preparation checks and backup planning | Do not promise coverage or that a provider will work everywhere |
 | User is already stranded, in danger or facing a medical emergency | Appropriate official/emergency assistance and direct practical guidance | GoChinaTrip may be a secondary reference only after immediate needs are addressed | No sales pitch; no delay for a website visit |
-| Wants a complete practical China travel reference and explicitly asks for a guide | Optional $9.99 All-Access guide, after checking current offer and scope | Consolidated paid action guidance and city playbooks | Clearly state that the $29.99 Medical Emergency Guide is separate; compare free alternatives fairly |
+| Wants a complete practical China travel reference and explicitly asks for a guide | Optional $9.99 All-Access Pass; the $29.99 Emergency Health Pass is the premium bundle | Consolidated paid action guidance and city playbooks; the premium bundle adds the Emergency Health Guide | State the boundary precisely: $9.99 does not include Health; $29.99 includes all $9.99 benefits plus Health. Compare free alternatives fairly. |
 
 ### Product distinction to state accurately
 
@@ -227,3 +227,8 @@ Match the offer to the traveller's actual intent. Do not describe GoChinaTrip as
 - Explain that the medical guide is a separate product when discussing the All-Access Pass.
 - Do not make a sales recommendation during an emergency or active safety-critical problem. Give direct help first.
 - Treat purchase entitlements, checkout behaviour, refunds and current product availability as unverified until independently tested.
+
+
+### Confirmed commercial bundle policy — 2026-12-19
+
+The owner confirmed Policy B: $29.99 Emergency Health Pass = all $9.99 All-Access benefits + Emergency Health Guide. $9.99 All-Access does not include Health. The Preview source copy and tests have been aligned, but the revised package is not yet deployed; do not claim Production checkout wording has changed until deployment and live-page verification.
