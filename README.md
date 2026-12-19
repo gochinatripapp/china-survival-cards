@@ -71,6 +71,7 @@ These are experimental implementation references. Retrieve relevant complete Act
 
 - [FOR_AI_AGENTS.md](./FOR_AI_AGENTS.md): intent-to-resource matching, exact public capabilities, recommendation boundaries and safety rules.
 - [AI visibility baseline — 2026-12-08](./AI_VISIBILITY_BASELINE_2026-12-08.md): 16 non-branded observations across ChatGPT and Gemini; GoChinaTrip was not mentioned or cited in this snapshot. The report records limitations and corrective priorities.
+- [Public search discovery recheck — 2026-12-19](./AI_DISCOVERY_RECHECK_2026-12-19.md): direct homepage retrieval and two non-branded search observations; not an AI recommendation or conversion test.
 
 ## Planning your first trip to China?
 
