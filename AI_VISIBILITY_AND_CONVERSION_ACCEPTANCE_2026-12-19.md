@@ -169,6 +169,38 @@ Read-only inspection of the current Vercel project `gochinatrip` (project ID `pr
 
 No Vercel environment values were decrypted, no secrets were accessed, no configuration or deployment was changed, and no payment was initiated.
 
+
+
+## 4D. Clean Preview package re-review — 19 December 2026
+
+Reviewed the uploaded `GoChinaTrip_Test_PREVIEW_REVIEWED_2026-12-19.zip` locally (205 archive entries; 53 HTML pages). Independent rerun:
+- 7 Node regression tests: 7/7 PASS.
+- 2 local integration scripts: 2/2 PASS.
+- Standalone JavaScript syntax: 48/48 PASS.
+- Inline JavaScript syntax: 36/36 PASS.
+- `sitemap.xml` and `sitemap.production.xml`: valid XML, 46 unique URLs each.
+- No `.env*` file or nested ZIP remains in the cleaned archive.
+- Preview deploy script targets the existing `gochinatrip` project and invokes `vercel deploy` without `--prod`; Production deploy script is separate and explicitly prompts for `DEPLOY PRODUCTION`.
+
+### Critical entitlement contradiction — deployment blocked pending owner decision
+
+The same package contains incompatible definitions for the $29.99 Emergency Health Pass:
+- Public-facing `payment.html` labels it a standalone medical guide and includes a bullet saying it does **not** include the All-Access Pass; `gct-inner.html` also says the Medical Guide is a separate standalone product and not included in the $9.99 pass.
+- `api/_creem.js` instead treats the $29.99 product as a premium tier: `scopeForOrders` returns `all: true, health: true` for a Health Pass purchase.
+- `tracking.js` comments that Health Pass includes all-site travel access.
+- `CREEM_ENV_SETUP.txt`, `PAYMENT_REPAIR_NOTES.txt`, `PAYMENT_RELEASE_CHECKLIST.txt`, and `DEPLOY_PRODUCTION_README.txt` describe $29.99 as all-access + health.
+- `tests/tracking-scope.test.js` mocks `{all:false, health:true}` and asserts that a Health Pass alone must **not** unlock All-Access pages. That test does not match the real `scopeForOrders` result, which produces `{all:true, health:true}` for a health purchase.
+
+This is a material commercial entitlement conflict, not a cosmetic wording issue. Do not deploy the package until the owner confirms whether $29.99 is (A) a standalone Health Guide only, or (B) a bundle that also includes $9.99 All-Access. Then align payment copy, entitlement calculation, page gating, tests, setup notes, and Tablif Fact Sheet to one rule.
+
+### Purchase analytics gap
+
+A source-wide search found no implementation emitting GA4 `purchase` anywhere in the HTML/JS source or webhook. The event is configured as a GA4 Key Event, but the current source does not send it. The webhook only verifies the Creem signature and acknowledges supported event types; it does not emit a GA4 Measurement Protocol purchase. Also, `payment.html` and `unlock.html` do not load `consent.js`, so no consent-gated checkout/unlock funnel events can currently be emitted from those pages. Do not count a successful manual unlock as a purchase: users can use that flow to regain access to an earlier purchase. Design purchase attribution around a verified, deduplicated Creem transaction, not an unverified unlock click.
+
+### Vercel deployment state
+
+Latest Vercel Preview deployment observed: `dpl_CxYpcybfmPF1YAEiejXHkRvDnJNQ`, READY, created 2026-12-17 08:45:59 UTC. Latest Production deployment observed: `dpl_EF5zxyedKGNBQbN4TCMainf9spjK`, READY, created 2026-12-15 14:51:19 UTC. The uploaded cleaned ZIP has not been deployed. No Vercel deployment or Production change was performed during this re-review.
+
 ## 5. Priority actions
 
 ### P0 — prove the funnel works
