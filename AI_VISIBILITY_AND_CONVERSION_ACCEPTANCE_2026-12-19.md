@@ -102,6 +102,20 @@ GA4 Admin measurement-health inspection:
 
 **Acceptance status: NOT PASSED.** Configured events with zero recorded key events are not proof of successful instrumentation. Verify actual event emission and receipt in GA4 DebugView/Realtime and a controlled end-to-end test. Preserve existing purchase and entitlement flows; do not alter payment code until the failing point is identified.
 
+
+
+## 4A. AI-attributed traffic (additional GA4 source/medium check)
+
+The same 28-day all-channel source/medium report (2026-11-21 through 2026-12-18, property timezone Asia/Shanghai) recorded:
+- `chatgpt.com / ai-assistant`: 49 sessions, 17 active users, 24 engaged sessions, 48.98% engagement rate, 0 key events, 0 transactions, CNY 0 purchase revenue.
+- `chatgpt.com / organic_social`: 5 sessions, 1 active user, 4 engaged sessions, 80% engagement rate, 0 key events, 0 transactions, CNY 0 revenue.
+- `chatgpt.com / referral`: 3 sessions, 2 active users, 1 engaged session, 33.33% engagement rate, 0 key events, 0 transactions, CNY 0 revenue.
+- Combined ChatGPT-labelled source/medium rows: 57 sessions, 20 active users (not deduplicated across rows), 29 engaged sessions, and no recorded key events, transactions or revenue.
+
+This proves that GA4 attributed sessions to ChatGPT-labelled source/medium values during this period. It does **not** prove 57 unique visitors, that each session came from an affirmative ChatGPT recommendation, or that AI visibility tracker results and referral sessions represent the same sample. This reinforces the need to validate the on-site funnel rather than assume discovery is the only bottleneck.
+
+A further attribution diagnostic found 14 of 158 sessions (8.86%) with `(not set)` source/medium, above the 5% warning threshold. Preserve this attribution uncertainty in future reporting.
+
 ## 5. Priority actions
 
 ### P0 — prove the funnel works
