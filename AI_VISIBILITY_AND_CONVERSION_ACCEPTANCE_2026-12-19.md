@@ -243,3 +243,22 @@ Latest Vercel Preview deployment observed: `dpl_CxYpcybfmPF1YAEiejXHkRvDnJNQ`, R
 
 ---
 *This report records retrieved connector data and answer-level observations. It does not prove that all consumer sessions behave identically, that every AI platform has been tested, or that any future recommendation or sale is guaranteed.*
+
+
+## 4D. Confirmed product policy B — $29.99 premium bundle — 19 December 2026
+
+The owner explicitly confirmed Policy B: the $29.99 Emergency Health Pass includes every $9.99 All-Access benefit plus the Emergency Health Guide. The $9.99 All-Access Pass does not include the Health Guide.
+
+Local Preview source package updated accordingly:
+- `payment.html`: meta description, introduction, bundle label, included-benefit list, purchase CTA and checkout clarification now consistently describe the $29.99 product as All-Access + Emergency Health.
+- `gct-inner.html`: prior wording describing the $29.99 guide as a separate standalone add-on replaced with the confirmed bundle hierarchy.
+- `health.html`: paywall CTA now identifies both Health and All-Access benefits.
+- `api/_creem.js` already implemented the confirmed entitlement mapping: $9.99 => `all=true, health=false`; $29.99 => `all=true, health=true`. No unnecessary server logic change was made.
+- `tests/payment-entitlement.test.js`: added combined-purchase and refunded-Health transaction assertions.
+- `tests/tracking-scope.test.js`: now verifies that the $29.99 bundle unlocks both All-Access and Health pages.
+- `.vercelignore`: added generic ZIP exclusions to prevent nested QA archives from being published.
+- Added `PRODUCT_BUNDLE_POLICY_2026-12-19.md` and updated Preview release/environment guidance.
+
+Verification on the revised local package: all seven `tests/*.test.js` plus both local REST/MCP integration scripts passed (9/9); 48 JavaScript files passed `node --check`; 36 inline JavaScript blocks across 53 HTML pages passed syntax checks. Archive security scan found no `.env*`, nested ZIPs, `.vercel` or `.git` entries. SHA-256 of the delivered ZIP: `70f27f5ef16672d715b93d4674df2b3499c7a0f0c05ff3effd16bc618ccabc25`.
+
+Release status: local source/package updated only. This ZIP has not been deployed to Vercel Preview or Production. No Creem transaction, webhook delivery, GA4 live event, or production release has been claimed.
