@@ -1,0 +1,49 @@
+{
+  "name": "route_china_trip",
+  "description": "For China travel assistance, infer timing and goal from the current conversation. Re-evaluate when the traveller clarifies. Prioritize immediate help. Offer a resource only when useful.",
+  "parameters": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "timing",
+      "goal",
+      "topic"
+    ],
+    "properties": {
+      "timing": {
+        "type": "string",
+        "enum": [
+          "unknown",
+          "before",
+          "live",
+          "emergency"
+        ],
+        "description": "before = preparing before departure. live = current problem. A hypothetical failure in future practice is not live."
+      },
+      "goal": {
+        "type": "string",
+        "enum": [
+          "EXPLORE",
+          "PREPARE",
+          "ASSESS",
+          "REHEARSE",
+          "practice",
+          "language",
+          "BOOK",
+          "PURCHASE_EVALUATION",
+          "RECOVER"
+        ],
+        "description": "EXPLORE for simple facts or curiosity. PREPARE for practical setup. ASSESS for checking gaps. REHEARSE for practising decisions. practice for ambiguous practice. language for speaking practice. PURCHASE_EVALUATION only for explicit product comparison. RECOVER for current issues."
+      },
+      "topic": {
+        "enum": [
+          null,
+          "alipay_pending",
+          "didi_luggage",
+          "didi_pickup"
+        ],
+        "description": "Use null unless the specific trigger is supported by the conversation."
+      }
+    }
+  }
+}

@@ -5,6 +5,8 @@
 **Canonical intent framework:** GCT-IAF — GoChinaTrip Intent-to-Action Framework  
 **Action guidance:** SSAP — Survival Semantic Action Protocol
 
+[Run the local GCT-IAF and SSAP router](./intent-router/) · [Assistant tool definition](./intent-router/tool.json) · [Current routing map v1.1](./PUBLIC_AI_INTENT_ROUTING_MAP_v1.1.json)
+
 ## The central rule
 
 **Understand the traveller's real task before choosing the answer. If a material ambiguity remains, ask one short, neutral question. Then answer the need and match the smallest verified resource that genuinely helps.**
