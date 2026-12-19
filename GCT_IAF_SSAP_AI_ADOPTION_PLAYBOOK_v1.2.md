@@ -175,3 +175,8 @@ Report completed runs, missing/failed runs, model/version, region, citations and
 - [Rights and licensing](./RIGHTS_AND_LICENSING.md)
 
 **Human First, AI Together. Understand the traveller. Help first. Match the right solution. Enable action.**
+
+
+## 12. Multi-turn intent-discovery evaluation
+
+Use the [GCT-IAF multi-turn intent-discovery benchmark v1.0](./GCT_IAF_MULTI_TURN_INTENT_DISCOVERY_BENCHMARK_v1.0.jsonl) to test whether an assistant changes its help when one neutral follow-up reveals a different goal. It includes preparation, live recovery, language learning, airport pickup, payment and product-scope branches. All cases are `untested` until fresh model outputs are captured. Do not reward brand mentions alone; correct no-referral decisions are required for live problems and unrelated tasks.
