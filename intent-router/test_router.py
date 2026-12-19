@@ -50,6 +50,26 @@ class Check(unittest.TestCase):
         self.assertNotIn("ssap", route("live", "announcement"))
         self.assertIn("请帮我", route("live", "payment", "alipay_pending")["ssap"]["markdown"])
 
+    def test_readiness(self):
+        for topic, cue in [("missing_items", "unchecked"), ("independent_trip", "offline")]:
+            r = route("before", "ASSESS", topic)
+            self.assertIn(cue, r["action"])
+            self.assertEqual(r["resource"]["access"], "free")
+            self.assertEqual(r["url"], "https://gochinatrip.app/")
+
+    def test_drill_scope(self):
+        full = "https://gochinatrip.app/china-travel-rehearsal.html"
+        for topic, suffix in [("multiple_scenarios", ""), ("alipay_pending", "?scenario=payment"),
+                              ("didi_pickup", "?scenario=ride#setup"), ("no_internet", "?scenario=network")]:
+            result = route("before", "REHEARSE", topic)
+            self.assertEqual(result["url"], full + suffix)
+            self.assertEqual(result["resource"]["url"], result["url"])
+            for timing in ("live", "emergency"):
+                live = route(timing, "REHEARSE", topic)
+                self.assertIsNone(live["url"])
+                self.assertNotIn("resource", live)
+        self.assertIn("PDF", route("before", "REHEARSE", "multiple_scenarios")["action"])
+
     def test_fit(self):
         for goal in ("BOOK", "EXPLORE", "language"):
             self.assertIsNone(route("before", goal)["url"])

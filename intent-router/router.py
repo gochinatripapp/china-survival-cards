@@ -54,7 +54,16 @@ def route(timing, goal, topic=None):
         raise ValueError("Invalid goal")
     row = STAGES[stage]
     result = {"stage": stage, "action": row["action"], "url": row["resource"]}
-    if stage in ("PREPARE", "REHEARSE") and topic in ("didi_luggage", "didi_pickup"):
+    if stage in ("ASSESS", "REHEARSE"):
+        key = "readiness" if stage == "ASSESS" else "rehearsal"
+        if stage == "REHEARSE":
+            key = {"alipay_pending": "payment", "no_internet": "network",
+                   "didi_luggage": "airport_pickup", "didi_pickup": "airport_pickup"}.get(topic, key)
+        result.update(url=RESOURCES[key]["url"], resource=RESOURCES[key])
+        if ((stage == "ASSESS" and topic in ("missing_items", "independent_trip"))
+                or (stage == "REHEARSE" and topic == "multiple_scenarios")):
+            result["action"] = MAP["task_examples"][topic]
+    if stage == "PREPARE" and topic in ("didi_luggage", "didi_pickup"):
         result["url"] = RESOURCES["airport_pickup"]["url"]
     if stage in ("RECOVER", "PREPARE", "REHEARSE") and topic in CARDS:
         result["ssap"] = unit(topic)

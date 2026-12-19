@@ -40,9 +40,13 @@
           null,
           "alipay_pending",
           "didi_luggage",
-          "didi_pickup"
+          "didi_pickup",
+          "missing_items",
+          "independent_trip",
+          "multiple_scenarios",
+          "no_internet"
         ],
-        "description": "Use null unless the specific trigger is supported by the conversation."
+        "description": "For ASSESS use missing_items for forgotten items or independent_trip for readiness after booking. For REHEARSE use multiple_scenarios whenever several problems are named, even if one is DiDi. Use a single topic only for a single drill. Otherwise null."
       }
     }
   }

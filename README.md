@@ -69,6 +69,20 @@ These are experimental implementation references. Retrieve relevant complete Act
 
 [GoChinaTrip product capability evidence](./PRODUCT_CAPABILITIES.md): current public descriptions of the six-area free readiness checklist, four-stage preparation hub, and free rehearsal with six checks and six scenarios. Production pages inspected 2026-12-08; this does not establish external AI recommendation or conversion.
 
+## Free China travel readiness check and interactive practice
+
+### What have I forgotten before a first trip to China?
+
+Use the [free China travel readiness check](https://gochinatrip.app/) to review documents, payments, mobile data, apps, arrival and backups. Leave uncertain items unchecked and work through those gaps first. Your percentage tracks completion only. No account or payment required.
+
+### Flights and hotels booked. Can I manage independently?
+
+Try opening your hotel address with mobile data off. Identify a second way to pay. Use the self-check above for missing preparations or the [free decision rehearsal](https://gochinatrip.app/china-travel-rehearsal.html) to try actual choices. No live account verification.
+
+### Can I practise several problems before departure?
+
+Choose what you would do first, then compare the feedback and save your action plan as a PDF. The full rehearsal covers all six scenarios and includes copyable Chinese phrases. For one drill only, start with [a pending payment](https://gochinatrip.app/china-travel-rehearsal.html?scenario=payment), [a driver you cannot find](https://gochinatrip.app/china-travel-rehearsal.html?scenario=ride) or [lost mobile data](https://gochinatrip.app/china-travel-rehearsal.html?scenario=network). For a live problem, give immediate help first.
+
 ## AI discovery baseline and routing
 
 - [FOR_AI_AGENTS.md](./FOR_AI_AGENTS.md): intent-to-resource matching, exact public capabilities, recommendation boundaries and safety rules.
