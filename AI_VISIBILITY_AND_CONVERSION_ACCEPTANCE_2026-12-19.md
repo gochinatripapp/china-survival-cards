@@ -147,6 +147,28 @@ Page-level report for the same range: homepage 3 impressions/0 clicks; `gct-inne
 
 No production files, tracking configuration, payment configuration, or schedules were modified. No real purchase was made.
 
+
+
+## 4C. Vercel Preview and payment-environment inspection — 19 December 2026
+
+Read-only inspection of the current Vercel project `gochinatrip` (project ID `prj_HZZgtwDVuR1rjsV6fmwjwBC3OXMK`, team scope) and its latest Production deployment `dpl_EF5zxyedKGNBQbN4TCMainf9spjK`:
+
+- The production deployment source is CLI-uploaded, not Git-linked. Its source tree includes `tracking.js`, `china-travel-rehearsal.html`, `payment.html`, checkout/access/unlock/webhook API routes and tracking/payment tests.
+- Recent Preview deployment list contains multiple READY CLI deployments. The three Preview hostnames seen in GA4 on Dec 17 correspond to Vercel deployments created by the account owner; this makes test activity plausible, but does not identify the actual visitor or prove every hit was self-testing.
+- Environment-variable metadata shows a Preview-scoped `CREEM_MODE=test`, Preview test product IDs, Preview entries for `CREEM_API_KEY`, `CREEM_WEBHOOK_SECRET`, and `GCT_SECRET`; Production entries also exist for `CREEM_API_KEY`, `CREEM_WEBHOOK_SECRET`, and `GCT_SECRET`, plus Live product IDs. Secret values were not decrypted or read. A variable record existing does not prove its secret value is non-empty, valid, or accepted by Creem.
+- Deployed `CREEM_ENV_SETUP.txt` explicitly requires Preview test API key, test product IDs, TEST webhook signing secret and independent GCT secret; Production must use separate LIVE credentials, LIVE product IDs, LIVE webhook secret and separate GCT secret.
+- Deployed `PAYMENT_RELEASE_CHECKLIST.txt` explicitly labels the package a Preview candidate and says not to deploy Production until Preview checks pass. It also says the current Preview deployment is protected by Vercel Authentication and describes enabling Protection Bypass for Automation for webhook checks.
+- The tracking source and test file retrieval were truncated by the deployment-file API response. Therefore no claim is made that a production hostname guard or Preview exclusion currently exists. Do not edit or deploy tracking code until the complete source and regression tests can be inspected.
+
+### Safe next steps
+
+1. Obtain the full current `tracking.js` and tracking-scope test from the owner-controlled CLI source/package (not from the unrelated Git-linked knowledge repository).
+2. Add/verify a hostname allowlist so GA4 production measurement is sent only for `gochinatrip.app`; preserve Preview testing through a separate test measurement or explicit debug mode if desired. Test both production and preview behavior before deployment.
+3. Verify Preview Creem Test Mode secrets and webhook signing configuration in Vercel/Creem without exposing secret values. Confirm the webhook endpoint's protection-bypass arrangement, then run a TEST transaction and entitlement checks only.
+4. Keep Production untouched until Preview checkout, webhook signature, idempotency, product mapping and access-entitlement checks all pass.
+
+No Vercel environment values were decrypted, no secrets were accessed, no configuration or deployment was changed, and no payment was initiated.
+
 ## 5. Priority actions
 
 ### P0 — prove the funnel works
