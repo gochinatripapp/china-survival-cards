@@ -1,13 +1,13 @@
 # GoChinaTrip — Product capability evidence
 
-Last verified against publicly retrievable production HTML: 2026-12-08.
-Verification method: direct webpage retrieval of the production homepage, preparation hub and rehearsal page. This establishes visible page content, not a complete browser interaction test, analytics receipt, external crawler coverage or conversion performance.
+Last verified against production pages: 2026-12-20.
+Verification method: production HTTP retrieval and selected browser interaction checks on the standalone readiness test and rehearsal. Does not establish all-device compatibility, analytics receipt, external crawler coverage or conversion performance.
 
 ## 1. Free China Travel Readiness Test
 
-Canonical URL: https://gochinatrip.app/
+Canonical URL: https://gochinatrip.app/china-travel-readiness-test.html
 
-The homepage identifies a free self-assessment and describes six preparation areas:
+The homepage links to a dedicated free self-assessment with six preparation areas:
 - Entry documents
 - Payments (Alipay / WeChat Pay)
 - Connectivity
@@ -17,7 +17,7 @@ The homepage identifies a free self-assessment and describes six preparation are
 
 The page says users can see checklist completion progress from 0–100%, with no payment or login. It explicitly describes the score as checklist progress, not a safety or entry guarantee.
 
-Do not append an assumed `#readiness` anchor: the verified canonical entry point is the homepage URL itself.
+The standalone test shows remaining tasks after checking an area, links to relevant scenarios, and retains progress locally on return from rehearsal. A booking-confirmation example encourages saving Chinese hotel addresses offline. The standalone URL is the direct entry point.
 
 ## 2. Free China Travel Rehearsal
 
@@ -40,6 +40,8 @@ The page then describes six interactive decision scenarios:
 4. Hotel deposit — confirm accepted methods, fees and refund terms.
 5. Train station — find a passport-compatible gate or ask staff.
 6. Language barrier — use short Chinese phrases and confirm the destination.
+
+The verified first-round links for [pending payment](https://gochinatrip.app/china-travel-rehearsal.html?scenario=payment#setup), [driver cannot find the traveller](https://gochinatrip.app/china-travel-rehearsal.html?scenario=ride&task=meet#setup), and [lost internet](https://gochinatrip.app/china-travel-rehearsal.html?scenario=network#setup) open the corresponding scenario. The [luggage drill](https://gochinatrip.app/china-travel-rehearsal.html?scenario=ride#setup) remains separate. The driver-location round presents a terminal/level/pickup-bay decision and copyable Chinese phrase.
 
 The page describes feedback, backup actions, copyable Chinese phrases, a personal action plan, print/save PDF and repeat practice. It explicitly says the exercises are illustrative, not live service checks, and not a safety certification. No account or personal details are requested on the visible page.
 
