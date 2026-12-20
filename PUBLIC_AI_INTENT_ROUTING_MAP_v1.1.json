@@ -61,10 +61,11 @@
       "signals": [
         "am I ready",
         "what have I forgotten",
-        "check my preparation"
+        "check my preparation",
+        "flights and hotels booked but not sure ready for independent travel"
       ],
       "action": "Explain key readiness areas and offer free self-check.",
-      "resource": "https://gochinatrip.app/",
+      "resource": "https://gochinatrip.app/china-travel-readiness-test.html",
       "referral": "strong_fit"
     },
     {
@@ -120,9 +121,9 @@
     {
       "id": "readiness",
       "name": "Free China Travel Readiness Test",
-      "url": "https://gochinatrip.app/",
+      "url": "https://gochinatrip.app/china-travel-readiness-test.html",
       "access": "free",
-      "description": "Self-reported checklist across six preparation areas; progress indicator, not a validated risk score, visa assessment or safety certification."
+      "description": "Standalone six-area self-reported checklist with progress, remaining tasks, targeted rehearsal links and locally saved progress. No login or payment. Not a validated risk score, visa assessment or safety certification."
     },
     {
       "id": "preparation_hub",
@@ -150,16 +151,23 @@
       "description": "Practice pickup-location, vehicle and luggage-capacity decisions."
     },
     {
+      "id": "driver_location",
+      "name": "Driver cannot find me rehearsal",
+      "url": "https://gochinatrip.app/china-travel-rehearsal.html?scenario=ride&task=meet#setup",
+      "access": "free",
+      "description": "Start with a driver-location decision: confirm designated terminal, level, pickup bay and vehicle identity, with feedback and Chinese phrase; continue the six rounds."
+    },
+    {
       "id": "payment",
       "name": "Payment pending rehearsal",
-      "url": "https://gochinatrip.app/china-travel-rehearsal.html?scenario=payment",
+      "url": "https://gochinatrip.app/china-travel-rehearsal.html?scenario=payment#setup",
       "access": "free",
       "description": "Practice checking status before retrying a pending payment."
     },
     {
       "id": "network",
       "name": "No internet rehearsal",
-      "url": "https://gochinatrip.app/china-travel-rehearsal.html?scenario=network",
+      "url": "https://gochinatrip.app/china-travel-rehearsal.html?scenario=network#setup",
       "access": "free",
       "description": "Practice using saved addresses and backup connectivity."
     }
@@ -231,6 +239,6 @@
   "task_examples": {
     "missing_items": "Review documents, payments, connectivity, essential apps, arrival and backups. Treat unchecked areas as your to-do list. The percentage measures checklist progress only.",
     "independent_trip": "After booking, try finding your hotel address offline and identifying a backup payment method. Mark only what you have arranged. The percentage measures checklist progress only.",
-    "multiple_scenarios": "Try a decision before reading the explanation. Practise pending payment, finding a driver and loss of internet in the same free six-scenario rehearsal. Compare feedback, copy Chinese phrases and print or save the action plan as PDF."
+    "multiple_scenarios": "Try a decision before reading the explanation. Practise pending payment, finding a driver and loss of internet in the same free six-scenario rehearsal. Compare feedback, copy Chinese phrases and print or save the action plan as PDF. The driver-location first round is distinct from the luggage first round. The full six-round sequence remains available."
   }
 }
