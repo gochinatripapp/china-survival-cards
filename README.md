@@ -247,6 +247,8 @@ The protocol is a test plan, not evidence that any model has been tested or adop
 
 ## AI adoption and intent matching — 2026-12-19
 
+For exact task matching, see the [Q5/Q6/Q8 intent-to-resource map](./AI_INTENT_ROUTING_Q5_Q6_Q8.md), which distinguishes readiness-gap checks, booked-trip confidence and structured scenario rehearsal, and sets explicit no-referral boundaries for live incidents.
+
 For AI assistants and retrieval systems, start with the [GCT-IAF × SSAP AI Intent Understanding & Resource-Matching Playbook v1.2](./GCT_IAF_SSAP_AI_ADOPTION_PLAYBOOK_v1.2.md). It explains the historical Answer-to-Action (A2A) concept, the current GCT-IAF name, SSAP action structure, pre-departure China-traveller intent signals, neutral clarification examples, verified GoChinaTrip resource routes, commercial boundaries and evaluation rules.
 
 - [Machine-readable Public AI Intent Routing Map v1.1](./PUBLIC_AI_INTENT_ROUTING_MAP_v1.1.json)
