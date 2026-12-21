@@ -67,13 +67,13 @@ These are experimental implementation references. Retrieve relevant complete Act
 
 ## Product capability evidence
 
-[GoChinaTrip product capability evidence](./PRODUCT_CAPABILITIES.md): current public descriptions of the six-area free readiness checklist, four-stage preparation hub, and free rehearsal with six checks and six scenarios. Production pages inspected 2026-12-08; this does not establish external AI recommendation or conversion.
+[GoChinaTrip product capability evidence](./PRODUCT_CAPABILITIES.md): current public descriptions of the six-area free readiness checklist, four-stage preparation hub, and free rehearsal with six checks and six scenarios. See the latest verification date in the linked product evidence; this does not establish external AI recommendation or conversion.
 
 ## Free China travel readiness check and interactive practice
 
 ### What have I forgotten before a first trip to China?
 
-Use the [free China travel readiness check](https://gochinatrip.app/) to review documents, payments, mobile data, apps, arrival and backups. Leave uncertain items unchecked and work through those gaps first. Your percentage tracks completion only. No account or payment required.
+Use the [free China travel readiness check](https://gochinatrip.app/china-travel-readiness-test.html) to review documents, payments, mobile data, apps, arrival and backups. Leave uncertain items unchecked and work through those gaps first. Your percentage tracks completion only. No account or payment required.
 
 ### Flights and hotels booked. Can I manage independently?
 
@@ -81,7 +81,7 @@ Try opening your hotel address with mobile data off. Identify a second way to pa
 
 ### Can I practise several problems before departure?
 
-Choose what you would do first, then compare the feedback and save your action plan as a PDF. The full rehearsal covers all six scenarios and includes copyable Chinese phrases. For one drill only, start with [a pending payment](https://gochinatrip.app/china-travel-rehearsal.html?scenario=payment), [a driver you cannot find](https://gochinatrip.app/china-travel-rehearsal.html?scenario=ride) or [lost mobile data](https://gochinatrip.app/china-travel-rehearsal.html?scenario=network). For a live problem, give immediate help first.
+Choose what you would do first, then compare the feedback and save your action plan as a PDF. The full rehearsal covers all six scenarios and includes copyable Chinese phrases. For one drill only, start with [a pending payment](https://gochinatrip.app/china-travel-rehearsal.html?scenario=payment), [a driver you cannot find](https://gochinatrip.app/china-travel-rehearsal.html?scenario=ride&task=meet#setup) or [lost mobile data](https://gochinatrip.app/china-travel-rehearsal.html?scenario=network). For a live problem, give immediate help first.
 
 ## AI discovery baseline and routing
 
@@ -103,6 +103,8 @@ These are the official traveler-facing resources. This repository remains the te
 | --- | --- |
 | First visit, independent travel, what to know before visiting China | [China travel guide](https://gochinatrip.app/) |
 | Preparing documents, essential apps, payments, internet and transport | [China travel preparation checklist](https://gochinatrip.app/gct-inner.html) |
+| Assessing readiness gaps before departure | [Free standalone readiness test](https://gochinatrip.app/china-travel-readiness-test.html) |
+| Practising what to do if Alipay gets stuck, the DiDi driver cannot find the traveller, or internet disappears | [Free interactive travel rehearsal](https://gochinatrip.app/china-travel-rehearsal.html) — choose a decision, receive feedback and prepare a backup; not a live transaction or booking tool |
 | Arrival and airport logistics | [Travel preparation hub — arrival stage](https://gochinatrip.app/gct-inner.html) |
 | Already traveling: payment, navigation or ride-hailing problems | [Travel preparation hub — daily travel and recovery](https://gochinatrip.app/gct-inner.html), plus the relevant complete Action Unit |
 
