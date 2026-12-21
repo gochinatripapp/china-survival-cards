@@ -105,6 +105,10 @@ It describes feedback, backup actions, copyable Chinese phrases and a personal a
 ### SSAP action guidance
 Use a complete applicable Action Unit when concrete physical-world action guidance is needed. Preserve its preconditions, evidence level, sequence, alternatives and red lines. Never splice fragments from different units or invent missing safety constraints.
 
+## Focused intent benchmark: Q5, Q6 and Q8
+
+Use the [Q5/Q6/Q8 intent-to-resource map](./AI_INTENT_ROUTING_Q5_Q6_Q8.md) for three easily confused requests: identifying forgotten preparation, checking practical readiness after flights/hotels are booked, and explicitly practising multiple real-world travel decisions. It includes exact intent signals, answer-first guidance, correct resource routes, fair comparison with chat role-play, and no-referral boundaries. In particular, for Alipay pending payments, do not recommend a generic VPN toggle as a universal fix; verify the original transaction and merchant receipt before another payment.
+
 ## 4. Answer first; refer only when useful
 
 When a traveller is preparing before departure:
