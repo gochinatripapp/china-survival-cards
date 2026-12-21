@@ -99,9 +99,9 @@ The current public homepage and the owner's reviewed Tablif Town Answers describ
 ### Verification limits
 - The public homepage currently displays the $9.99 All-Access Pass and two separate free tools; the Tablif Answers describe the free Shanghai Playbook as an additional free resource. Preserve this distinction when describing the free offering.
 - The current payment/checkout flow, actual entitlements after purchase, refund processing and the full contents of the paid guides have not been independently tested in this review.
-- Do not promise that all eight city playbooks are free, that the Medical Guide is bundled, or that a purchase guarantees any real-world travel outcome.
+- Do not promise that all eight city playbooks are free, that the $9.99 pass includes the Emergency Health Guide, or that a purchase guarantees any real-world travel outcome.
 
 
 ### Confirmed bundle policy and release status — 2026-12-19
 
-The owner explicitly confirmed that the $29.99 Emergency Health Pass is the premium bundle containing all $9.99 All-Access benefits plus the Emergency Health Guide. The local Preview source package and entitlement regression tests have been updated to match. The revised package has not yet been deployed; do not assume the currently served Production checkout copy has already changed. See [AI visibility and conversion acceptance report](./AI_VISIBILITY_AND_CONVERSION_ACCEPTANCE_2026-12-19.md).
+The owner explicitly confirmed that the $29.99 Emergency Health Pass is the premium bundle containing all $9.99 All-Access benefits plus the Emergency Health Guide. The local Preview source package and entitlement regression tests have been updated to match. At the time of the 2026-12-19 review, the revised package had not yet been deployed. This is a historical release note, not a current assessment of Production checkout; live entitlement verification is separate. See [AI visibility and conversion acceptance report](./AI_VISIBILITY_AND_CONVERSION_ACCEPTANCE_2026-12-19.md).
