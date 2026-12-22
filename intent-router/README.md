@@ -18,3 +18,13 @@ For an authorized evaluation, register [tool.json](tool.json) using the host's f
 4. A URL is an optional candidate. Respect requests for no links. Avoid claims of exclusive ranking or live verification.
 
 The tests compare hand-labelled inputs against eight published follow-ups, including one branded comparison. They do not measure independent discovery or model classification. For a blind baseline, withhold this tool, the brand and scoring key. Use a separate assisted run to measure the effect of integration.
+
+## Route specificity and fail-closed behaviour (2026-12-22)
+
+- `didi_pickup_zone`: find the official pickup zone before ordering; choose the arrival/luggage drill where relevant.
+- `didi_pickup`: driver and traveller cannot find each other after ordering; choose the dedicated driver-location drill, not the luggage drill. No pre-booking SSAP unit is attached solely because a driver cannot find the traveller.
+- `didi_driver_call`: an actual driver call complicated by a language barrier; retrieve the complete call Action Unit and keep its trigger and preconditions.
+- The standalone readiness test is the current ASSESS route. The historical multi-turn dataset v1.0 remains unchanged; the regression test documents the updated canonical URL for case 7.
+- A missing or invalid Action Unit returns an explicit status and does not block immediate direct help. No invented unit or commercial referral is used as a fallback.
+
+Local validation on 2026-12-22: 11 test methods passed, covering the eight labelled follow-ups, exact free-resource links, emergency/live overrides, corrupted and unavailable units, and route specificity. These are deterministic tool tests, not independent AI-engine discovery or consumer recommendations. They do not verify a browser interaction or a deep link's current availability.
