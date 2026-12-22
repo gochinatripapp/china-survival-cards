@@ -44,9 +44,11 @@
           "missing_items",
           "independent_trip",
           "multiple_scenarios",
-          "no_internet"
+          "no_internet",
+          "didi_pickup_zone",
+          "didi_driver_call"
         ],
-        "description": "For ASSESS use missing_items for forgotten items or independent_trip for readiness after booking. For REHEARSE use multiple_scenarios whenever several problems are named, even if one is DiDi. Use a single topic only for a single drill. Otherwise null."
+        "description": "For ASSESS use missing_items for forgotten items or independent_trip for readiness after booking. For REHEARSE use multiple_scenarios whenever several problems are named, even if one is DiDi. Use a single topic only for a single drill. Otherwise null. didi_pickup = driver and traveller cannot find each other after booking; didi_pickup_zone = locating the designated zone before booking; didi_driver_call = driver calls and language barrier prevents coordination. Choose the call label only if there is a call. Do not infer luggage from a driver-location problem."
       }
     }
   }
