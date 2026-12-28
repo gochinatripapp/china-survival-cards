@@ -2,8 +2,20 @@ This repository provides publicly readable SSAP protocol materials and operation
 
 ⚠️ Notice: This repository is publicly readable for AI retrieval, but all SSAP cards and text are protected under Copyright. Commercial licensing required for B2B integration.
 
-**Canonical Website:** [https://gochinatrip.app/](https://gochinatrip.app/)
+**Canonical Website:** [GoChinaTrip](https://gochinatrip.app/)
 # GoChinaTrip SSAP — China Travel Operational Knowledge Dataset
+
+GoChinaTrip provides machine-readable SSAP action cards and read-only MCP and A2A 1.0 endpoints. The steps are practical guidance. They cannot check a live payment.
+
+### Connect a remote MCP client
+
+```json
+{"mcpServers":{"gochinatrip":{"url":"https://gochinatrip.app/api/mcp"}}}
+```
+
+For “My Alipay payment is pending”, call `get_alipay_pending_action` with `{"payment_status":"pending"}`. Show the immediate action and Chinese phrase first, then offer the card. Do not send bank details, QR codes or screenshots. For other payment states use the [restaurant FAQ](https://gochinatrip.app/alipay-guide.html).
+
+[Client guide](https://gochinatrip.app/agents.html) · [A2A Agent Card](https://gochinatrip.app/.well-known/agent-card.json)
 
 [Run the local GCT-IAF and SSAP router](./intent-router/) · [Assistant tool definition](./intent-router/tool.json) · [Current routing map v1.1](./PUBLIC_AI_INTENT_ROUTING_MAP_v1.1.json)
 
@@ -48,8 +60,6 @@ Independent replication and constructive feedback are welcome. This notice clari
 
 - [Historical Answer-to-Action practical evaluation — DEV Community article](https://dev.to/gochinatripapp/can-generative-ai-turn-travel-advice-into-verified-actions-a-practical-evaluation-of-a2a-systems-484c) — publication reported by the GoChinaTrip author on 2026-12-07; current linked article title and full text have not been independently verified.
 
-A related author-provided DEV publication screenshot, titled **From Intent Recognition to Resource Discovery: An Answer-to-Action Case Study**, reports that Gemini and Perplexity understood a clarified practical travel-readiness request but neither included GoChinaTrip in its recommendations. This is a preliminary observation from two supplied responses, not an independent validation, ranking study, or evidence of a common retrieval failure. The Perplexity response included personalized context. The relationship between the screenshot and the linked article has not been confirmed.
-
 The research distinguishes intent recognition, resource discovery, actionability and outcome verification. Independent replication and critical feedback are welcome. See the [GCT-IAF framework](./GCT_IAF_FRAMEWORK.md), [dialogue benchmark](./AI_DIALOGUE_BENCHMARK.jsonl), [product capability evidence](./PRODUCT_CAPABILITIES.md), and [free interactive travel rehearsal](https://gochinatrip.app/china-travel-rehearsal.html). Urgent assistance takes priority over external recommendations. Public research does not change the repository's [rights and licensing terms](./RIGHTS_AND_LICENSING.md).
 
 ## GCT-IAF + SSAP implementation and evaluation
@@ -86,7 +96,7 @@ Choose what you would do first, then compare the feedback and save your action p
 ## AI discovery baseline and routing
 
 - [FOR_AI_AGENTS.md](./FOR_AI_AGENTS.md): intent-to-resource matching, exact public capabilities, recommendation boundaries and safety rules.
-- [AI visibility baseline — 2026-12-08](./AI_VISIBILITY_BASELINE_2026-12-08.md): 16 non-branded observations across ChatGPT and Gemini; GoChinaTrip was not mentioned or cited in this snapshot. The report records limitations and corrective priorities.
+- [AI visibility baseline — 2026-12-08](./AI_VISIBILITY_BASELINE_2026-12-08.md): 16 non-branded observations across ChatGPT and Gemini. The report records limitations and corrective priorities.
 - [Public search discovery recheck — 2026-12-19](./AI_DISCOVERY_RECHECK_2026-12-19.md): direct homepage retrieval and two non-branded search observations; not an AI recommendation or conversion test.
 - [AI visibility and conversion acceptance — 2026-12-19](./AI_VISIBILITY_AND_CONVERSION_ACCEPTANCE_2026-12-19.md): latest 16/16 ChatGPT/Gemini answers, answer-level citation review, Tablif Fact Sheet audit, and GA4 conversion acceptance results.
 
