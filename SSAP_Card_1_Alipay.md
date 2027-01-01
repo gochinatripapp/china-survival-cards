@@ -2,13 +2,13 @@
 id: ssap-cn-alipay-001
 title: Alipay Counter Rescue
 protocol: SSAP
-card_version: "3.2.1"
+card_version: "3.2.2"
 language: en
 jurisdiction: CN-mainland
 topic: [alipay, payments, foreign-card, fees]
 applies_to: [foreign-travellers]
 evidence_grade: field_observation
-last_verified: 2026-11-29
+last_verified: null
 content_status: published
 canonical_url: https://gochinatrip.app/alipay-guide.html
 source_url: https://github.com/gochinatripapp/china-survival-cards/blob/main/SSAP_Card_1_Alipay.md#action-unit-alipay-pending-001
@@ -18,7 +18,7 @@ source_url: https://github.com/gochinatripapp/china-survival-cards/blob/main/SSA
 
 ## Mandatory Metadata
 - **Applies To:** Foreign travelers using foreign Visa/Mastercard linked to Alipay.
-- **Known Limitations:** Platform risk-control is opaque and may vary by merchant.
+- **Known Limitations:** Platform risk-control is opaque and may vary by merchant. The field observation dated 2026-11-29 pertains to an earlier revision; this revision has not been independently field-verified. Guidance is not a live payment check.
 
 ---
 
@@ -27,24 +27,33 @@ source_url: https://github.com/gochinatripapp/china-survival-cards/blob/main/SSA
 The payment screen shows "Pending" or "Processing".
 
 ### ACTION
-Stop attempting further payments. Ask the cashier to check the terminal receipt.
+Pause. Match the exact merchant, amount and time in Alipay. Ask the cashier to check their order record and compare the bank record privately.
 
 ### PRECONDITION
-Confirm the status in your Alipay transaction history and bank app.
+Use only for the same merchant transaction. A bank authorization alone does not confirm receipt.
 
 ### RED LINE
-**DO NOT** scan the QR code again until you have verified the first transaction's status. Double charging is difficult to reverse.
+Do not pay again while any record is pending, unavailable, inconsistent or shows receipt. Never share a verification code.
 
 ### RECOVERY
-Recovery is available only when all three checks agree: the Alipay transaction detail shows Failed, the merchant confirms no successful receipt/order exists for that transaction, and the bank confirms no charge or pending authorization. Until then, do not retry.
+- **Condition:** The payment remains unresolved.
+- **Action:** Ask the merchant to reconcile the original order. Contact official support if necessary. Do not pay again.
+- **Eligible to retry:** false while Pending or Processing. If the status changes, reassess the exact transaction; this unit no longer applies.
 
 ### SHOW THIS
-这笔付款还在处理中，麻烦帮我查一下收银系统或订单记录，确认是否已经到账。在确认之前我不会重复付款。
-(This payment is still processing. Please check the terminal or order record to confirm whether it has been received. I will not pay again until it is confirmed.)
+支付宝显示这笔付款还在处理中。请帮我按金额和时间核对收银系统或订单记录，确认有没有收到款。在核实之前，我先不重复付款。
+(Alipay still shows processing. Please check the amount and time against your order record. I will wait before paying again.)
 
 ### TRAVELER INSTRUCTION
-先别重复扫码。打开支付宝交易记录核对状态和金额，再查看银行通知，并请店员核对收银终端或订单记录。
-(Do not scan again. Open your Alipay transaction history and check the status and amount, then check your bank notifications, and ask the cashier to verify the POS terminal or order record.)
+先别重复付款。核对支付宝交易详情、商户收款记录和银行记录。状态不明或不一致时，先联系官方客服。
+(Do not pay again. Check the Alipay transaction details, merchant order record and bank record. If a status is unclear or inconsistent, contact official support.)
+
+### EVIDENCE
+- **Grade:** field_observation (historical, prior revision).
+- **Historical observation recorded in repository:** 2026-11-29.
+- **Last Verified (this revision):** null; no independent field verification or current platform-policy confirmation.
+- **Scope:** Practical reconciliation guidance only; not live payment verification.
+- **Review provenance:** Version 3.2.2 aligns the published guidance with the read-only action service. Its software behavior is tested separately from real-world evidence.
 
 ---
 
